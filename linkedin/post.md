@@ -1,10 +1,3 @@
-<!-- PRE-PUBLISH CHECKS (delete this block before posting)
-1. Build the Power BI report from power-query/ and dax/ and export screenshots. Your standing rule requires a Power BI document attached to the post.
-2. Replace [GitHub repo link] with the real repo URL after you push.
-3. Attach the one-page-cover PDF: documentation/Warehouse_Capacity_Space_Utilisation_Summary.pdf
-4. Post yourself. Nothing here is published or scheduled.
--->
-
 Warehouse capacity can look fine on paper and still be full where it matters.
 
 For my November project I built a synthetic model of a 5-warehouse storage network: 3,000 storage locations and 5,000 SKU-location records. The question was simple: where is usable space constrained or wasted, and what should the Warehouse Manager do first?
@@ -20,6 +13,6 @@ The actions I would take first, each with an owner: clear the blocked stock, reb
 
 Tools: Excel for the calculations and validation, Power Query for cleaning, DAX for the measures, and Power BI for the report.
 
-The data is synthetic, so these are patterns in a test dataset, not real savings or real results. The model and the method are in the repo: [GitHub repo link]
+The data is synthetic, so these are patterns in a test dataset, not real savings or real results. The model, method and summary are in the repo: https://github.com/SAIGADADE/Warehouse-Capacity-Space-Utilisation-Summary
 
 #SupplyChain #WarehouseOperations #InventoryManagement #PowerBI #Excel
