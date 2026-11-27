@@ -1,0 +1,75 @@
+-- DAX measures: Warehouse Capacity & Space Utilisation Model (SYNTHETIC DATA)
+-- Tables: Locations (from storage_locations.m), Occupancy (from occupancy_snapshot.m)
+-- Relationship: Locations[Location_ID] 1 -> * Occupancy[Location_ID], single direction from Locations.
+-- Calculated column on Locations (needed for overflow and near-full logic):
+--   Occupied_Units = CALCULATE ( SUM ( Occupancy[Occupied_Units] ) )
+--   Occupied_Weight_KG = CALCULATE ( SUM ( Occupancy[Occupied_Weight_KG] ) )
+
+Nominal Units = SUM ( Locations[Nominal_Unit_Capacity] )
+
+Usable Units = SUM ( Locations[Usable_Units] )
+
+Blocked and Reserved Units = [Nominal Units] - [Usable Units]
+
+Occupied Units = SUM ( Occupancy[Occupied_Units] )
+
+Unit Utilisation =
+-- capacity-weighted; never average location percentages
+DIVIDE ( [Occupied Units], [Usable Units] )
+
+Cube Utilisation =
+DIVIDE ( SUM ( Occupancy[Occupied_CBM] ), SUM ( Locations[Usable_CBM] ) )
+
+Free Usable Units =
+SUMX ( Locations, MAX ( 0, Locations[Usable_Units] - Locations[Occupied_Units] ) )
+
+Overflow Units =
+SUMX ( Locations, MAX ( 0, Locations[Occupied_Units] - Locations[Usable_Units] ) )
+
+Overflow Locations =
+COUNTROWS ( FILTER ( Locations, Locations[Occupied_Units] > Locations[Usable_Units] && Locations[Blocked_Flag] = "N" ) )
+
+Near Full Threshold = 0.85   -- keep in line with Config sheet
+
+Near Full Locations =
+VAR Thr = [Near Full Threshold]
+RETURN
+COUNTROWS (
+    FILTER (
+        Locations,
+        Locations[Usable_Units] > 0
+            && Locations[Occupied_Units] >= Locations[Usable_Units] * Thr
+            && Locations[Occupied_Units] <= Locations[Usable_Units]
+    )
+)
+
+Blocked Locations With Stock =
+COUNTROWS ( FILTER ( Locations, Locations[Blocked_Flag] = "Y" && Locations[Occupied_Units] > 0 ) )
+
+Blocked Units With Stock =
+CALCULATE ( [Occupied Units], Locations[Blocked_Flag] = "Y" )
+
+Over Weight Locations =
+COUNTROWS ( FILTER ( Locations, Locations[Occupied_Weight_KG] > Locations[Max_Weight_KG] ) )
+
+Over Cube Locations =
+COUNTROWS ( FILTER ( Locations, Locations[Occupied_CBM] > Locations[Usable_CBM] ) )
+
+-- Inbound scenario: connect a what-if parameter named Inbound Scenario (values 100%, 125%, 150%)
+Inbound Scenario % = SELECTEDVALUE ( 'Inbound Scenario'[Inbound Scenario Value], 1 )
+
+Projected Unit Utilisation =
+DIVIDE (
+    [Occupied Units] + SUM ( Occupancy[Inbound_Expected_7D] ) * [Inbound Scenario %],
+    [Usable Units]
+)
+-- Aggregate view: ignores where inbound is put away. Label it as a modelled scenario on the page.
+
+Format Mismatch Locations =
+COUNTROWS (
+    FILTER (
+        Locations,
+        CALCULATE ( COUNTROWS ( Occupancy ), Occupancy[Format_Mismatch] = "Y" ) > 0
+    )
+)
+-- Requires a Format_Mismatch column in Occupancy (lookup from Config rules in the Excel model), or import Occupancy_Calc from the workbook.

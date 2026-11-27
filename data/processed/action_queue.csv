@@ -1,0 +1,1354 @@
+Priority,Location_ID,Warehouse,Zone,Bin_Type,Status,Action,Occupied_Units,Usable_Units,Overflow_Units,Over_Weight,Over_Cube,Format_Mismatch_Rows,Compat_Mismatch_Rows,Owner
+HIGH,WH04-BF-0039,WH04,BF,Bulk_Floor,BLOCKED_WITH_STOCK,Investigate stock in blocked location; move or quarantine before any release,134,0,134,Y,Y,0,0,Warehouse Manager
+HIGH,WH05-BF-0007,WH05,BF,Bulk_Floor,BLOCKED_WITH_STOCK,Investigate stock in blocked location; move or quarantine before any release,120,0,120,N,Y,0,0,Warehouse Manager
+HIGH,WH05-PR-0062,WH05,PR,Pallet_Rack,BLOCKED_WITH_STOCK,Investigate stock in blocked location; move or quarantine before any release,78,0,78,Y,Y,0,0,Warehouse Manager
+HIGH,WH04-PR-0236,WH04,PR,Pallet_Rack,BLOCKED_WITH_STOCK,Investigate stock in blocked location; move or quarantine before any release,76,0,76,N,Y,0,0,Warehouse Manager
+HIGH,WH05-PR-0215,WH05,PR,Pallet_Rack,BLOCKED_WITH_STOCK,Investigate stock in blocked location; move or quarantine before any release,71,0,71,N,Y,0,0,Warehouse Manager
+HIGH,WH05-PR-0293,WH05,PR,Pallet_Rack,BLOCKED_WITH_STOCK,Investigate stock in blocked location; move or quarantine before any release,70,0,70,N,Y,0,0,Warehouse Manager
+HIGH,WH01-PR-0006,WH01,PR,Pallet_Rack,BLOCKED_WITH_STOCK,Investigate stock in blocked location; move or quarantine before any release,68,0,68,N,Y,0,0,Warehouse Manager
+HIGH,WH05-PR-0283,WH05,PR,Pallet_Rack,BLOCKED_WITH_STOCK,Investigate stock in blocked location; move or quarantine before any release,64,0,64,N,Y,0,0,Warehouse Manager
+HIGH,WH03-PR-0252,WH03,PR,Pallet_Rack,BLOCKED_WITH_STOCK,Investigate stock in blocked location; move or quarantine before any release,60,0,60,N,Y,0,0,Warehouse Manager
+HIGH,WH04-BF-0027,WH04,BF,Bulk_Floor,BLOCKED_WITH_STOCK,Investigate stock in blocked location; move or quarantine before any release,59,0,59,N,Y,0,0,Warehouse Manager
+HIGH,WH04-PR-0153,WH04,PR,Pallet_Rack,BLOCKED_WITH_STOCK,Investigate stock in blocked location; move or quarantine before any release,55,0,55,N,Y,0,0,Warehouse Manager
+HIGH,WH03-PR-0151,WH03,PR,Pallet_Rack,BLOCKED_WITH_STOCK,Investigate stock in blocked location; move or quarantine before any release,54,0,54,N,Y,0,0,Warehouse Manager
+HIGH,WH03-PR-0120,WH03,PR,Pallet_Rack,OVERFLOW,Safety: reduce load or move SKU to a rated location,107,53.5,53.5,N,Y,0,0,Warehouse Manager
+HIGH,WH02-PR-0094,WH02,PR,Pallet_Rack,OVERFLOW,Safety: reduce load or move SKU to a rated location,105,53.5,51.5,N,Y,0,0,Warehouse Manager
+HIGH,WH05-PR-0096,WH05,PR,Pallet_Rack,BLOCKED_WITH_STOCK,Investigate stock in blocked location; move or quarantine before any release,51,0,51,N,Y,0,0,Warehouse Manager
+HIGH,WH04-PR-0215,WH04,PR,Pallet_Rack,OVERFLOW,Safety: reduce load or move SKU to a rated location,102,51.5,50.5,N,Y,0,0,Warehouse Manager
+HIGH,WH04-PR-0208,WH04,PR,Pallet_Rack,BLOCKED_WITH_STOCK,Investigate stock in blocked location; move or quarantine before any release,49,0,49,N,Y,0,0,Warehouse Manager
+HIGH,WH03-PR-0213,WH03,PR,Pallet_Rack,OVERFLOW,Safety: reduce load or move SKU to a rated location,107,58.5,48.5,Y,Y,0,0,Warehouse Manager
+HIGH,WH03-PF-0074,WH03,PF,Pick_Face,BLOCKED_WITH_STOCK,Investigate stock in blocked location; move or quarantine before any release,47,0,47,N,Y,0,0,Warehouse Manager
+HIGH,WH05-PR-0094,WH05,PR,Pallet_Rack,BLOCKED_WITH_STOCK,Investigate stock in blocked location; move or quarantine before any release,44,0,44,N,Y,0,0,Warehouse Manager
+HIGH,WH01-PR-0195,WH01,PR,Pallet_Rack,BLOCKED_WITH_STOCK,Investigate stock in blocked location; move or quarantine before any release,41,0,41,N,Y,0,0,Warehouse Manager
+HIGH,WH03-PR-0005,WH03,PR,Pallet_Rack,BLOCKED_WITH_STOCK,Investigate stock in blocked location; move or quarantine before any release,40,0,40,N,Y,0,0,Warehouse Manager
+HIGH,WH03-PR-0176,WH03,PR,Pallet_Rack,BLOCKED_WITH_STOCK,Investigate stock in blocked location; move or quarantine before any release,40,0,40,N,Y,0,0,Warehouse Manager
+HIGH,WH05-PR-0275,WH05,PR,Pallet_Rack,BLOCKED_WITH_STOCK,Investigate stock in blocked location; move or quarantine before any release,40,0,40,N,Y,0,0,Warehouse Manager
+HIGH,WH03-PR-0074,WH03,PR,Pallet_Rack,BLOCKED_WITH_STOCK,Investigate stock in blocked location; move or quarantine before any release,39,0,39,N,Y,0,0,Warehouse Manager
+HIGH,WH04-PF-0039,WH04,PF,Pick_Face,BLOCKED_WITH_STOCK,Investigate stock in blocked location; move or quarantine before any release,39,0,39,N,Y,0,0,Warehouse Manager
+HIGH,WH03-PR-0297,WH03,PR,Pallet_Rack,BLOCKED_WITH_STOCK,Investigate stock in blocked location; move or quarantine before any release,36,0,36,N,Y,0,0,Warehouse Manager
+HIGH,WH05-PR-0145,WH05,PR,Pallet_Rack,OVERFLOW,Rebalance overflow units to free usable capacity,84,49,35,N,N,0,0,Warehouse Manager
+HIGH,WH01-BF-0030,WH01,BF,Bulk_Floor,BLOCKED_WITH_STOCK,Investigate stock in blocked location; move or quarantine before any release,34,0,34,N,Y,0,0,Warehouse Manager
+HIGH,WH01-PR-0058,WH01,PR,Pallet_Rack,OVERFLOW,Safety: reduce load or move SKU to a rated location,86,53,33,N,Y,0,0,Warehouse Manager
+HIGH,WH01-PF-0057,WH01,PF,Pick_Face,BLOCKED_WITH_STOCK,Investigate stock in blocked location; move or quarantine before any release,32,0,32,N,Y,0,0,Warehouse Manager
+HIGH,WH04-SH-0068,WH04,SH,Shelf_Bin,BLOCKED_WITH_STOCK,Investigate stock in blocked location; move or quarantine before any release,32,0,32,N,Y,1,0,Warehouse Manager
+HIGH,WH01-SH-0016,WH01,SH,Shelf_Bin,BLOCKED_WITH_STOCK,Investigate stock in blocked location; move or quarantine before any release,30,0,30,N,Y,0,0,Warehouse Manager
+HIGH,WH02-PR-0221,WH02,PR,Pallet_Rack,BLOCKED_WITH_STOCK,Investigate stock in blocked location; move or quarantine before any release,28,0,28,N,Y,0,0,Warehouse Manager
+HIGH,WH01-PR-0155,WH01,PR,Pallet_Rack,BLOCKED_WITH_STOCK,Investigate stock in blocked location; move or quarantine before any release,26,0,26,N,Y,0,0,Warehouse Manager
+HIGH,WH05-PF-0052,WH05,PF,Pick_Face,OVERFLOW,Safety: reduce load or move SKU to a rated location,85,60,25,Y,Y,0,0,Warehouse Manager
+HIGH,WH02-SH-0007,WH02,SH,Shelf_Bin,BLOCKED_WITH_STOCK,Investigate stock in blocked location; move or quarantine before any release,25,0,25,N,Y,0,0,Warehouse Manager
+HIGH,WH03-SH-0033,WH03,SH,Shelf_Bin,BLOCKED_WITH_STOCK,Investigate stock in blocked location; move or quarantine before any release,25,0,25,N,Y,0,0,Warehouse Manager
+HIGH,WH01-PR-0097,WH01,PR,Pallet_Rack,BLOCKED_WITH_STOCK,Investigate stock in blocked location; move or quarantine before any release,24,0,24,N,Y,0,0,Warehouse Manager
+HIGH,WH01-PF-0005,WH01,PF,Pick_Face,BLOCKED_WITH_STOCK,Investigate stock in blocked location; move or quarantine before any release,24,0,24,N,Y,1,0,Warehouse Manager
+HIGH,WH03-SH-0040,WH03,SH,Shelf_Bin,BLOCKED_WITH_STOCK,Investigate stock in blocked location; move or quarantine before any release,24,0,24,N,Y,0,0,Warehouse Manager
+HIGH,WH04-SH-0123,WH04,SH,Shelf_Bin,BLOCKED_WITH_STOCK,Investigate stock in blocked location; move or quarantine before any release,23,0,23,N,Y,0,0,Warehouse Manager
+HIGH,WH05-SH-0089,WH05,SH,Shelf_Bin,BLOCKED_WITH_STOCK,Investigate stock in blocked location; move or quarantine before any release,23,0,23,N,Y,0,0,Warehouse Manager
+HIGH,WH04-PF-0073,WH04,PF,Pick_Face,BLOCKED_WITH_STOCK,Investigate stock in blocked location; move or quarantine before any release,21,0,21,N,Y,0,0,Warehouse Manager
+HIGH,WH05-PF-0069,WH05,PF,Pick_Face,OVERFLOW,Safety: reduce load or move SKU to a rated location,67,47,20,Y,Y,1,0,Warehouse Manager
+HIGH,WH02-SH-0131,WH02,SH,Shelf_Bin,BLOCKED_WITH_STOCK,Investigate stock in blocked location; move or quarantine before any release,20,0,20,N,Y,0,0,Warehouse Manager
+HIGH,WH03-PR-0066,WH03,PR,Pallet_Rack,OVERFLOW,Safety: reduce load or move SKU to a rated location,59,40.5,18.5,N,Y,0,0,Warehouse Manager
+HIGH,WH03-PF-0058,WH03,PF,Pick_Face,OVERFLOW,Safety: reduce load or move SKU to a rated location,60,42,18,Y,N,0,0,Warehouse Manager
+HIGH,WH01-SH-0121,WH01,SH,Shelf_Bin,BLOCKED_WITH_STOCK,Investigate stock in blocked location; move or quarantine before any release,17,0,17,N,Y,1,0,Warehouse Manager
+HIGH,WH04-PF-0070,WH04,PF,Pick_Face,OVERFLOW,Safety: reduce load or move SKU to a rated location,76,60,16,Y,Y,1,0,Warehouse Manager
+HIGH,WH04-SH-0084,WH04,SH,Shelf_Bin,OVERFLOW,Safety: reduce load or move SKU to a rated location,31,15,16,N,Y,0,0,Warehouse Manager
+HIGH,WH04-PF-0072,WH04,PF,Pick_Face,OVERFLOW,Safety: reduce load or move SKU to a rated location,73,58,15,Y,N,0,0,Warehouse Manager
+HIGH,WH03-SH-0114,WH03,SH,Shelf_Bin,BLOCKED_WITH_STOCK,Investigate stock in blocked location; move or quarantine before any release,15,0,15,N,Y,0,0,Warehouse Manager
+HIGH,WH01-SH-0129,WH01,SH,Shelf_Bin,OVERFLOW,Safety: reduce load or move SKU to a rated location,31,16.5,14.5,N,Y,0,0,Warehouse Manager
+HIGH,WH03-SH-0091,WH03,SH,Shelf_Bin,BLOCKED_WITH_STOCK,Investigate stock in blocked location; move or quarantine before any release,14,0,14,N,Y,0,0,Warehouse Manager
+HIGH,WH03-BF-0024,WH03,BF,Bulk_Floor,OVERFLOW,Rebalance overflow units to free usable capacity,148,135,13,N,N,1,0,Warehouse Manager
+HIGH,WH05-PF-0031,WH05,PF,Pick_Face,OVERFLOW,Safety: reduce load or move SKU to a rated location,67,54,13,Y,Y,0,0,Warehouse Manager
+HIGH,WH01-PF-0090,WH01,PF,Pick_Face,OVERFLOW,Safety: reduce load or move SKU to a rated location,57,44,13,N,Y,1,0,Warehouse Manager
+HIGH,WH05-SH-0040,WH05,SH,Shelf_Bin,OVERFLOW,Rebalance overflow units to free usable capacity,52,39,13,N,N,0,0,Warehouse Manager
+HIGH,WH02-SH-0056,WH02,SH,Shelf_Bin,OVERFLOW,Safety: reduce load or move SKU to a rated location,51,38,13,Y,Y,1,0,Warehouse Manager
+HIGH,WH04-SH-0045,WH04,SH,Shelf_Bin,BLOCKED_WITH_STOCK,Investigate stock in blocked location; move or quarantine before any release,12,0,12,N,Y,0,0,Warehouse Manager
+HIGH,WH02-SH-0016,WH02,SH,Shelf_Bin,OVERFLOW,Safety: reduce load or move SKU to a rated location,25,13.5,11.5,N,Y,0,0,Warehouse Manager
+HIGH,WH02-BF-0048,WH02,BF,Bulk_Floor,OVERFLOW,Safety: reduce load or move SKU to a rated location,165,154,11,Y,N,0,0,Warehouse Manager
+HIGH,WH03-BF-0002,WH03,BF,Bulk_Floor,OVERFLOW,Rebalance overflow units to free usable capacity,164,153,11,N,N,0,0,Warehouse Manager
+HIGH,WH01-PR-0026,WH01,PR,Pallet_Rack,OVERFLOW,Safety: reduce load or move SKU to a rated location,131,120,11,Y,N,0,0,Warehouse Manager
+HIGH,WH02-PF-0024,WH02,PF,Pick_Face,OVERFLOW,Safety: reduce load or move SKU to a rated location,70,59,11,Y,N,0,0,Warehouse Manager
+HIGH,WH03-PF-0084,WH03,PF,Pick_Face,OVERFLOW,Safety: reduce load or move SKU to a rated location,67,56,11,Y,Y,0,0,Warehouse Manager
+HIGH,WH05-PF-0096,WH05,PF,Pick_Face,OVERFLOW,Rebalance overflow units to free usable capacity,54,43,11,N,N,0,0,Warehouse Manager
+HIGH,WH04-SH-0021,WH04,SH,Shelf_Bin,OVERFLOW,Rebalance overflow units to free usable capacity,42,31,11,N,N,0,0,Warehouse Manager
+HIGH,WH01-SH-0029,WH01,SH,Shelf_Bin,OVERFLOW,Rebalance overflow units to free usable capacity,39,28,11,N,N,0,0,Warehouse Manager
+HIGH,WH01-BF-0023,WH01,BF,Bulk_Floor,OVERFLOW,Safety: reduce load or move SKU to a rated location,168,158,10,Y,N,0,0,Warehouse Manager
+HIGH,WH03-PR-0178,WH03,PR,Pallet_Rack,OVERFLOW,Rebalance overflow units to free usable capacity,123,113,10,N,N,0,0,Warehouse Manager
+HIGH,WH05-PR-0161,WH05,PR,Pallet_Rack,OVERFLOW,Rebalance overflow units to free usable capacity,121,111,10,N,N,0,0,Warehouse Manager
+HIGH,WH01-PR-0160,WH01,PR,Pallet_Rack,OVERFLOW,Rebalance overflow units to free usable capacity,120,110,10,N,N,0,0,Warehouse Manager
+HIGH,WH04-PR-0257,WH04,PR,Pallet_Rack,OVERFLOW,Rebalance overflow units to free usable capacity,119,109,10,N,N,0,0,Warehouse Manager
+HIGH,WH04-PF-0035,WH04,PF,Pick_Face,OVERFLOW,Safety: reduce load or move SKU to a rated location,65,55,10,Y,N,1,0,Warehouse Manager
+HIGH,WH03-PF-0098,WH03,PF,Pick_Face,OVERFLOW,Safety: reduce load or move SKU to a rated location,56,46,10,N,Y,0,0,Warehouse Manager
+HIGH,WH03-SH-0018,WH03,SH,Shelf_Bin,OVERFLOW,Safety: reduce load or move SKU to a rated location,49,39,10,Y,Y,0,0,Warehouse Manager
+HIGH,WH01-SH-0018,WH01,SH,Shelf_Bin,OVERFLOW,Rebalance overflow units to free usable capacity,48,38,10,N,N,0,0,Warehouse Manager
+HIGH,WH03-SH-0045,WH03,SH,Shelf_Bin,OVERFLOW,Safety: reduce load or move SKU to a rated location,45,35,10,N,Y,0,0,Warehouse Manager
+HIGH,WH04-SH-0087,WH04,SH,Shelf_Bin,OVERFLOW,Rebalance overflow units to free usable capacity,44,34,10,N,N,0,0,Warehouse Manager
+HIGH,WH03-SH-0085,WH03,SH,Shelf_Bin,OVERFLOW,Safety: reduce load or move SKU to a rated location,23,13.5,9.5,N,Y,0,0,Warehouse Manager
+HIGH,WH05-PR-0213,WH05,PR,Pallet_Rack,OVERFLOW,Rebalance overflow units to free usable capacity,125,116,9,N,N,1,0,Warehouse Manager
+HIGH,WH04-PR-0216,WH04,PR,Pallet_Rack,OVERFLOW,Rebalance overflow units to free usable capacity,113,104,9,N,N,0,0,Warehouse Manager
+HIGH,WH02-PR-0041,WH02,PR,Pallet_Rack,OVERFLOW,Safety: reduce load or move SKU to a rated location,104,95,9,Y,Y,0,0,Warehouse Manager
+HIGH,WH05-PF-0046,WH05,PF,Pick_Face,OVERFLOW,Safety: reduce load or move SKU to a rated location,66,57,9,Y,Y,0,0,Warehouse Manager
+HIGH,WH02-PF-0030,WH02,PF,Pick_Face,OVERFLOW,Safety: reduce load or move SKU to a rated location,64,55,9,Y,Y,0,0,Warehouse Manager
+HIGH,WH04-PF-0081,WH04,PF,Pick_Face,OVERFLOW,Safety: reduce load or move SKU to a rated location,61,52,9,Y,N,0,0,Warehouse Manager
+HIGH,WH04-PF-0062,WH04,PF,Pick_Face,OVERFLOW,Safety: reduce load or move SKU to a rated location,59,50,9,Y,Y,0,1,Warehouse Manager
+HIGH,WH04-PF-0004,WH04,PF,Pick_Face,OVERFLOW,Safety: reduce load or move SKU to a rated location,53,44,9,N,Y,0,0,Warehouse Manager
+HIGH,WH01-SH-0087,WH01,SH,Shelf_Bin,OVERFLOW,Rebalance overflow units to free usable capacity,45,36,9,N,N,0,0,Warehouse Manager
+HIGH,WH02-SH-0146,WH02,SH,Shelf_Bin,OVERFLOW,Safety: reduce load or move SKU to a rated location,43,34,9,Y,N,1,0,Warehouse Manager
+HIGH,WH03-SH-0008,WH03,SH,Shelf_Bin,OVERFLOW,Safety: reduce load or move SKU to a rated location,39,30,9,N,Y,0,0,Warehouse Manager
+HIGH,WH05-SH-0059,WH05,SH,Shelf_Bin,OVERFLOW,Safety: reduce load or move SKU to a rated location,35,26,9,N,Y,0,0,Warehouse Manager
+HIGH,WH01-PF-0039,WH01,PF,Pick_Face,OVERFLOW,Rebalance overflow units to free usable capacity,32,23.5,8.5,N,N,0,0,Warehouse Manager
+HIGH,WH05-PR-0170,WH05,PR,Pallet_Rack,OVERFLOW,Safety: reduce load or move SKU to a rated location,119,111,8,Y,N,0,0,Warehouse Manager
+HIGH,WH05-PR-0159,WH05,PR,Pallet_Rack,OVERFLOW,Rebalance overflow units to free usable capacity,118,110,8,N,N,0,0,Warehouse Manager
+HIGH,WH02-PR-0296,WH02,PR,Pallet_Rack,OVERFLOW,Safety: reduce load or move SKU to a rated location,114,106,8,Y,N,0,0,Warehouse Manager
+HIGH,WH05-PR-0028,WH05,PR,Pallet_Rack,OVERFLOW,Rebalance overflow units to free usable capacity,98,90,8,N,N,0,0,Warehouse Manager
+HIGH,WH02-PR-0282,WH02,PR,Pallet_Rack,OVERFLOW,Rebalance overflow units to free usable capacity,94,86,8,N,N,0,0,Warehouse Manager
+HIGH,WH02-PR-0054,WH02,PR,Pallet_Rack,OVERFLOW,Rebalance overflow units to free usable capacity,93,85,8,N,N,0,0,Warehouse Manager
+HIGH,WH02-PF-0059,WH02,PF,Pick_Face,OVERFLOW,Rebalance overflow units to free usable capacity,68,60,8,N,N,1,0,Warehouse Manager
+HIGH,WH02-PF-0082,WH02,PF,Pick_Face,OVERFLOW,Safety: reduce load or move SKU to a rated location,56,48,8,Y,N,1,0,Warehouse Manager
+HIGH,WH05-PF-0043,WH05,PF,Pick_Face,OVERFLOW,Safety: reduce load or move SKU to a rated location,53,45,8,Y,N,0,0,Warehouse Manager
+HIGH,WH03-PF-0024,WH03,PF,Pick_Face,OVERFLOW,Safety: reduce load or move SKU to a rated location,51,43,8,Y,N,0,0,Warehouse Manager
+HIGH,WH03-SH-0026,WH03,SH,Shelf_Bin,OVERFLOW,Rebalance overflow units to free usable capacity,45,37,8,N,N,0,1,Warehouse Manager
+HIGH,WH03-SH-0032,WH03,SH,Shelf_Bin,OVERFLOW,Rebalance overflow units to free usable capacity,45,37,8,N,N,0,0,Warehouse Manager
+HIGH,WH05-SH-0049,WH05,SH,Shelf_Bin,OVERFLOW,Rebalance overflow units to free usable capacity,39,31,8,N,N,0,0,Warehouse Manager
+HIGH,WH01-SH-0055,WH01,SH,Shelf_Bin,OVERFLOW,Safety: reduce load or move SKU to a rated location,37,29,8,N,Y,0,0,Warehouse Manager
+HIGH,WH02-SH-0104,WH02,SH,Shelf_Bin,OVERFLOW,Safety: reduce load or move SKU to a rated location,33,25,8,N,Y,0,0,Warehouse Manager
+HIGH,WH02-SH-0023,WH02,SH,Shelf_Bin,BLOCKED_WITH_STOCK,Investigate stock in blocked location; move or quarantine before any release,8,0,8,N,Y,0,0,Warehouse Manager
+HIGH,WH03-BF-0016,WH03,BF,Bulk_Floor,OVERFLOW,Safety: reduce load or move SKU to a rated location,149,142,7,N,Y,0,0,Warehouse Manager
+HIGH,WH02-BF-0012,WH02,BF,Bulk_Floor,OVERFLOW,Rebalance overflow units to free usable capacity,131,124,7,N,N,0,0,Warehouse Manager
+HIGH,WH03-PR-0220,WH03,PR,Pallet_Rack,OVERFLOW,Rebalance overflow units to free usable capacity,111,104,7,N,N,0,0,Warehouse Manager
+HIGH,WH04-PR-0003,WH04,PR,Pallet_Rack,OVERFLOW,Safety: reduce load or move SKU to a rated location,105,98,7,Y,N,0,0,Warehouse Manager
+HIGH,WH02-PR-0093,WH02,PR,Pallet_Rack,OVERFLOW,Rebalance overflow units to free usable capacity,99,92,7,N,N,0,0,Warehouse Manager
+HIGH,WH05-PR-0072,WH05,PR,Pallet_Rack,OVERFLOW,Rebalance overflow units to free usable capacity,97,90,7,N,N,0,0,Warehouse Manager
+HIGH,WH04-PF-0019,WH04,PF,Pick_Face,OVERFLOW,Safety: reduce load or move SKU to a rated location,65,58,7,Y,N,0,0,Warehouse Manager
+HIGH,WH04-PF-0097,WH04,PF,Pick_Face,OVERFLOW,Rebalance overflow units to free usable capacity,64,57,7,N,N,0,0,Warehouse Manager
+HIGH,WH01-PF-0084,WH01,PF,Pick_Face,OVERFLOW,Safety: reduce load or move SKU to a rated location,57,50,7,N,Y,0,0,Warehouse Manager
+HIGH,WH01-PF-0069,WH01,PF,Pick_Face,OVERFLOW,Safety: reduce load or move SKU to a rated location,56,49,7,N,Y,0,0,Warehouse Manager
+HIGH,WH05-PF-0034,WH05,PF,Pick_Face,OVERFLOW,Safety: reduce load or move SKU to a rated location,53,46,7,Y,N,0,0,Warehouse Manager
+HIGH,WH01-SH-0135,WH01,SH,Shelf_Bin,OVERFLOW,Safety: reduce load or move SKU to a rated location,46,39,7,Y,Y,0,0,Warehouse Manager
+HIGH,WH04-SH-0027,WH04,SH,Shelf_Bin,OVERFLOW,Safety: reduce load or move SKU to a rated location,46,39,7,N,Y,0,0,Warehouse Manager
+HIGH,WH01-SH-0098,WH01,SH,Shelf_Bin,OVERFLOW,Safety: reduce load or move SKU to a rated location,44,37,7,Y,Y,0,1,Warehouse Manager
+HIGH,WH02-SH-0078,WH02,SH,Shelf_Bin,OVERFLOW,Safety: reduce load or move SKU to a rated location,42,35,7,Y,N,0,0,Warehouse Manager
+HIGH,WH01-SH-0052,WH01,SH,Shelf_Bin,OVERFLOW,Rebalance overflow units to free usable capacity,38,31,7,N,N,0,0,Warehouse Manager
+HIGH,WH03-SH-0046,WH03,SH,Shelf_Bin,OVERFLOW,Rebalance overflow units to free usable capacity,36,29,7,N,N,0,0,Warehouse Manager
+HIGH,WH05-SH-0140,WH05,SH,Shelf_Bin,BLOCKED_WITH_STOCK,Investigate stock in blocked location; move or quarantine before any release,7,0,7,N,Y,0,1,Warehouse Manager
+HIGH,WH05-PR-0041,WH05,PR,Pallet_Rack,OVERFLOW,Rebalance overflow units to free usable capacity,126,120,6,N,N,0,0,Warehouse Manager
+HIGH,WH02-PR-0211,WH02,PR,Pallet_Rack,OVERFLOW,Rebalance overflow units to free usable capacity,121,115,6,N,N,0,0,Warehouse Manager
+HIGH,WH02-PR-0075,WH02,PR,Pallet_Rack,OVERFLOW,Rebalance overflow units to free usable capacity,120,114,6,N,N,0,0,Warehouse Manager
+HIGH,WH04-PR-0067,WH04,PR,Pallet_Rack,OVERFLOW,Rebalance overflow units to free usable capacity,119,113,6,N,N,0,0,Warehouse Manager
+HIGH,WH02-PR-0138,WH02,PR,Pallet_Rack,OVERFLOW,Rebalance overflow units to free usable capacity,100,94,6,N,N,0,0,Warehouse Manager
+HIGH,WH04-PR-0126,WH04,PR,Pallet_Rack,OVERFLOW,Rebalance overflow units to free usable capacity,97,91,6,N,N,0,0,Warehouse Manager
+HIGH,WH03-PR-0299,WH03,PR,Pallet_Rack,OVERFLOW,Safety: reduce load or move SKU to a rated location,92,86,6,N,Y,0,0,Warehouse Manager
+HIGH,WH01-PF-0082,WH01,PF,Pick_Face,OVERFLOW,Safety: reduce load or move SKU to a rated location,60,54,6,Y,Y,0,0,Warehouse Manager
+HIGH,WH02-PF-0084,WH02,PF,Pick_Face,OVERFLOW,Safety: reduce load or move SKU to a rated location,58,52,6,N,Y,1,0,Warehouse Manager
+HIGH,WH04-PF-0013,WH04,PF,Pick_Face,OVERFLOW,Rebalance overflow units to free usable capacity,55,49,6,N,N,0,0,Warehouse Manager
+HIGH,WH03-PF-0040,WH03,PF,Pick_Face,OVERFLOW,Safety: reduce load or move SKU to a rated location,54,48,6,Y,Y,0,0,Warehouse Manager
+HIGH,WH04-PF-0059,WH04,PF,Pick_Face,OVERFLOW,Safety: reduce load or move SKU to a rated location,46,40,6,Y,Y,0,1,Warehouse Manager
+HIGH,WH04-SH-0041,WH04,SH,Shelf_Bin,OVERFLOW,Rebalance overflow units to free usable capacity,45,39,6,N,N,0,0,Warehouse Manager
+HIGH,WH01-SH-0128,WH01,SH,Shelf_Bin,OVERFLOW,Rebalance overflow units to free usable capacity,44,38,6,N,N,0,0,Warehouse Manager
+HIGH,WH01-SH-0096,WH01,SH,Shelf_Bin,OVERFLOW,Safety: reduce load or move SKU to a rated location,40,34,6,N,Y,0,0,Warehouse Manager
+HIGH,WH04-SH-0067,WH04,SH,Shelf_Bin,OVERFLOW,Rebalance overflow units to free usable capacity,40,34,6,N,N,0,0,Warehouse Manager
+HIGH,WH05-SH-0105,WH05,SH,Shelf_Bin,OVERFLOW,Rebalance overflow units to free usable capacity,36,30,6,N,N,0,0,Warehouse Manager
+HIGH,WH03-SH-0028,WH03,SH,Shelf_Bin,OVERFLOW,Safety: reduce load or move SKU to a rated location,34,28,6,N,Y,0,0,Warehouse Manager
+HIGH,WH05-SH-0146,WH05,SH,Shelf_Bin,OVERFLOW,Rebalance overflow units to free usable capacity,34,28,6,N,N,0,0,Warehouse Manager
+HIGH,WH01-SH-0132,WH01,SH,Shelf_Bin,OVERFLOW,Safety: reduce load or move SKU to a rated location,31,25,6,N,Y,0,0,Warehouse Manager
+HIGH,WH03-SH-0117,WH03,SH,Shelf_Bin,OVERFLOW,Safety: reduce load or move SKU to a rated location,21,15.5,5.5,N,Y,0,0,Warehouse Manager
+HIGH,WH03-PR-0136,WH03,PR,Pallet_Rack,OVERFLOW,Safety: reduce load or move SKU to a rated location,122,117,5,Y,N,0,0,Warehouse Manager
+HIGH,WH01-PR-0198,WH01,PR,Pallet_Rack,OVERFLOW,Safety: reduce load or move SKU to a rated location,116,111,5,Y,N,0,0,Warehouse Manager
+HIGH,WH04-PR-0179,WH04,PR,Pallet_Rack,OVERFLOW,Rebalance overflow units to free usable capacity,99,94,5,N,N,0,0,Warehouse Manager
+HIGH,WH05-PF-0014,WH05,PF,Pick_Face,OVERFLOW,Safety: reduce load or move SKU to a rated location,65,60,5,Y,N,0,0,Warehouse Manager
+HIGH,WH01-PF-0050,WH01,PF,Pick_Face,OVERFLOW,Rebalance overflow units to free usable capacity,61,56,5,N,N,0,0,Warehouse Manager
+HIGH,WH05-PF-0053,WH05,PF,Pick_Face,OVERFLOW,Rebalance overflow units to free usable capacity,58,53,5,N,N,0,0,Warehouse Manager
+HIGH,WH03-PF-0044,WH03,PF,Pick_Face,OVERFLOW,Safety: reduce load or move SKU to a rated location,57,52,5,Y,N,0,0,Warehouse Manager
+HIGH,WH03-PF-0061,WH03,PF,Pick_Face,OVERFLOW,Safety: reduce load or move SKU to a rated location,55,50,5,Y,N,0,1,Warehouse Manager
+HIGH,WH01-PF-0062,WH01,PF,Pick_Face,OVERFLOW,Safety: reduce load or move SKU to a rated location,48,43,5,Y,N,0,0,Warehouse Manager
+HIGH,WH01-SH-0008,WH01,SH,Shelf_Bin,OVERFLOW,Rebalance overflow units to free usable capacity,44,39,5,N,N,1,0,Warehouse Manager
+HIGH,WH04-SH-0108,WH04,SH,Shelf_Bin,OVERFLOW,Safety: reduce load or move SKU to a rated location,40,35,5,N,Y,0,0,Warehouse Manager
+HIGH,WH05-SH-0097,WH05,SH,Shelf_Bin,OVERFLOW,Rebalance overflow units to free usable capacity,40,35,5,N,N,0,0,Warehouse Manager
+HIGH,WH04-SH-0060,WH04,SH,Shelf_Bin,OVERFLOW,Rebalance overflow units to free usable capacity,39,34,5,N,N,0,0,Warehouse Manager
+HIGH,WH04-SH-0043,WH04,SH,Shelf_Bin,OVERFLOW,Rebalance overflow units to free usable capacity,37,32,5,N,N,0,0,Warehouse Manager
+HIGH,WH03-SH-0053,WH03,SH,Shelf_Bin,OVERFLOW,Rebalance overflow units to free usable capacity,36,31,5,N,N,0,0,Warehouse Manager
+HIGH,WH04-SH-0069,WH04,SH,Shelf_Bin,OVERFLOW,Safety: reduce load or move SKU to a rated location,35,30,5,Y,Y,0,0,Warehouse Manager
+HIGH,WH03-SH-0121,WH03,SH,Shelf_Bin,OVERFLOW,Safety: reduce load or move SKU to a rated location,19,14,5,N,Y,0,0,Warehouse Manager
+HIGH,WH03-BF-0029,WH03,BF,Bulk_Floor,OVERFLOW,Rebalance overflow units to free usable capacity,154,150,4,N,N,0,0,Warehouse Manager
+HIGH,WH02-PR-0286,WH02,PR,Pallet_Rack,OVERFLOW,Rebalance overflow units to free usable capacity,120,116,4,N,N,1,0,Warehouse Manager
+HIGH,WH02-PR-0057,WH02,PR,Pallet_Rack,OVERFLOW,Safety: reduce load or move SKU to a rated location,95,91,4,Y,N,0,0,Warehouse Manager
+HIGH,WH04-PR-0025,WH04,PR,Pallet_Rack,OVERFLOW,Rebalance overflow units to free usable capacity,95,91,4,N,N,0,0,Warehouse Manager
+HIGH,WH05-PR-0125,WH05,PR,Pallet_Rack,OVERFLOW,Safety: reduce load or move SKU to a rated location,95,91,4,N,Y,0,0,Warehouse Manager
+HIGH,WH01-PR-0165,WH01,PR,Pallet_Rack,OVERFLOW,Rebalance overflow units to free usable capacity,88,84,4,N,N,0,0,Warehouse Manager
+HIGH,WH03-PR-0073,WH03,PR,Pallet_Rack,OVERFLOW,Rebalance overflow units to free usable capacity,87,83,4,N,N,0,0,Warehouse Manager
+HIGH,WH01-PF-0065,WH01,PF,Pick_Face,OVERFLOW,Safety: reduce load or move SKU to a rated location,62,58,4,Y,Y,0,0,Warehouse Manager
+HIGH,WH03-PF-0048,WH03,PF,Pick_Face,OVERFLOW,Safety: reduce load or move SKU to a rated location,59,55,4,Y,N,0,0,Warehouse Manager
+HIGH,WH02-PF-0041,WH02,PF,Pick_Face,OVERFLOW,Rebalance overflow units to free usable capacity,54,50,4,N,N,0,0,Warehouse Manager
+HIGH,WH01-PF-0083,WH01,PF,Pick_Face,OVERFLOW,Rebalance overflow units to free usable capacity,44,40,4,N,N,0,0,Warehouse Manager
+HIGH,WH02-SH-0011,WH02,SH,Shelf_Bin,OVERFLOW,Safety: reduce load or move SKU to a rated location,44,40,4,Y,Y,0,0,Warehouse Manager
+HIGH,WH03-SH-0019,WH03,SH,Shelf_Bin,OVERFLOW,Safety: reduce load or move SKU to a rated location,44,40,4,N,Y,0,0,Warehouse Manager
+HIGH,WH03-SH-0125,WH03,SH,Shelf_Bin,OVERFLOW,Safety: reduce load or move SKU to a rated location,43,39,4,N,Y,0,0,Warehouse Manager
+HIGH,WH03-SH-0024,WH03,SH,Shelf_Bin,OVERFLOW,Safety: reduce load or move SKU to a rated location,41,37,4,N,Y,0,0,Warehouse Manager
+HIGH,WH02-SH-0060,WH02,SH,Shelf_Bin,OVERFLOW,Safety: reduce load or move SKU to a rated location,38,34,4,Y,N,0,1,Warehouse Manager
+HIGH,WH02-SH-0072,WH02,SH,Shelf_Bin,OVERFLOW,Safety: reduce load or move SKU to a rated location,38,34,4,Y,Y,1,0,Warehouse Manager
+HIGH,WH03-SH-0056,WH03,SH,Shelf_Bin,OVERFLOW,Rebalance overflow units to free usable capacity,38,34,4,N,N,0,0,Warehouse Manager
+HIGH,WH05-SH-0037,WH05,SH,Shelf_Bin,OVERFLOW,Safety: reduce load or move SKU to a rated location,38,34,4,N,Y,0,0,Warehouse Manager
+HIGH,WH05-SH-0136,WH05,SH,Shelf_Bin,OVERFLOW,Rebalance overflow units to free usable capacity,37,33,4,N,N,0,0,Warehouse Manager
+HIGH,WH01-SH-0076,WH01,SH,Shelf_Bin,OVERFLOW,Safety: reduce load or move SKU to a rated location,35,31,4,N,Y,0,0,Warehouse Manager
+HIGH,WH02-SH-0149,WH02,SH,Shelf_Bin,OVERFLOW,Safety: reduce load or move SKU to a rated location,35,31,4,N,Y,0,0,Warehouse Manager
+HIGH,WH02-SH-0012,WH02,SH,Shelf_Bin,OVERFLOW,Rebalance overflow units to free usable capacity,34,30,4,N,N,0,0,Warehouse Manager
+HIGH,WH02-SH-0028,WH02,SH,Shelf_Bin,OVERFLOW,Safety: reduce load or move SKU to a rated location,31,27,4,N,Y,0,0,Warehouse Manager
+HIGH,WH01-SH-0093,WH01,SH,Shelf_Bin,OVERFLOW,Safety: reduce load or move SKU to a rated location,29,25,4,N,Y,0,0,Warehouse Manager
+HIGH,WH04-SH-0026,WH04,SH,Shelf_Bin,OVERFLOW,Safety: reduce load or move SKU to a rated location,29,25,4,Y,Y,0,1,Warehouse Manager
+HIGH,WH05-SH-0118,WH05,SH,Shelf_Bin,OVERFLOW,Safety: reduce load or move SKU to a rated location,29,25,4,N,Y,0,0,Warehouse Manager
+HIGH,WH03-SH-0147,WH03,SH,Shelf_Bin,OVERFLOW,Rebalance overflow units to free usable capacity,16,12.5,3.5,N,N,0,0,Warehouse Manager
+HIGH,WH02-BF-0026,WH02,BF,Bulk_Floor,OVERFLOW,Rebalance overflow units to free usable capacity,129,126,3,N,N,0,0,Warehouse Manager
+HIGH,WH01-PR-0146,WH01,PR,Pallet_Rack,OVERFLOW,Safety: reduce load or move SKU to a rated location,113,110,3,Y,N,0,0,Warehouse Manager
+HIGH,WH03-PR-0160,WH03,PR,Pallet_Rack,OVERFLOW,Rebalance overflow units to free usable capacity,101,98,3,N,N,0,0,Warehouse Manager
+HIGH,WH05-PR-0018,WH05,PR,Pallet_Rack,OVERFLOW,Rebalance overflow units to free usable capacity,98,95,3,N,N,0,0,Warehouse Manager
+HIGH,WH05-PR-0167,WH05,PR,Pallet_Rack,OVERFLOW,Rebalance overflow units to free usable capacity,92,89,3,N,N,0,0,Warehouse Manager
+HIGH,WH02-PR-0139,WH02,PR,Pallet_Rack,OVERFLOW,Rebalance overflow units to free usable capacity,83,80,3,N,N,1,0,Warehouse Manager
+HIGH,WH05-PR-0155,WH05,PR,Pallet_Rack,OVERFLOW,Rebalance overflow units to free usable capacity,83,80,3,N,N,0,0,Warehouse Manager
+HIGH,WH03-PF-0079,WH03,PF,Pick_Face,OVERFLOW,Safety: reduce load or move SKU to a rated location,62,59,3,Y,N,0,0,Warehouse Manager
+HIGH,WH05-PF-0026,WH05,PF,Pick_Face,OVERFLOW,Rebalance overflow units to free usable capacity,60,57,3,N,N,0,0,Warehouse Manager
+HIGH,WH05-PF-0037,WH05,PF,Pick_Face,OVERFLOW,Rebalance overflow units to free usable capacity,60,57,3,N,N,0,0,Warehouse Manager
+HIGH,WH04-PF-0054,WH04,PF,Pick_Face,OVERFLOW,Safety: reduce load or move SKU to a rated location,57,54,3,Y,Y,0,0,Warehouse Manager
+HIGH,WH01-PF-0077,WH01,PF,Pick_Face,OVERFLOW,Rebalance overflow units to free usable capacity,54,51,3,N,N,0,0,Warehouse Manager
+HIGH,WH05-PF-0042,WH05,PF,Pick_Face,OVERFLOW,Safety: reduce load or move SKU to a rated location,53,50,3,N,Y,0,0,Warehouse Manager
+HIGH,WH02-PF-0029,WH02,PF,Pick_Face,OVERFLOW,Safety: reduce load or move SKU to a rated location,51,48,3,N,Y,0,0,Warehouse Manager
+HIGH,WH02-PF-0094,WH02,PF,Pick_Face,OVERFLOW,Rebalance overflow units to free usable capacity,51,48,3,N,N,0,0,Warehouse Manager
+HIGH,WH03-PF-0060,WH03,PF,Pick_Face,OVERFLOW,Safety: reduce load or move SKU to a rated location,45,42,3,N,Y,0,0,Warehouse Manager
+HIGH,WH05-PF-0083,WH05,PF,Pick_Face,OVERFLOW,Safety: reduce load or move SKU to a rated location,44,41,3,Y,Y,0,0,Warehouse Manager
+HIGH,WH01-SH-0124,WH01,SH,Shelf_Bin,OVERFLOW,Rebalance overflow units to free usable capacity,42,39,3,N,N,0,0,Warehouse Manager
+HIGH,WH03-SH-0038,WH03,SH,Shelf_Bin,OVERFLOW,Safety: reduce load or move SKU to a rated location,41,38,3,Y,N,0,1,Warehouse Manager
+HIGH,WH04-SH-0078,WH04,SH,Shelf_Bin,OVERFLOW,Rebalance overflow units to free usable capacity,41,38,3,N,N,0,0,Warehouse Manager
+HIGH,WH05-SH-0067,WH05,SH,Shelf_Bin,OVERFLOW,Rebalance overflow units to free usable capacity,40,37,3,N,N,0,0,Warehouse Manager
+HIGH,WH03-SH-0104,WH03,SH,Shelf_Bin,OVERFLOW,Rebalance overflow units to free usable capacity,37,34,3,N,N,0,0,Warehouse Manager
+HIGH,WH02-SH-0120,WH02,SH,Shelf_Bin,OVERFLOW,Safety: reduce load or move SKU to a rated location,36,33,3,Y,N,0,0,Warehouse Manager
+HIGH,WH03-SH-0044,WH03,SH,Shelf_Bin,OVERFLOW,Rebalance overflow units to free usable capacity,36,33,3,N,N,0,0,Warehouse Manager
+HIGH,WH01-SH-0011,WH01,SH,Shelf_Bin,OVERFLOW,Rebalance overflow units to free usable capacity,35,32,3,N,N,0,0,Warehouse Manager
+HIGH,WH01-SH-0036,WH01,SH,Shelf_Bin,OVERFLOW,Rebalance overflow units to free usable capacity,35,32,3,N,N,0,0,Warehouse Manager
+HIGH,WH01-SH-0117,WH01,SH,Shelf_Bin,OVERFLOW,Safety: reduce load or move SKU to a rated location,35,32,3,Y,Y,0,1,Warehouse Manager
+HIGH,WH04-SH-0011,WH04,SH,Shelf_Bin,OVERFLOW,Rebalance overflow units to free usable capacity,34,31,3,N,N,0,0,Warehouse Manager
+HIGH,WH04-SH-0013,WH04,SH,Shelf_Bin,OVERFLOW,Rebalance overflow units to free usable capacity,34,31,3,N,N,0,0,Warehouse Manager
+HIGH,WH05-SH-0086,WH05,SH,Shelf_Bin,OVERFLOW,Safety: reduce load or move SKU to a rated location,34,31,3,Y,Y,0,0,Warehouse Manager
+HIGH,WH02-SH-0025,WH02,SH,Shelf_Bin,OVERFLOW,Rebalance overflow units to free usable capacity,32,29,3,N,N,2,0,Warehouse Manager
+HIGH,WH05-SH-0025,WH05,SH,Shelf_Bin,OVERFLOW,Rebalance overflow units to free usable capacity,31,28,3,N,N,0,0,Warehouse Manager
+HIGH,WH01-SH-0006,WH01,SH,Shelf_Bin,OVERFLOW,Rebalance overflow units to free usable capacity,30,27,3,N,N,0,0,Warehouse Manager
+HIGH,WH03-SH-0115,WH03,SH,Shelf_Bin,OVERFLOW,Rebalance overflow units to free usable capacity,29,26,3,N,N,0,0,Warehouse Manager
+HIGH,WH02-SH-0055,WH02,SH,Shelf_Bin,OVERFLOW,Safety: reduce load or move SKU to a rated location,28,25,3,N,Y,0,0,Warehouse Manager
+HIGH,WH05-SH-0033,WH05,SH,Shelf_Bin,OVERFLOW,Safety: reduce load or move SKU to a rated location,23,20,3,Y,N,0,1,Warehouse Manager
+HIGH,WH01-BF-0006,WH01,BF,Bulk_Floor,OVERFLOW,Safety: reduce load or move SKU to a rated location,158,156,2,N,Y,0,0,Warehouse Manager
+HIGH,WH02-PR-0072,WH02,PR,Pallet_Rack,OVERFLOW,Rebalance overflow units to free usable capacity,111,109,2,N,N,0,0,Warehouse Manager
+HIGH,WH02-PR-0132,WH02,PR,Pallet_Rack,OVERFLOW,Rebalance overflow units to free usable capacity,96,94,2,N,N,1,0,Warehouse Manager
+HIGH,WH02-PR-0147,WH02,PR,Pallet_Rack,OVERFLOW,Rebalance overflow units to free usable capacity,83,81,2,N,N,0,0,Warehouse Manager
+HIGH,WH03-PR-0270,WH03,PR,Pallet_Rack,OVERFLOW,Rebalance overflow units to free usable capacity,83,81,2,N,N,0,0,Warehouse Manager
+HIGH,WH01-PF-0011,WH01,PF,Pick_Face,OVERFLOW,Safety: reduce load or move SKU to a rated location,61,59,2,Y,N,1,0,Warehouse Manager
+HIGH,WH01-PF-0060,WH01,PF,Pick_Face,OVERFLOW,Safety: reduce load or move SKU to a rated location,59,57,2,N,Y,0,0,Warehouse Manager
+HIGH,WH02-PF-0007,WH02,PF,Pick_Face,OVERFLOW,Safety: reduce load or move SKU to a rated location,54,52,2,Y,N,0,0,Warehouse Manager
+HIGH,WH01-PF-0072,WH01,PF,Pick_Face,OVERFLOW,Rebalance overflow units to free usable capacity,52,50,2,N,N,0,0,Warehouse Manager
+HIGH,WH03-PF-0050,WH03,PF,Pick_Face,OVERFLOW,Safety: reduce load or move SKU to a rated location,51,49,2,Y,Y,0,0,Warehouse Manager
+HIGH,WH03-PF-0008,WH03,PF,Pick_Face,OVERFLOW,Rebalance overflow units to free usable capacity,49,47,2,N,N,0,0,Warehouse Manager
+HIGH,WH02-PF-0037,WH02,PF,Pick_Face,OVERFLOW,Safety: reduce load or move SKU to a rated location,47,45,2,Y,N,0,0,Warehouse Manager
+HIGH,WH04-PF-0068,WH04,PF,Pick_Face,OVERFLOW,Rebalance overflow units to free usable capacity,47,45,2,N,N,0,0,Warehouse Manager
+HIGH,WH03-PF-0064,WH03,PF,Pick_Face,OVERFLOW,Safety: reduce load or move SKU to a rated location,46,44,2,Y,Y,1,0,Warehouse Manager
+HIGH,WH05-PF-0009,WH05,PF,Pick_Face,OVERFLOW,Rebalance overflow units to free usable capacity,46,44,2,N,N,0,0,Warehouse Manager
+HIGH,WH02-PF-0052,WH02,PF,Pick_Face,OVERFLOW,Rebalance overflow units to free usable capacity,45,43,2,N,N,0,0,Warehouse Manager
+HIGH,WH04-PF-0015,WH04,PF,Pick_Face,OVERFLOW,Rebalance overflow units to free usable capacity,45,43,2,N,N,0,0,Warehouse Manager
+HIGH,WH04-PF-0055,WH04,PF,Pick_Face,OVERFLOW,Rebalance overflow units to free usable capacity,44,42,2,N,N,0,0,Warehouse Manager
+HIGH,WH04-PF-0029,WH04,PF,Pick_Face,OVERFLOW,Rebalance overflow units to free usable capacity,43,41,2,N,N,0,0,Warehouse Manager
+HIGH,WH05-PF-0039,WH05,PF,Pick_Face,OVERFLOW,Rebalance overflow units to free usable capacity,43,41,2,N,N,0,0,Warehouse Manager
+HIGH,WH02-SH-0102,WH02,SH,Shelf_Bin,OVERFLOW,Rebalance overflow units to free usable capacity,41,39,2,N,N,0,0,Warehouse Manager
+HIGH,WH05-SH-0093,WH05,SH,Shelf_Bin,OVERFLOW,Rebalance overflow units to free usable capacity,41,39,2,N,N,1,0,Warehouse Manager
+HIGH,WH02-SH-0054,WH02,SH,Shelf_Bin,OVERFLOW,Rebalance overflow units to free usable capacity,39,37,2,N,N,0,0,Warehouse Manager
+HIGH,WH03-SH-0101,WH03,SH,Shelf_Bin,OVERFLOW,Safety: reduce load or move SKU to a rated location,36,34,2,N,Y,0,0,Warehouse Manager
+HIGH,WH02-SH-0034,WH02,SH,Shelf_Bin,OVERFLOW,Rebalance overflow units to free usable capacity,35,33,2,N,N,0,0,Warehouse Manager
+HIGH,WH02-SH-0081,WH02,SH,Shelf_Bin,OVERFLOW,Safety: reduce load or move SKU to a rated location,34,32,2,Y,N,0,0,Warehouse Manager
+HIGH,WH04-SH-0126,WH04,SH,Shelf_Bin,OVERFLOW,Rebalance overflow units to free usable capacity,33,31,2,N,N,0,0,Warehouse Manager
+HIGH,WH05-SH-0145,WH05,SH,Shelf_Bin,OVERFLOW,Rebalance overflow units to free usable capacity,33,31,2,N,N,0,0,Warehouse Manager
+HIGH,WH02-SH-0008,WH02,SH,Shelf_Bin,OVERFLOW,Rebalance overflow units to free usable capacity,32,30,2,N,N,1,0,Warehouse Manager
+HIGH,WH03-SH-0029,WH03,SH,Shelf_Bin,OVERFLOW,Rebalance overflow units to free usable capacity,31,29,2,N,N,0,0,Warehouse Manager
+HIGH,WH04-SH-0007,WH04,SH,Shelf_Bin,OVERFLOW,Rebalance overflow units to free usable capacity,30,28,2,N,N,0,0,Warehouse Manager
+HIGH,WH02-SH-0038,WH02,SH,Shelf_Bin,OVERFLOW,Rebalance overflow units to free usable capacity,27,25,2,N,N,0,0,Warehouse Manager
+HIGH,WH05-SH-0026,WH05,SH,Shelf_Bin,OVERFLOW,Safety: reduce load or move SKU to a rated location,27,25,2,Y,N,0,1,Warehouse Manager
+HIGH,WH02-BF-0046,WH02,BF,Bulk_Floor,OVERFLOW,Safety: reduce load or move SKU to a rated location,122,121,1,Y,Y,0,0,Warehouse Manager
+HIGH,WH03-PR-0234,WH03,PR,Pallet_Rack,OVERFLOW,Rebalance overflow units to free usable capacity,120,119,1,N,N,0,0,Warehouse Manager
+HIGH,WH03-PR-0017,WH03,PR,Pallet_Rack,OVERFLOW,Rebalance overflow units to free usable capacity,116,115,1,N,N,0,0,Warehouse Manager
+HIGH,WH04-PR-0071,WH04,PR,Pallet_Rack,OVERFLOW,Safety: reduce load or move SKU to a rated location,94,93,1,N,Y,0,0,Warehouse Manager
+HIGH,WH03-PR-0184,WH03,PR,Pallet_Rack,OVERFLOW,Rebalance overflow units to free usable capacity,87,86,1,N,N,0,0,Warehouse Manager
+HIGH,WH01-PR-0177,WH01,PR,Pallet_Rack,OVERFLOW,Rebalance overflow units to free usable capacity,86,85,1,N,N,0,0,Warehouse Manager
+HIGH,WH02-PF-0089,WH02,PF,Pick_Face,OVERFLOW,Rebalance overflow units to free usable capacity,61,60,1,N,N,0,0,Warehouse Manager
+HIGH,WH01-PF-0035,WH01,PF,Pick_Face,OVERFLOW,Safety: reduce load or move SKU to a rated location,58,57,1,N,Y,0,0,Warehouse Manager
+HIGH,WH01-PF-0002,WH01,PF,Pick_Face,OVERFLOW,Rebalance overflow units to free usable capacity,52,51,1,N,N,0,0,Warehouse Manager
+HIGH,WH04-PF-0069,WH04,PF,Pick_Face,OVERFLOW,Rebalance overflow units to free usable capacity,50,49,1,N,N,0,0,Warehouse Manager
+HIGH,WH04-PF-0093,WH04,PF,Pick_Face,OVERFLOW,Rebalance overflow units to free usable capacity,50,49,1,N,N,0,0,Warehouse Manager
+HIGH,WH05-PF-0075,WH05,PF,Pick_Face,OVERFLOW,Safety: reduce load or move SKU to a rated location,49,48,1,Y,N,0,0,Warehouse Manager
+HIGH,WH02-PF-0012,WH02,PF,Pick_Face,OVERFLOW,Rebalance overflow units to free usable capacity,43,42,1,N,N,0,0,Warehouse Manager
+HIGH,WH04-PF-0012,WH04,PF,Pick_Face,OVERFLOW,Rebalance overflow units to free usable capacity,43,42,1,N,N,0,0,Warehouse Manager
+HIGH,WH01-PF-0096,WH01,PF,Pick_Face,OVERFLOW,Rebalance overflow units to free usable capacity,42,41,1,N,N,0,0,Warehouse Manager
+HIGH,WH02-PF-0065,WH02,PF,Pick_Face,OVERFLOW,Rebalance overflow units to free usable capacity,42,41,1,N,N,0,0,Warehouse Manager
+HIGH,WH04-PF-0083,WH04,PF,Pick_Face,OVERFLOW,Safety: reduce load or move SKU to a rated location,42,41,1,Y,N,0,0,Warehouse Manager
+HIGH,WH02-SH-0147,WH02,SH,Shelf_Bin,OVERFLOW,Rebalance overflow units to free usable capacity,41,40,1,N,N,1,0,Warehouse Manager
+HIGH,WH05-SH-0106,WH05,SH,Shelf_Bin,OVERFLOW,Safety: reduce load or move SKU to a rated location,40,39,1,N,Y,0,0,Warehouse Manager
+HIGH,WH03-SH-0126,WH03,SH,Shelf_Bin,OVERFLOW,Rebalance overflow units to free usable capacity,39,38,1,N,N,0,0,Warehouse Manager
+HIGH,WH04-SH-0129,WH04,SH,Shelf_Bin,OVERFLOW,Rebalance overflow units to free usable capacity,39,38,1,N,N,0,0,Warehouse Manager
+HIGH,WH05-SH-0069,WH05,SH,Shelf_Bin,OVERFLOW,Rebalance overflow units to free usable capacity,38,37,1,N,N,0,0,Warehouse Manager
+HIGH,WH04-SH-0079,WH04,SH,Shelf_Bin,OVERFLOW,Safety: reduce load or move SKU to a rated location,34,33,1,N,Y,0,0,Warehouse Manager
+HIGH,WH03-SH-0100,WH03,SH,Shelf_Bin,OVERFLOW,Rebalance overflow units to free usable capacity,33,32,1,N,N,0,0,Warehouse Manager
+HIGH,WH04-SH-0095,WH04,SH,Shelf_Bin,OVERFLOW,Rebalance overflow units to free usable capacity,33,32,1,N,N,0,0,Warehouse Manager
+HIGH,WH01-SH-0119,WH01,SH,Shelf_Bin,OVERFLOW,Rebalance overflow units to free usable capacity,32,31,1,N,N,0,0,Warehouse Manager
+HIGH,WH03-SH-0039,WH03,SH,Shelf_Bin,OVERFLOW,Rebalance overflow units to free usable capacity,32,31,1,N,N,2,0,Warehouse Manager
+HIGH,WH03-SH-0094,WH03,SH,Shelf_Bin,OVERFLOW,Rebalance overflow units to free usable capacity,32,31,1,N,N,0,0,Warehouse Manager
+HIGH,WH01-SH-0063,WH01,SH,Shelf_Bin,OVERFLOW,Safety: reduce load or move SKU to a rated location,31,30,1,N,Y,0,0,Warehouse Manager
+HIGH,WH03-SH-0130,WH03,SH,Shelf_Bin,OVERFLOW,Rebalance overflow units to free usable capacity,31,30,1,N,N,0,0,Warehouse Manager
+HIGH,WH05-SH-0039,WH05,SH,Shelf_Bin,OVERFLOW,Rebalance overflow units to free usable capacity,31,30,1,N,N,0,0,Warehouse Manager
+HIGH,WH05-SH-0060,WH05,SH,Shelf_Bin,OVERFLOW,Rebalance overflow units to free usable capacity,30,29,1,N,N,0,0,Warehouse Manager
+HIGH,WH03-SH-0060,WH03,SH,Shelf_Bin,OVERFLOW,Rebalance overflow units to free usable capacity,29,28,1,N,N,0,0,Warehouse Manager
+HIGH,WH02-SH-0115,WH02,SH,Shelf_Bin,OVERFLOW,Safety: reduce load or move SKU to a rated location,28,27,1,N,Y,0,0,Warehouse Manager
+HIGH,WH03-SH-0109,WH03,SH,Shelf_Bin,OVERFLOW,Rebalance overflow units to free usable capacity,28,27,1,N,N,0,0,Warehouse Manager
+HIGH,WH03-SH-0128,WH03,SH,Shelf_Bin,OVERFLOW,Rebalance overflow units to free usable capacity,28,27,1,N,N,0,0,Warehouse Manager
+HIGH,WH04-SH-0137,WH04,SH,Shelf_Bin,OVERFLOW,Rebalance overflow units to free usable capacity,28,27,1,N,N,0,0,Warehouse Manager
+HIGH,WH02-SH-0049,WH02,SH,Shelf_Bin,OVERFLOW,Safety: reduce load or move SKU to a rated location,27,26,1,N,Y,0,0,Warehouse Manager
+HIGH,WH03-SH-0133,WH03,SH,Shelf_Bin,OVERFLOW,Rebalance overflow units to free usable capacity,27,26,1,N,N,0,0,Warehouse Manager
+HIGH,WH05-SH-0148,WH05,SH,Shelf_Bin,OVERFLOW,Rebalance overflow units to free usable capacity,27,26,1,N,N,0,0,Warehouse Manager
+HIGH,WH01-SH-0053,WH01,SH,Shelf_Bin,OVERFLOW,Rebalance overflow units to free usable capacity,26,25,1,N,N,0,0,Warehouse Manager
+HIGH,WH02-SH-0133,WH02,SH,Shelf_Bin,OVERFLOW,Rebalance overflow units to free usable capacity,26,25,1,N,N,0,0,Warehouse Manager
+HIGH,WH04-SH-0093,WH04,SH,Shelf_Bin,OVERFLOW,Rebalance overflow units to free usable capacity,26,25,1,N,N,0,0,Warehouse Manager
+HIGH,WH02-SH-0027,WH02,SH,Shelf_Bin,OVERFLOW,Rebalance overflow units to free usable capacity,20,19,1,N,N,0,0,Warehouse Manager
+HIGH,WH02-SH-0068,WH02,SH,Shelf_Bin,OVERFLOW,Rebalance overflow units to free usable capacity,20,19,1,N,N,0,0,Warehouse Manager
+HIGH,WH01-PF-0058,WH01,PF,Pick_Face,OVERFLOW,Rebalance overflow units to free usable capacity,26,25.5,0.5,N,N,0,0,Warehouse Manager
+HIGH,WH02-BF-0039,WH02,BF,Bulk_Floor,NEAR_FULL,Safety: reduce load or move SKU to a rated location,156,158,0,Y,N,0,0,Warehouse Manager
+HIGH,WH05-BF-0041,WH05,BF,Bulk_Floor,NEAR_FULL,Safety: reduce load or move SKU to a rated location,156,157,0,N,Y,0,0,Warehouse Manager
+HIGH,WH04-BF-0028,WH04,BF,Bulk_Floor,NEAR_FULL,Safety: reduce load or move SKU to a rated location,151,154,0,Y,N,0,0,Warehouse Manager
+HIGH,WH02-BF-0047,WH02,BF,Bulk_Floor,NEAR_FULL,Safety: reduce load or move SKU to a rated location,150,152,0,Y,Y,0,0,Warehouse Manager
+HIGH,WH04-BF-0025,WH04,BF,Bulk_Floor,NEAR_FULL,Safety: reduce load or move SKU to a rated location,149,156,0,Y,N,0,0,Warehouse Manager
+HIGH,WH02-BF-0006,WH02,BF,Bulk_Floor,NEAR_FULL,Safety: reduce load or move SKU to a rated location,147,149,0,Y,N,0,0,Warehouse Manager
+HIGH,WH01-BF-0004,WH01,BF,Bulk_Floor,NEAR_FULL,Safety: reduce load or move SKU to a rated location,143,146,0,Y,Y,0,0,Warehouse Manager
+HIGH,WH02-BF-0027,WH02,BF,Bulk_Floor,NEAR_FULL,Safety: reduce load or move SKU to a rated location,141,147,0,Y,N,0,0,Warehouse Manager
+HIGH,WH05-BF-0014,WH05,BF,Bulk_Floor,NEAR_FULL,Safety: reduce load or move SKU to a rated location,137,139,0,N,Y,0,0,Warehouse Manager
+HIGH,WH05-BF-0033,WH05,BF,Bulk_Floor,NEAR_FULL,Safety: reduce load or move SKU to a rated location,137,137,0,Y,N,0,0,Warehouse Manager
+HIGH,WH05-BF-0049,WH05,BF,Bulk_Floor,NEAR_FULL,Safety: reduce load or move SKU to a rated location,137,138,0,N,Y,0,0,Warehouse Manager
+HIGH,WH02-BF-0031,WH02,BF,Bulk_Floor,NEAR_FULL,Safety: reduce load or move SKU to a rated location,136,138,0,Y,N,0,0,Warehouse Manager
+HIGH,WH01-BF-0010,WH01,BF,Bulk_Floor,NEAR_FULL,Safety: reduce load or move SKU to a rated location,134,145,0,N,Y,0,0,Warehouse Manager
+HIGH,WH05-BF-0016,WH05,BF,Bulk_Floor,NEAR_FULL,Safety: reduce load or move SKU to a rated location,132,132,0,N,Y,0,0,Warehouse Manager
+HIGH,WH03-BF-0015,WH03,BF,Bulk_Floor,NEAR_FULL,Safety: reduce load or move SKU to a rated location,131,140,0,Y,N,0,0,Warehouse Manager
+HIGH,WH05-BF-0005,WH05,BF,Bulk_Floor,NEAR_FULL,Safety: reduce load or move SKU to a rated location,130,142,0,N,Y,0,0,Warehouse Manager
+HIGH,WH03-BF-0041,WH03,BF,Bulk_Floor,NEAR_FULL,Safety: reduce load or move SKU to a rated location,129,134,0,Y,N,0,0,Warehouse Manager
+HIGH,WH02-BF-0041,WH02,BF,Bulk_Floor,NEAR_FULL,Safety: reduce load or move SKU to a rated location,127,127,0,Y,N,0,0,Warehouse Manager
+HIGH,WH03-BF-0047,WH03,BF,Bulk_Floor,NEAR_FULL,Safety: reduce load or move SKU to a rated location,126,128,0,Y,N,0,0,Warehouse Manager
+HIGH,WH03-BF-0049,WH03,BF,Bulk_Floor,OK,Safety: reduce load or move SKU to a rated location,126,159,0,Y,N,0,0,Warehouse Manager
+HIGH,WH01-BF-0047,WH01,BF,Bulk_Floor,NEAR_FULL,Safety: reduce load or move SKU to a rated location,124,134,0,Y,N,0,0,Warehouse Manager
+HIGH,WH02-BF-0050,WH02,BF,Bulk_Floor,NEAR_FULL,Safety: reduce load or move SKU to a rated location,124,128,0,N,Y,0,0,Warehouse Manager
+HIGH,WH05-BF-0021,WH05,BF,Bulk_Floor,OK,Safety: reduce load or move SKU to a rated location,123,148,0,Y,N,1,0,Warehouse Manager
+HIGH,WH05-BF-0028,WH05,BF,Bulk_Floor,NEAR_FULL,Safety: reduce load or move SKU to a rated location,121,123,0,Y,N,0,0,Warehouse Manager
+HIGH,WH01-PR-0222,WH01,PR,Pallet_Rack,NEAR_FULL,Safety: reduce load or move SKU to a rated location,120,120,0,Y,N,0,0,Warehouse Manager
+HIGH,WH03-PR-0099,WH03,PR,Pallet_Rack,NEAR_FULL,Safety: reduce load or move SKU to a rated location,119,120,0,Y,Y,0,0,Warehouse Manager
+HIGH,WH01-BF-0003,WH01,BF,Bulk_Floor,NEAR_FULL,Safety: reduce load or move SKU to a rated location,118,120,0,Y,N,0,0,Warehouse Manager
+HIGH,WH04-BF-0012,WH04,BF,Bulk_Floor,NEAR_FULL,Safety: reduce load or move SKU to a rated location,116,136,0,N,Y,0,0,Warehouse Manager
+HIGH,WH05-PR-0252,WH05,PR,Pallet_Rack,NEAR_FULL,Safety: reduce load or move SKU to a rated location,116,118,0,Y,N,0,0,Warehouse Manager
+HIGH,WH02-PR-0264,WH02,PR,Pallet_Rack,NEAR_FULL,Safety: reduce load or move SKU to a rated location,115,116,0,Y,N,0,0,Warehouse Manager
+HIGH,WH04-PR-0232,WH04,PR,Pallet_Rack,NEAR_FULL,Safety: reduce load or move SKU to a rated location,115,116,0,Y,N,0,0,Warehouse Manager
+HIGH,WH05-PR-0223,WH05,PR,Pallet_Rack,NEAR_FULL,Safety: reduce load or move SKU to a rated location,115,117,0,N,Y,0,0,Warehouse Manager
+HIGH,WH01-PR-0255,WH01,PR,Pallet_Rack,NEAR_FULL,Safety: reduce load or move SKU to a rated location,114,114,0,Y,Y,0,0,Warehouse Manager
+HIGH,WH02-PR-0069,WH02,PR,Pallet_Rack,NEAR_FULL,Safety: reduce load or move SKU to a rated location,114,116,0,N,Y,0,0,Warehouse Manager
+HIGH,WH02-PR-0173,WH02,PR,Pallet_Rack,NEAR_FULL,Safety: reduce load or move SKU to a rated location,114,115,0,Y,N,0,0,Warehouse Manager
+HIGH,WH02-PR-0291,WH02,PR,Pallet_Rack,NEAR_FULL,Safety: reduce load or move SKU to a rated location,114,118,0,N,Y,1,0,Warehouse Manager
+HIGH,WH03-PR-0105,WH03,PR,Pallet_Rack,NEAR_FULL,Safety: reduce load or move SKU to a rated location,114,116,0,Y,N,0,0,Warehouse Manager
+HIGH,WH03-BF-0022,WH03,BF,Bulk_Floor,OK,Safety: reduce load or move SKU to a rated location,114,135,0,Y,N,0,0,Warehouse Manager
+HIGH,WH04-BF-0015,WH04,BF,Bulk_Floor,NEAR_FULL,Safety: reduce load or move SKU to a rated location,114,131,0,N,Y,0,0,Warehouse Manager
+HIGH,WH01-PR-0235,WH01,PR,Pallet_Rack,NEAR_FULL,Safety: reduce load or move SKU to a rated location,113,118,0,Y,N,0,0,Warehouse Manager
+HIGH,WH03-PR-0053,WH03,PR,Pallet_Rack,NEAR_FULL,Safety: reduce load or move SKU to a rated location,113,120,0,N,Y,0,0,Warehouse Manager
+HIGH,WH04-PR-0182,WH04,PR,Pallet_Rack,NEAR_FULL,Safety: reduce load or move SKU to a rated location,113,119,0,Y,N,0,0,Warehouse Manager
+HIGH,WH01-PR-0091,WH01,PR,Pallet_Rack,NEAR_FULL,Safety: reduce load or move SKU to a rated location,112,114,0,N,Y,0,0,Warehouse Manager
+HIGH,WH03-PR-0127,WH03,PR,Pallet_Rack,NEAR_FULL,Safety: reduce load or move SKU to a rated location,112,113,0,Y,Y,0,0,Warehouse Manager
+HIGH,WH04-PR-0034,WH04,PR,Pallet_Rack,NEAR_FULL,Safety: reduce load or move SKU to a rated location,112,113,0,Y,N,0,0,Warehouse Manager
+HIGH,WH05-PR-0205,WH05,PR,Pallet_Rack,NEAR_FULL,Safety: reduce load or move SKU to a rated location,112,114,0,Y,Y,0,0,Warehouse Manager
+HIGH,WH01-PR-0134,WH01,PR,Pallet_Rack,NEAR_FULL,Safety: reduce load or move SKU to a rated location,111,113,0,N,Y,0,0,Warehouse Manager
+HIGH,WH02-PR-0212,WH02,PR,Pallet_Rack,NEAR_FULL,Safety: reduce load or move SKU to a rated location,111,112,0,Y,N,1,0,Warehouse Manager
+HIGH,WH03-PR-0043,WH03,PR,Pallet_Rack,NEAR_FULL,Safety: reduce load or move SKU to a rated location,111,118,0,Y,N,0,0,Warehouse Manager
+HIGH,WH03-PR-0128,WH03,PR,Pallet_Rack,NEAR_FULL,Safety: reduce load or move SKU to a rated location,111,113,0,Y,N,0,0,Warehouse Manager
+HIGH,WH03-PR-0229,WH03,PR,Pallet_Rack,NEAR_FULL,Safety: reduce load or move SKU to a rated location,111,113,0,N,Y,0,0,Warehouse Manager
+HIGH,WH05-PR-0262,WH05,PR,Pallet_Rack,NEAR_FULL,Safety: reduce load or move SKU to a rated location,111,119,0,N,Y,0,0,Warehouse Manager
+HIGH,WH01-PR-0252,WH01,PR,Pallet_Rack,NEAR_FULL,Safety: reduce load or move SKU to a rated location,110,111,0,Y,Y,0,0,Warehouse Manager
+HIGH,WH02-PR-0295,WH02,PR,Pallet_Rack,NEAR_FULL,Safety: reduce load or move SKU to a rated location,110,116,0,Y,N,0,0,Warehouse Manager
+HIGH,WH03-PR-0002,WH03,PR,Pallet_Rack,NEAR_FULL,Safety: reduce load or move SKU to a rated location,110,115,0,Y,N,0,0,Warehouse Manager
+HIGH,WH03-PR-0038,WH03,PR,Pallet_Rack,NEAR_FULL,Safety: reduce load or move SKU to a rated location,110,117,0,Y,N,0,0,Warehouse Manager
+HIGH,WH03-PR-0217,WH03,PR,Pallet_Rack,NEAR_FULL,Safety: reduce load or move SKU to a rated location,110,111,0,Y,N,0,0,Warehouse Manager
+HIGH,WH03-PR-0281,WH03,PR,Pallet_Rack,NEAR_FULL,Safety: reduce load or move SKU to a rated location,110,112,0,N,Y,0,0,Warehouse Manager
+HIGH,WH01-PR-0004,WH01,PR,Pallet_Rack,NEAR_FULL,Safety: reduce load or move SKU to a rated location,109,111,0,Y,Y,0,0,Warehouse Manager
+HIGH,WH02-PR-0258,WH02,PR,Pallet_Rack,NEAR_FULL,Safety: reduce load or move SKU to a rated location,109,111,0,Y,N,0,0,Warehouse Manager
+HIGH,WH03-PR-0197,WH03,PR,Pallet_Rack,NEAR_FULL,Safety: reduce load or move SKU to a rated location,109,116,0,N,Y,0,0,Warehouse Manager
+HIGH,WH03-PR-0260,WH03,PR,Pallet_Rack,NEAR_FULL,Safety: reduce load or move SKU to a rated location,109,115,0,Y,N,0,0,Warehouse Manager
+HIGH,WH04-PR-0040,WH04,PR,Pallet_Rack,NEAR_FULL,Safety: reduce load or move SKU to a rated location,109,109,0,Y,N,0,0,Warehouse Manager
+HIGH,WH05-PR-0049,WH05,PR,Pallet_Rack,NEAR_FULL,Safety: reduce load or move SKU to a rated location,109,114,0,Y,N,0,0,Warehouse Manager
+HIGH,WH05-PR-0064,WH05,PR,Pallet_Rack,NEAR_FULL,Safety: reduce load or move SKU to a rated location,109,111,0,Y,Y,0,0,Warehouse Manager
+HIGH,WH05-PR-0199,WH05,PR,Pallet_Rack,NEAR_FULL,Safety: reduce load or move SKU to a rated location,109,110,0,N,Y,0,0,Warehouse Manager
+HIGH,WH05-PR-0249,WH05,PR,Pallet_Rack,NEAR_FULL,Safety: reduce load or move SKU to a rated location,109,111,0,N,Y,0,0,Warehouse Manager
+HIGH,WH01-PR-0297,WH01,PR,Pallet_Rack,NEAR_FULL,Safety: reduce load or move SKU to a rated location,108,116,0,Y,N,0,0,Warehouse Manager
+HIGH,WH03-PR-0233,WH03,PR,Pallet_Rack,NEAR_FULL,Safety: reduce load or move SKU to a rated location,108,114,0,Y,N,0,0,Warehouse Manager
+HIGH,WH03-PR-0239,WH03,PR,Pallet_Rack,NEAR_FULL,Safety: reduce load or move SKU to a rated location,108,108,0,Y,N,0,0,Warehouse Manager
+HIGH,WH04-PR-0210,WH04,PR,Pallet_Rack,NEAR_FULL,Safety: reduce load or move SKU to a rated location,108,117,0,N,Y,0,0,Warehouse Manager
+HIGH,WH05-PR-0007,WH05,PR,Pallet_Rack,NEAR_FULL,Safety: reduce load or move SKU to a rated location,108,118,0,N,Y,0,0,Warehouse Manager
+HIGH,WH02-PR-0180,WH02,PR,Pallet_Rack,NEAR_FULL,Safety: reduce load or move SKU to a rated location,107,108,0,N,Y,0,0,Warehouse Manager
+HIGH,WH03-PR-0054,WH03,PR,Pallet_Rack,NEAR_FULL,Safety: reduce load or move SKU to a rated location,107,110,0,Y,N,0,0,Warehouse Manager
+HIGH,WH04-PR-0079,WH04,PR,Pallet_Rack,NEAR_FULL,Safety: reduce load or move SKU to a rated location,106,116,0,Y,N,0,0,Warehouse Manager
+HIGH,WH01-PR-0270,WH01,PR,Pallet_Rack,NEAR_FULL,Safety: reduce load or move SKU to a rated location,105,112,0,N,Y,0,0,Warehouse Manager
+HIGH,WH03-PR-0267,WH03,PR,Pallet_Rack,NEAR_FULL,Safety: reduce load or move SKU to a rated location,105,106,0,Y,N,0,0,Warehouse Manager
+HIGH,WH04-PR-0019,WH04,PR,Pallet_Rack,NEAR_FULL,Safety: reduce load or move SKU to a rated location,105,120,0,Y,N,0,0,Warehouse Manager
+HIGH,WH01-PR-0276,WH01,PR,Pallet_Rack,NEAR_FULL,Safety: reduce load or move SKU to a rated location,104,120,0,Y,N,0,0,Warehouse Manager
+HIGH,WH04-PR-0211,WH04,PR,Pallet_Rack,NEAR_FULL,Safety: reduce load or move SKU to a rated location,104,120,0,N,Y,0,0,Warehouse Manager
+HIGH,WH01-PR-0284,WH01,PR,Pallet_Rack,NEAR_FULL,Safety: reduce load or move SKU to a rated location,103,109,0,Y,Y,0,0,Warehouse Manager
+HIGH,WH03-PR-0108,WH03,PR,Pallet_Rack,NEAR_FULL,Safety: reduce load or move SKU to a rated location,103,109,0,Y,N,0,0,Warehouse Manager
+HIGH,WH01-PR-0278,WH01,PR,Pallet_Rack,NEAR_FULL,Safety: reduce load or move SKU to a rated location,102,105,0,Y,N,1,0,Warehouse Manager
+HIGH,WH03-PR-0198,WH03,PR,Pallet_Rack,NEAR_FULL,Safety: reduce load or move SKU to a rated location,102,102,0,N,Y,0,0,Warehouse Manager
+HIGH,WH01-PR-0161,WH01,PR,Pallet_Rack,NEAR_FULL,Safety: reduce load or move SKU to a rated location,101,113,0,N,Y,0,0,Warehouse Manager
+HIGH,WH01-PR-0300,WH01,PR,Pallet_Rack,NEAR_FULL,Safety: reduce load or move SKU to a rated location,101,108,0,Y,N,0,0,Warehouse Manager
+HIGH,WH02-PR-0083,WH02,PR,Pallet_Rack,NEAR_FULL,Safety: reduce load or move SKU to a rated location,101,118,0,Y,N,0,0,Warehouse Manager
+HIGH,WH04-PR-0042,WH04,PR,Pallet_Rack,NEAR_FULL,Safety: reduce load or move SKU to a rated location,101,102,0,Y,N,0,0,Warehouse Manager
+HIGH,WH04-PR-0260,WH04,PR,Pallet_Rack,NEAR_FULL,Safety: reduce load or move SKU to a rated location,101,101,0,N,Y,0,0,Warehouse Manager
+HIGH,WH05-PR-0026,WH05,PR,Pallet_Rack,NEAR_FULL,Safety: reduce load or move SKU to a rated location,101,108,0,Y,N,0,0,Warehouse Manager
+HIGH,WH05-PR-0238,WH05,PR,Pallet_Rack,NEAR_FULL,Safety: reduce load or move SKU to a rated location,101,106,0,Y,N,0,0,Warehouse Manager
+HIGH,WH01-PR-0075,WH01,PR,Pallet_Rack,NEAR_FULL,Safety: reduce load or move SKU to a rated location,100,112,0,N,Y,0,0,Warehouse Manager
+HIGH,WH01-PR-0293,WH01,PR,Pallet_Rack,NEAR_FULL,Safety: reduce load or move SKU to a rated location,100,100,0,N,Y,0,0,Warehouse Manager
+HIGH,WH02-PR-0190,WH02,PR,Pallet_Rack,NEAR_FULL,Safety: reduce load or move SKU to a rated location,100,104,0,N,Y,0,0,Warehouse Manager
+HIGH,WH01-PR-0127,WH01,PR,Pallet_Rack,NEAR_FULL,Safety: reduce load or move SKU to a rated location,99,106,0,N,Y,0,0,Warehouse Manager
+HIGH,WH03-PR-0064,WH03,PR,Pallet_Rack,NEAR_FULL,Safety: reduce load or move SKU to a rated location,99,100,0,Y,N,1,0,Warehouse Manager
+HIGH,WH05-PR-0259,WH05,PR,Pallet_Rack,NEAR_FULL,Safety: reduce load or move SKU to a rated location,98,106,0,N,Y,0,0,Warehouse Manager
+HIGH,WH03-PR-0219,WH03,PR,Pallet_Rack,NEAR_FULL,Safety: reduce load or move SKU to a rated location,97,114,0,Y,N,0,0,Warehouse Manager
+HIGH,WH04-PR-0035,WH04,PR,Pallet_Rack,NEAR_FULL,Safety: reduce load or move SKU to a rated location,97,97,0,Y,N,0,0,Warehouse Manager
+HIGH,WH04-PR-0058,WH04,PR,Pallet_Rack,NEAR_FULL,Safety: reduce load or move SKU to a rated location,97,100,0,Y,N,0,0,Warehouse Manager
+HIGH,WH05-PR-0224,WH05,PR,Pallet_Rack,NEAR_FULL,Safety: reduce load or move SKU to a rated location,97,100,0,N,Y,0,0,Warehouse Manager
+HIGH,WH05-BF-0015,WH05,BF,Bulk_Floor,OK,Safety: reduce load or move SKU to a rated location,97,149,0,Y,N,0,0,Warehouse Manager
+HIGH,WH01-PR-0057,WH01,PR,Pallet_Rack,NEAR_FULL,Safety: reduce load or move SKU to a rated location,96,100,0,N,Y,0,0,Warehouse Manager
+HIGH,WH02-PR-0112,WH02,PR,Pallet_Rack,NEAR_FULL,Safety: reduce load or move SKU to a rated location,96,100,0,Y,N,0,0,Warehouse Manager
+HIGH,WH02-PR-0217,WH02,PR,Pallet_Rack,OK,Safety: reduce load or move SKU to a rated location,96,119,0,Y,N,0,0,Warehouse Manager
+HIGH,WH03-PR-0254,WH03,PR,Pallet_Rack,OK,Safety: reduce load or move SKU to a rated location,96,119,0,Y,N,0,0,Warehouse Manager
+HIGH,WH04-PR-0088,WH04,PR,Pallet_Rack,NEAR_FULL,Safety: reduce load or move SKU to a rated location,96,99,0,N,Y,0,0,Warehouse Manager
+HIGH,WH05-PR-0128,WH05,PR,Pallet_Rack,NEAR_FULL,Safety: reduce load or move SKU to a rated location,96,104,0,Y,N,0,0,Warehouse Manager
+HIGH,WH01-PR-0249,WH01,PR,Pallet_Rack,NEAR_FULL,Safety: reduce load or move SKU to a rated location,95,96,0,N,Y,0,0,Warehouse Manager
+HIGH,WH02-PR-0160,WH02,PR,Pallet_Rack,NEAR_FULL,Safety: reduce load or move SKU to a rated location,95,111,0,Y,N,0,0,Warehouse Manager
+HIGH,WH03-PR-0278,WH03,PR,Pallet_Rack,NEAR_FULL,Safety: reduce load or move SKU to a rated location,95,97,0,Y,N,0,0,Warehouse Manager
+HIGH,WH02-PR-0184,WH02,PR,Pallet_Rack,NEAR_FULL,Safety: reduce load or move SKU to a rated location,94,104,0,Y,N,0,0,Warehouse Manager
+HIGH,WH03-PR-0057,WH03,PR,Pallet_Rack,NEAR_FULL,Safety: reduce load or move SKU to a rated location,94,95,0,N,Y,0,0,Warehouse Manager
+HIGH,WH03-PR-0059,WH03,PR,Pallet_Rack,OK,Safety: reduce load or move SKU to a rated location,94,114,0,Y,N,0,0,Warehouse Manager
+HIGH,WH03-PR-0139,WH03,PR,Pallet_Rack,NEAR_FULL,Safety: reduce load or move SKU to a rated location,94,96,0,N,Y,0,0,Warehouse Manager
+HIGH,WH04-PR-0064,WH04,PR,Pallet_Rack,NEAR_FULL,Safety: reduce load or move SKU to a rated location,94,109,0,N,Y,0,0,Warehouse Manager
+HIGH,WH01-PR-0122,WH01,PR,Pallet_Rack,NEAR_FULL,Safety: reduce load or move SKU to a rated location,93,97,0,N,Y,0,0,Warehouse Manager
+HIGH,WH01-PR-0163,WH01,PR,Pallet_Rack,OK,Safety: reduce load or move SKU to a rated location,93,113,0,Y,N,0,0,Warehouse Manager
+HIGH,WH01-PR-0241,WH01,PR,Pallet_Rack,NEAR_FULL,Safety: reduce load or move SKU to a rated location,93,101,0,N,Y,0,0,Warehouse Manager
+HIGH,WH02-PR-0100,WH02,PR,Pallet_Rack,NEAR_FULL,Safety: reduce load or move SKU to a rated location,93,94,0,N,Y,0,0,Warehouse Manager
+HIGH,WH02-PR-0272,WH02,PR,Pallet_Rack,OK,Safety: reduce load or move SKU to a rated location,93,114,0,Y,N,0,0,Warehouse Manager
+HIGH,WH04-PR-0106,WH04,PR,Pallet_Rack,NEAR_FULL,Safety: reduce load or move SKU to a rated location,93,94,0,N,Y,0,0,Warehouse Manager
+HIGH,WH05-PR-0066,WH05,PR,Pallet_Rack,OK,Safety: reduce load or move SKU to a rated location,93,112,0,Y,N,0,0,Warehouse Manager
+HIGH,WH05-PR-0247,WH05,PR,Pallet_Rack,OK,Safety: reduce load or move SKU to a rated location,92,110,0,Y,N,0,0,Warehouse Manager
+HIGH,WH01-PR-0289,WH01,PR,Pallet_Rack,OK,Safety: reduce load or move SKU to a rated location,91,113,0,Y,N,0,1,Warehouse Manager
+HIGH,WH02-PR-0260,WH02,PR,Pallet_Rack,NEAR_FULL,Safety: reduce load or move SKU to a rated location,90,102,0,Y,N,0,0,Warehouse Manager
+HIGH,WH04-PR-0206,WH04,PR,Pallet_Rack,NEAR_FULL,Safety: reduce load or move SKU to a rated location,90,97,0,N,Y,0,0,Warehouse Manager
+HIGH,WH05-PR-0168,WH05,PR,Pallet_Rack,NEAR_FULL,Safety: reduce load or move SKU to a rated location,90,102,0,N,Y,0,0,Warehouse Manager
+HIGH,WH02-PR-0029,WH02,PR,Pallet_Rack,NEAR_FULL,Safety: reduce load or move SKU to a rated location,89,92,0,N,Y,0,0,Warehouse Manager
+HIGH,WH03-PR-0242,WH03,PR,Pallet_Rack,OK,Safety: reduce load or move SKU to a rated location,89,111,0,Y,N,0,0,Warehouse Manager
+HIGH,WH05-PR-0077,WH05,PR,Pallet_Rack,NEAR_FULL,Safety: reduce load or move SKU to a rated location,89,91,0,N,Y,0,0,Warehouse Manager
+HIGH,WH05-PR-0121,WH05,PR,Pallet_Rack,NEAR_FULL,Safety: reduce load or move SKU to a rated location,89,94,0,N,Y,0,0,Warehouse Manager
+HIGH,WH02-PR-0027,WH02,PR,Pallet_Rack,NEAR_FULL,Safety: reduce load or move SKU to a rated location,88,90,0,N,Y,0,0,Warehouse Manager
+HIGH,WH03-PR-0023,WH03,PR,Pallet_Rack,OK,Safety: reduce load or move SKU to a rated location,88,105,0,N,Y,0,0,Warehouse Manager
+HIGH,WH03-PR-0192,WH03,PR,Pallet_Rack,NEAR_FULL,Safety: reduce load or move SKU to a rated location,88,100,0,Y,N,0,0,Warehouse Manager
+HIGH,WH04-PR-0147,WH04,PR,Pallet_Rack,NEAR_FULL,Safety: reduce load or move SKU to a rated location,88,95,0,N,Y,0,0,Warehouse Manager
+HIGH,WH04-PR-0242,WH04,PR,Pallet_Rack,OK,Safety: reduce load or move SKU to a rated location,87,115,0,Y,N,0,0,Warehouse Manager
+HIGH,WH05-PR-0058,WH05,PR,Pallet_Rack,NEAR_FULL,Safety: reduce load or move SKU to a rated location,87,89,0,N,Y,0,0,Warehouse Manager
+HIGH,WH01-PR-0296,WH01,PR,Pallet_Rack,NEAR_FULL,Safety: reduce load or move SKU to a rated location,86,86,0,N,Y,0,0,Warehouse Manager
+HIGH,WH02-PR-0035,WH02,PR,Pallet_Rack,OK,Safety: reduce load or move SKU to a rated location,85,103,0,N,Y,0,0,Warehouse Manager
+HIGH,WH02-PR-0250,WH02,PR,Pallet_Rack,NEAR_FULL,Safety: reduce load or move SKU to a rated location,85,87,0,N,Y,0,0,Warehouse Manager
+HIGH,WH03-PR-0230,WH03,PR,Pallet_Rack,NEAR_FULL,Safety: reduce load or move SKU to a rated location,85,100,0,Y,N,0,0,Warehouse Manager
+HIGH,WH04-PR-0010,WH04,PR,Pallet_Rack,NEAR_FULL,Safety: reduce load or move SKU to a rated location,85,86,0,N,Y,0,0,Warehouse Manager
+HIGH,WH01-PR-0169,WH01,PR,Pallet_Rack,NEAR_FULL,Safety: reduce load or move SKU to a rated location,84,85,0,N,Y,0,0,Warehouse Manager
+HIGH,WH02-PR-0162,WH02,PR,Pallet_Rack,NEAR_FULL,Safety: reduce load or move SKU to a rated location,84,94,0,Y,N,0,0,Warehouse Manager
+HIGH,WH04-PR-0167,WH04,PR,Pallet_Rack,NEAR_FULL,Safety: reduce load or move SKU to a rated location,84,86,0,N,Y,0,0,Warehouse Manager
+HIGH,WH01-PR-0151,WH01,PR,Pallet_Rack,NEAR_FULL,Safety: reduce load or move SKU to a rated location,83,84,0,N,Y,0,0,Warehouse Manager
+HIGH,WH02-PR-0053,WH02,PR,Pallet_Rack,OK,Safety: reduce load or move SKU to a rated location,83,105,0,Y,N,1,0,Warehouse Manager
+HIGH,WH04-PR-0073,WH04,PR,Pallet_Rack,NEAR_FULL,Safety: reduce load or move SKU to a rated location,83,91,0,Y,N,0,0,Warehouse Manager
+HIGH,WH04-PR-0233,WH04,PR,Pallet_Rack,NEAR_FULL,Safety: reduce load or move SKU to a rated location,83,84,0,Y,N,0,0,Warehouse Manager
+HIGH,WH01-PR-0116,WH01,PR,Pallet_Rack,NEAR_FULL,Safety: reduce load or move SKU to a rated location,81,82,0,N,Y,1,0,Warehouse Manager
+HIGH,WH01-PR-0299,WH01,PR,Pallet_Rack,NEAR_FULL,Safety: reduce load or move SKU to a rated location,81,81,0,Y,Y,0,0,Warehouse Manager
+HIGH,WH02-PR-0164,WH02,PR,Pallet_Rack,OK,Safety: reduce load or move SKU to a rated location,81,117,0,Y,N,0,0,Warehouse Manager
+HIGH,WH04-PR-0014,WH04,PR,Pallet_Rack,NEAR_FULL,Safety: reduce load or move SKU to a rated location,81,82,0,N,Y,0,0,Warehouse Manager
+HIGH,WH05-PR-0050,WH05,PR,Pallet_Rack,NEAR_FULL,Safety: reduce load or move SKU to a rated location,81,81,0,N,Y,0,0,Warehouse Manager
+HIGH,WH01-PR-0073,WH01,PR,Pallet_Rack,OK,Safety: reduce load or move SKU to a rated location,80,118,0,Y,N,0,1,Warehouse Manager
+HIGH,WH03-PR-0085,WH03,PR,Pallet_Rack,NEAR_FULL,Safety: reduce load or move SKU to a rated location,80,83,0,N,Y,0,0,Warehouse Manager
+HIGH,WH03-PR-0145,WH03,PR,Pallet_Rack,NEAR_FULL,Safety: reduce load or move SKU to a rated location,80,86,0,N,Y,0,0,Warehouse Manager
+HIGH,WH04-PR-0059,WH04,PR,Pallet_Rack,NEAR_FULL,Safety: reduce load or move SKU to a rated location,80,81,0,N,Y,0,0,Warehouse Manager
+HIGH,WH02-PR-0277,WH02,PR,Pallet_Rack,NEAR_FULL,Safety: reduce load or move SKU to a rated location,79,80,0,N,Y,0,0,Warehouse Manager
+HIGH,WH05-PR-0207,WH05,PR,Pallet_Rack,NEAR_FULL,Safety: reduce load or move SKU to a rated location,78,83,0,N,Y,0,0,Warehouse Manager
+HIGH,WH01-PR-0085,WH01,PR,Pallet_Rack,NEAR_FULL,Re-slot SKU to a compatible location,77,86,0,N,N,0,1,Warehouse Manager
+HIGH,WH04-PR-0219,WH04,PR,Pallet_Rack,OK,Safety: reduce load or move SKU to a rated location,77,107,0,Y,N,0,0,Warehouse Manager
+HIGH,WH01-PR-0118,WH01,PR,Pallet_Rack,OK,Safety: reduce load or move SKU to a rated location,76,91,0,Y,N,0,1,Warehouse Manager
+HIGH,WH03-PR-0294,WH03,PR,Pallet_Rack,NEAR_FULL,Safety: reduce load or move SKU to a rated location,76,86,0,N,Y,0,0,Warehouse Manager
+HIGH,WH04-PR-0218,WH04,PR,Pallet_Rack,NEAR_FULL,Safety: reduce load or move SKU to a rated location,75,81,0,N,Y,0,0,Warehouse Manager
+HIGH,WH03-PR-0180,WH03,PR,Pallet_Rack,OK,Safety: reduce load or move SKU to a rated location,72,85,0,N,Y,0,0,Warehouse Manager
+HIGH,WH03-PR-0257,WH03,PR,Pallet_Rack,OK,Re-slot SKU to a compatible location,72,110,0,N,N,0,1,Warehouse Manager
+HIGH,WH05-PR-0015,WH05,PR,Pallet_Rack,OK,Safety: reduce load or move SKU to a rated location,68,118,0,Y,N,0,1,Warehouse Manager
+HIGH,WH05-PR-0012,WH05,PR,Pallet_Rack,OK,Safety: reduce load or move SKU to a rated location,67,81,0,N,Y,0,0,Warehouse Manager
+HIGH,WH01-PF-0017,WH01,PF,Pick_Face,NEAR_FULL,Safety: reduce load or move SKU to a rated location,59,59,0,Y,N,0,0,Warehouse Manager
+HIGH,WH01-PF-0026,WH01,PF,Pick_Face,NEAR_FULL,Safety: reduce load or move SKU to a rated location,59,60,0,Y,N,0,0,Warehouse Manager
+HIGH,WH04-PF-0061,WH04,PF,Pick_Face,NEAR_FULL,Safety: reduce load or move SKU to a rated location,59,60,0,Y,N,0,0,Warehouse Manager
+HIGH,WH01-PF-0032,WH01,PF,Pick_Face,NEAR_FULL,Safety: reduce load or move SKU to a rated location,58,59,0,Y,N,0,0,Warehouse Manager
+HIGH,WH04-PF-0011,WH04,PF,Pick_Face,NEAR_FULL,Safety: reduce load or move SKU to a rated location,58,60,0,Y,N,0,0,Warehouse Manager
+HIGH,WH04-PF-0038,WH04,PF,Pick_Face,NEAR_FULL,Safety: reduce load or move SKU to a rated location,58,59,0,Y,N,0,0,Warehouse Manager
+HIGH,WH05-PF-0079,WH05,PF,Pick_Face,NEAR_FULL,Safety: reduce load or move SKU to a rated location,58,59,0,Y,N,0,0,Warehouse Manager
+HIGH,WH01-PR-0227,WH01,PR,Pallet_Rack,NEAR_FULL,Safety: reduce load or move SKU to a rated location,57,59.5,0,N,Y,0,0,Warehouse Manager
+HIGH,WH02-PF-0043,WH02,PF,Pick_Face,NEAR_FULL,Safety: reduce load or move SKU to a rated location,57,57,0,Y,Y,0,0,Warehouse Manager
+HIGH,WH05-PF-0017,WH05,PF,Pick_Face,NEAR_FULL,Safety: reduce load or move SKU to a rated location,57,58,0,Y,N,0,0,Warehouse Manager
+HIGH,WH02-PF-0066,WH02,PF,Pick_Face,NEAR_FULL,Safety: reduce load or move SKU to a rated location,56,57,0,Y,N,0,0,Warehouse Manager
+HIGH,WH03-PF-0001,WH03,PF,Pick_Face,NEAR_FULL,Safety: reduce load or move SKU to a rated location,56,57,0,Y,N,0,0,Warehouse Manager
+HIGH,WH03-PF-0018,WH03,PF,Pick_Face,NEAR_FULL,Safety: reduce load or move SKU to a rated location,56,60,0,Y,N,0,0,Warehouse Manager
+HIGH,WH02-PF-0075,WH02,PF,Pick_Face,NEAR_FULL,Safety: reduce load or move SKU to a rated location,55,57,0,Y,N,0,0,Warehouse Manager
+HIGH,WH01-PF-0078,WH01,PF,Pick_Face,NEAR_FULL,Safety: reduce load or move SKU to a rated location,54,59,0,Y,N,0,0,Warehouse Manager
+HIGH,WH04-PF-0023,WH04,PF,Pick_Face,NEAR_FULL,Safety: reduce load or move SKU to a rated location,54,54,0,N,Y,0,0,Warehouse Manager
+HIGH,WH04-PF-0074,WH04,PF,Pick_Face,NEAR_FULL,Safety: reduce load or move SKU to a rated location,53,55,0,Y,N,0,0,Warehouse Manager
+HIGH,WH01-PF-0076,WH01,PF,Pick_Face,NEAR_FULL,Safety: reduce load or move SKU to a rated location,52,55,0,Y,N,0,0,Warehouse Manager
+HIGH,WH03-PF-0013,WH03,PF,Pick_Face,NEAR_FULL,Safety: reduce load or move SKU to a rated location,51,59,0,Y,N,0,2,Warehouse Manager
+HIGH,WH04-PF-0003,WH04,PF,Pick_Face,NEAR_FULL,Safety: reduce load or move SKU to a rated location,51,52,0,Y,N,0,0,Warehouse Manager
+HIGH,WH04-PF-0006,WH04,PF,Pick_Face,NEAR_FULL,Safety: reduce load or move SKU to a rated location,51,57,0,Y,N,0,0,Warehouse Manager
+HIGH,WH04-PF-0049,WH04,PF,Pick_Face,NEAR_FULL,Safety: reduce load or move SKU to a rated location,51,59,0,Y,N,0,0,Warehouse Manager
+HIGH,WH01-PF-0047,WH01,PF,Pick_Face,NEAR_FULL,Safety: reduce load or move SKU to a rated location,50,53,0,Y,N,0,0,Warehouse Manager
+HIGH,WH02-PF-0034,WH02,PF,Pick_Face,NEAR_FULL,Safety: reduce load or move SKU to a rated location,50,57,0,Y,N,0,0,Warehouse Manager
+HIGH,WH01-PF-0045,WH01,PF,Pick_Face,NEAR_FULL,Safety: reduce load or move SKU to a rated location,49,53,0,Y,N,0,0,Warehouse Manager
+HIGH,WH02-PF-0061,WH02,PF,Pick_Face,NEAR_FULL,Safety: reduce load or move SKU to a rated location,49,51,0,N,Y,0,0,Warehouse Manager
+HIGH,WH05-PF-0095,WH05,PF,Pick_Face,OK,Safety: reduce load or move SKU to a rated location,49,58,0,Y,N,0,1,Warehouse Manager
+HIGH,WH01-PF-0066,WH01,PF,Pick_Face,NEAR_FULL,Safety: reduce load or move SKU to a rated location,48,50,0,N,Y,0,0,Warehouse Manager
+HIGH,WH01-PF-0085,WH01,PF,Pick_Face,OK,Safety: reduce load or move SKU to a rated location,48,58,0,Y,N,0,0,Warehouse Manager
+HIGH,WH02-PF-0087,WH02,PF,Pick_Face,NEAR_FULL,Safety: reduce load or move SKU to a rated location,47,49,0,Y,Y,0,1,Warehouse Manager
+HIGH,WH04-PF-0022,WH04,PF,Pick_Face,OK,Safety: reduce load or move SKU to a rated location,47,60,0,Y,N,0,0,Warehouse Manager
+HIGH,WH04-PF-0024,WH04,PF,Pick_Face,NEAR_FULL,Safety: reduce load or move SKU to a rated location,47,52,0,Y,N,0,0,Warehouse Manager
+HIGH,WH04-PF-0028,WH04,PF,Pick_Face,NEAR_FULL,Safety: reduce load or move SKU to a rated location,47,53,0,N,Y,0,0,Warehouse Manager
+HIGH,WH01-PF-0025,WH01,PF,Pick_Face,OK,Safety: reduce load or move SKU to a rated location,46,57,0,Y,N,0,0,Warehouse Manager
+HIGH,WH04-PF-0032,WH04,PF,Pick_Face,NEAR_FULL,Safety: reduce load or move SKU to a rated location,46,48,0,Y,N,0,1,Warehouse Manager
+HIGH,WH01-PF-0038,WH01,PF,Pick_Face,NEAR_FULL,Safety: reduce load or move SKU to a rated location,45,52,0,Y,N,0,0,Warehouse Manager
+HIGH,WH04-PF-0042,WH04,PF,Pick_Face,NEAR_FULL,Safety: reduce load or move SKU to a rated location,45,50,0,N,Y,0,0,Warehouse Manager
+HIGH,WH04-PF-0044,WH04,PF,Pick_Face,NEAR_FULL,Safety: reduce load or move SKU to a rated location,45,46,0,N,Y,0,0,Warehouse Manager
+HIGH,WH01-PF-0100,WH01,PF,Pick_Face,OK,Safety: reduce load or move SKU to a rated location,44,55,0,Y,N,0,0,Warehouse Manager
+HIGH,WH02-PF-0086,WH02,PF,Pick_Face,NEAR_FULL,Safety: reduce load or move SKU to a rated location,44,47,0,Y,N,0,0,Warehouse Manager
+HIGH,WH03-PF-0016,WH03,PF,Pick_Face,OK,Safety: reduce load or move SKU to a rated location,44,57,0,Y,N,0,0,Warehouse Manager
+HIGH,WH05-PF-0085,WH05,PF,Pick_Face,OK,Safety: reduce load or move SKU to a rated location,44,57,0,Y,N,0,0,Warehouse Manager
+HIGH,WH05-PF-0050,WH05,PF,Pick_Face,NEAR_FULL,Safety: reduce load or move SKU to a rated location,43,44,0,Y,N,0,0,Warehouse Manager
+HIGH,WH01-PR-0217,WH01,PR,Pallet_Rack,NEAR_FULL,Safety: reduce load or move SKU to a rated location,42,45.5,0,N,Y,0,0,Warehouse Manager
+HIGH,WH02-PF-0098,WH02,PF,Pick_Face,OK,Safety: reduce load or move SKU to a rated location,42,59,0,Y,N,0,0,Warehouse Manager
+HIGH,WH03-PF-0015,WH03,PF,Pick_Face,OK,Safety: reduce load or move SKU to a rated location,42,58,0,Y,N,0,0,Warehouse Manager
+HIGH,WH03-PF-0053,WH03,PF,Pick_Face,NEAR_FULL,Safety: reduce load or move SKU to a rated location,42,46,0,Y,N,0,0,Warehouse Manager
+HIGH,WH03-PF-0069,WH03,PF,Pick_Face,NEAR_FULL,Safety: reduce load or move SKU to a rated location,42,42,0,Y,N,0,0,Warehouse Manager
+HIGH,WH03-PF-0076,WH03,PF,Pick_Face,NEAR_FULL,Safety: reduce load or move SKU to a rated location,42,47,0,Y,Y,0,0,Warehouse Manager
+HIGH,WH05-PF-0066,WH05,PF,Pick_Face,OK,Safety: reduce load or move SKU to a rated location,42,52,0,Y,N,0,0,Warehouse Manager
+HIGH,WH03-PF-0072,WH03,PF,Pick_Face,OK,Safety: reduce load or move SKU to a rated location,41,58,0,Y,N,1,0,Warehouse Manager
+HIGH,WH04-PF-0007,WH04,PF,Pick_Face,OK,Safety: reduce load or move SKU to a rated location,41,57,0,Y,N,0,1,Warehouse Manager
+HIGH,WH05-PF-0005,WH05,PF,Pick_Face,NEAR_FULL,Safety: reduce load or move SKU to a rated location,41,44,0,Y,N,0,0,Warehouse Manager
+HIGH,WH05-PF-0090,WH05,PF,Pick_Face,OK,Safety: reduce load or move SKU to a rated location,41,51,0,Y,N,0,0,Warehouse Manager
+HIGH,WH01-PR-0147,WH01,PR,Pallet_Rack,NEAR_FULL,Safety: reduce load or move SKU to a rated location,40,43,0,N,Y,0,0,Warehouse Manager
+HIGH,WH01-PF-0022,WH01,PF,Pick_Face,NEAR_FULL,Safety: reduce load or move SKU to a rated location,40,44,0,Y,N,0,0,Warehouse Manager
+HIGH,WH02-PF-0057,WH02,PF,Pick_Face,NEAR_FULL,Safety: reduce load or move SKU to a rated location,40,40,0,N,Y,0,0,Warehouse Manager
+HIGH,WH03-PF-0052,WH03,PF,Pick_Face,NEAR_FULL,Safety: reduce load or move SKU to a rated location,40,43,0,Y,N,0,0,Warehouse Manager
+HIGH,WH03-PF-0054,WH03,PF,Pick_Face,NEAR_FULL,Safety: reduce load or move SKU to a rated location,40,42,0,Y,N,0,0,Warehouse Manager
+HIGH,WH04-SH-0071,WH04,SH,Shelf_Bin,NEAR_FULL,Safety: reduce load or move SKU to a rated location,40,40,0,Y,N,0,0,Warehouse Manager
+HIGH,WH04-PF-0001,WH04,PF,Pick_Face,OK,Safety: reduce load or move SKU to a rated location,40,55,0,Y,N,0,0,Warehouse Manager
+HIGH,WH05-PF-0065,WH05,PF,Pick_Face,NEAR_FULL,Safety: reduce load or move SKU to a rated location,40,46,0,Y,N,0,0,Warehouse Manager
+HIGH,WH02-PF-0027,WH02,PF,Pick_Face,OK,Safety: reduce load or move SKU to a rated location,39,51,0,Y,N,1,0,Warehouse Manager
+HIGH,WH02-PF-0063,WH02,PF,Pick_Face,NEAR_FULL,Safety: reduce load or move SKU to a rated location,39,43,0,Y,N,0,0,Warehouse Manager
+HIGH,WH02-PF-0064,WH02,PF,Pick_Face,OK,Safety: reduce load or move SKU to a rated location,39,53,0,Y,N,0,0,Warehouse Manager
+HIGH,WH02-PF-0092,WH02,PF,Pick_Face,OK,Safety: reduce load or move SKU to a rated location,39,47,0,Y,N,0,0,Warehouse Manager
+HIGH,WH03-PR-0286,WH03,PR,Pallet_Rack,NEAR_FULL,Safety: reduce load or move SKU to a rated location,39,42,0,N,Y,0,0,Warehouse Manager
+HIGH,WH01-SH-0045,WH01,SH,Shelf_Bin,NEAR_FULL,Safety: reduce load or move SKU to a rated location,38,39,0,N,Y,0,0,Warehouse Manager
+HIGH,WH02-SH-0143,WH02,SH,Shelf_Bin,NEAR_FULL,Safety: reduce load or move SKU to a rated location,38,38,0,N,Y,0,0,Warehouse Manager
+HIGH,WH03-SH-0116,WH03,SH,Shelf_Bin,NEAR_FULL,Safety: reduce load or move SKU to a rated location,38,39,0,Y,N,0,0,Warehouse Manager
+HIGH,WH03-SH-0141,WH03,SH,Shelf_Bin,NEAR_FULL,Safety: reduce load or move SKU to a rated location,38,40,0,Y,Y,0,0,Warehouse Manager
+HIGH,WH03-SH-0142,WH03,SH,Shelf_Bin,NEAR_FULL,Safety: reduce load or move SKU to a rated location,38,38,0,Y,N,0,0,Warehouse Manager
+HIGH,WH03-PF-0046,WH03,PF,Pick_Face,NEAR_FULL,Safety: reduce load or move SKU to a rated location,38,44,0,Y,N,0,0,Warehouse Manager
+HIGH,WH04-SH-0111,WH04,SH,Shelf_Bin,NEAR_FULL,Safety: reduce load or move SKU to a rated location,38,38,0,N,Y,0,0,Warehouse Manager
+HIGH,WH04-SH-0144,WH04,SH,Shelf_Bin,NEAR_FULL,Safety: reduce load or move SKU to a rated location,38,38,0,N,Y,0,0,Warehouse Manager
+HIGH,WH04-SH-0147,WH04,SH,Shelf_Bin,NEAR_FULL,Safety: reduce load or move SKU to a rated location,38,38,0,Y,Y,0,0,Warehouse Manager
+HIGH,WH05-PF-0024,WH05,PF,Pick_Face,NEAR_FULL,Safety: reduce load or move SKU to a rated location,38,43,0,Y,Y,0,0,Warehouse Manager
+HIGH,WH01-SH-0099,WH01,SH,Shelf_Bin,NEAR_FULL,Safety: reduce load or move SKU to a rated location,37,38,0,N,Y,0,0,Warehouse Manager
+HIGH,WH02-PF-0004,WH02,PF,Pick_Face,NEAR_FULL,Safety: reduce load or move SKU to a rated location,37,41,0,Y,N,0,0,Warehouse Manager
+HIGH,WH02-PF-0009,WH02,PF,Pick_Face,NEAR_FULL,Safety: reduce load or move SKU to a rated location,37,41,0,Y,N,0,0,Warehouse Manager
+HIGH,WH02-PF-0049,WH02,PF,Pick_Face,OK,Safety: reduce load or move SKU to a rated location,37,60,0,Y,N,0,0,Warehouse Manager
+HIGH,WH04-PF-0052,WH04,PF,Pick_Face,OK,Safety: reduce load or move SKU to a rated location,37,45,0,Y,N,0,0,Warehouse Manager
+HIGH,WH03-SH-0013,WH03,SH,Shelf_Bin,NEAR_FULL,Re-slot SKU to a compatible location,36,37,0,N,N,1,1,Warehouse Manager
+HIGH,WH05-SH-0090,WH05,SH,Shelf_Bin,NEAR_FULL,Safety: reduce load or move SKU to a rated location,36,36,0,N,Y,0,0,Warehouse Manager
+HIGH,WH05-SH-0028,WH05,SH,Shelf_Bin,NEAR_FULL,Safety: reduce load or move SKU to a rated location,35,39,0,Y,N,0,0,Warehouse Manager
+HIGH,WH05-PF-0100,WH05,PF,Pick_Face,OK,Safety: reduce load or move SKU to a rated location,35,50,0,Y,N,0,1,Warehouse Manager
+HIGH,WH01-SH-0094,WH01,SH,Shelf_Bin,NEAR_FULL,Safety: reduce load or move SKU to a rated location,34,34,0,N,Y,0,0,Warehouse Manager
+HIGH,WH05-SH-0087,WH05,SH,Shelf_Bin,NEAR_FULL,Safety: reduce load or move SKU to a rated location,34,34,0,Y,N,0,0,Warehouse Manager
+HIGH,WH05-PF-0020,WH05,PF,Pick_Face,OK,Safety: reduce load or move SKU to a rated location,34,41,0,Y,N,0,0,Warehouse Manager
+HIGH,WH02-SH-0041,WH02,SH,Shelf_Bin,NEAR_FULL,Safety: reduce load or move SKU to a rated location,33,36,0,N,Y,0,0,Warehouse Manager
+HIGH,WH03-SH-0001,WH03,SH,Shelf_Bin,NEAR_FULL,Safety: reduce load or move SKU to a rated location,33,35,0,Y,N,0,0,Warehouse Manager
+HIGH,WH04-SH-0118,WH04,SH,Shelf_Bin,NEAR_FULL,Safety: reduce load or move SKU to a rated location,33,35,0,N,Y,0,0,Warehouse Manager
+HIGH,WH01-SH-0130,WH01,SH,Shelf_Bin,NEAR_FULL,Safety: reduce load or move SKU to a rated location,32,32,0,N,Y,0,0,Warehouse Manager
+HIGH,WH02-SH-0114,WH02,SH,Shelf_Bin,NEAR_FULL,Safety: reduce load or move SKU to a rated location,32,33,0,N,Y,0,0,Warehouse Manager
+HIGH,WH03-SH-0127,WH03,SH,Shelf_Bin,NEAR_FULL,Safety: reduce load or move SKU to a rated location,32,33,0,N,Y,0,1,Warehouse Manager
+HIGH,WH02-SH-0057,WH02,SH,Shelf_Bin,NEAR_FULL,Safety: reduce load or move SKU to a rated location,31,34,0,Y,N,0,1,Warehouse Manager
+HIGH,WH03-PF-0006,WH03,PF,Pick_Face,OK,Safety: reduce load or move SKU to a rated location,31,57,0,Y,N,0,0,Warehouse Manager
+HIGH,WH04-PF-0078,WH04,PF,Pick_Face,OK,Safety: reduce load or move SKU to a rated location,31,54,0,Y,N,0,0,Warehouse Manager
+HIGH,WH01-PF-0015,WH01,PF,Pick_Face,OK,Safety: reduce load or move SKU to a rated location,30,51,0,Y,N,0,0,Warehouse Manager
+HIGH,WH02-SH-0040,WH02,SH,Shelf_Bin,NEAR_FULL,Safety: reduce load or move SKU to a rated location,30,30,0,N,Y,0,0,Warehouse Manager
+HIGH,WH04-SH-0009,WH04,SH,Shelf_Bin,NEAR_FULL,Safety: reduce load or move SKU to a rated location,30,35,0,Y,N,0,0,Warehouse Manager
+HIGH,WH04-SH-0020,WH04,SH,Shelf_Bin,NEAR_FULL,Safety: reduce load or move SKU to a rated location,30,35,0,Y,N,0,0,Warehouse Manager
+HIGH,WH01-SH-0139,WH01,SH,Shelf_Bin,NEAR_FULL,Safety: reduce load or move SKU to a rated location,29,31,0,N,Y,0,0,Warehouse Manager
+HIGH,WH02-SH-0116,WH02,SH,Shelf_Bin,NEAR_FULL,Safety: reduce load or move SKU to a rated location,29,29,0,N,Y,0,0,Warehouse Manager
+HIGH,WH03-SH-0011,WH03,SH,Shelf_Bin,OK,Re-slot SKU to a compatible location,29,40,0,N,N,0,1,Warehouse Manager
+HIGH,WH04-SH-0136,WH04,SH,Shelf_Bin,NEAR_FULL,Safety: reduce load or move SKU to a rated location,29,33,0,Y,N,0,0,Warehouse Manager
+HIGH,WH05-PF-0010,WH05,PF,Pick_Face,OK,Safety: reduce load or move SKU to a rated location,29,46,0,Y,N,0,0,Warehouse Manager
+HIGH,WH05-PF-0019,WH05,PF,Pick_Face,OK,Safety: reduce load or move SKU to a rated location,29,42,0,Y,N,0,0,Warehouse Manager
+HIGH,WH01-SH-0032,WH01,SH,Shelf_Bin,NEAR_FULL,Safety: reduce load or move SKU to a rated location,28,28,0,Y,N,0,0,Warehouse Manager
+HIGH,WH03-SH-0034,WH03,SH,Shelf_Bin,NEAR_FULL,Safety: reduce load or move SKU to a rated location,28,28,0,N,Y,0,0,Warehouse Manager
+HIGH,WH03-PF-0093,WH03,PF,Pick_Face,OK,Safety: reduce load or move SKU to a rated location,28,46,0,Y,N,0,0,Warehouse Manager
+HIGH,WH02-PF-0080,WH02,PF,Pick_Face,OK,Safety: reduce load or move SKU to a rated location,27,46,0,Y,N,0,0,Warehouse Manager
+HIGH,WH03-PF-0017,WH03,PF,Pick_Face,OK,Safety: reduce load or move SKU to a rated location,27,49,0,Y,N,0,1,Warehouse Manager
+HIGH,WH04-SH-0101,WH04,SH,Shelf_Bin,NEAR_FULL,Safety: reduce load or move SKU to a rated location,27,30,0,N,Y,0,0,Warehouse Manager
+HIGH,WH01-SH-0126,WH01,SH,Shelf_Bin,NEAR_FULL,Safety: reduce load or move SKU to a rated location,26,27,0,N,Y,0,0,Warehouse Manager
+HIGH,WH03-SH-0078,WH03,SH,Shelf_Bin,OK,Re-slot SKU to a compatible location,26,39,0,N,N,0,1,Warehouse Manager
+HIGH,WH04-PF-0002,WH04,PF,Pick_Face,OK,Re-slot SKU to a compatible location,26,44,0,N,N,0,2,Warehouse Manager
+HIGH,WH05-PF-0001,WH05,PF,Pick_Face,OK,Safety: reduce load or move SKU to a rated location,26,41,0,Y,N,0,0,Warehouse Manager
+HIGH,WH04-SH-0107,WH04,SH,Shelf_Bin,NEAR_FULL,Safety: reduce load or move SKU to a rated location,25,28,0,N,Y,0,0,Warehouse Manager
+HIGH,WH05-SH-0107,WH05,SH,Shelf_Bin,OK,Re-slot SKU to a compatible location,25,30,0,N,N,0,1,Warehouse Manager
+HIGH,WH01-SH-0043,WH01,SH,Shelf_Bin,OK,Safety: reduce load or move SKU to a rated location,24,39,0,Y,N,0,0,Warehouse Manager
+HIGH,WH01-SH-0140,WH01,SH,Shelf_Bin,NEAR_FULL,Safety: reduce load or move SKU to a rated location,24,25,0,N,Y,0,0,Warehouse Manager
+HIGH,WH02-SH-0137,WH02,SH,Shelf_Bin,NEAR_FULL,Safety: reduce load or move SKU to a rated location,24,28,0,Y,N,0,1,Warehouse Manager
+HIGH,WH05-SH-0036,WH05,SH,Shelf_Bin,NEAR_FULL,Re-slot SKU to a compatible location,24,27,0,N,N,0,1,Warehouse Manager
+HIGH,WH02-PF-0045,WH02,PF,Pick_Face,OK,Re-slot SKU to a compatible location,23,41,0,N,N,1,1,Warehouse Manager
+HIGH,WH03-SH-0006,WH03,SH,Shelf_Bin,NEAR_FULL,Safety: reduce load or move SKU to a rated location,23,25,0,N,Y,0,0,Warehouse Manager
+HIGH,WH05-SH-0074,WH05,SH,Shelf_Bin,NEAR_FULL,Safety: reduce load or move SKU to a rated location,23,25,0,N,Y,0,0,Warehouse Manager
+HIGH,WH05-PF-0003,WH05,PF,Pick_Face,OK,Re-slot SKU to a compatible location,22,42,0,N,N,0,1,Warehouse Manager
+HIGH,WH01-PF-0009,WH01,PF,Pick_Face,OK,Safety: reduce load or move SKU to a rated location,21,55,0,Y,N,0,0,Warehouse Manager
+HIGH,WH02-PF-0003,WH02,PF,Pick_Face,OK,Re-slot SKU to a compatible location,21,48,0,N,N,0,1,Warehouse Manager
+HIGH,WH05-PF-0074,WH05,PF,Pick_Face,OK,Re-slot SKU to a compatible location,21,60,0,N,N,0,1,Warehouse Manager
+HIGH,WH02-PR-0298,WH02,PR,Pallet_Rack,OK,Re-slot SKU to a compatible location,19,86,0,N,N,0,1,Warehouse Manager
+HIGH,WH03-PF-0071,WH03,PF,Pick_Face,OK,Re-slot SKU to a compatible location,19,44,0,N,N,0,1,Warehouse Manager
+HIGH,WH05-SH-0062,WH05,SH,Shelf_Bin,OK,Re-slot SKU to a compatible location,19,27,0,N,N,0,1,Warehouse Manager
+HIGH,WH03-PF-0078,WH03,PF,Pick_Face,OK,Re-slot SKU to a compatible location,18,27,0,N,N,0,1,Warehouse Manager
+HIGH,WH01-SH-0061,WH01,SH,Shelf_Bin,NEAR_FULL,Safety: reduce load or move SKU to a rated location,17,17.5,0,N,Y,0,0,Warehouse Manager
+HIGH,WH03-PF-0096,WH03,PF,Pick_Face,OK,Safety: reduce load or move SKU to a rated location,16,52,0,Y,N,0,1,Warehouse Manager
+HIGH,WH04-SH-0035,WH04,SH,Shelf_Bin,OK,Re-slot SKU to a compatible location,16,31,0,N,N,0,1,Warehouse Manager
+HIGH,WH03-SH-0009,WH03,SH,Shelf_Bin,OK,Re-slot SKU to a compatible location,15,28,0,N,N,0,1,Warehouse Manager
+HIGH,WH05-PF-0018,WH05,PF,Pick_Face,OK,Re-slot SKU to a compatible location,13,47,0,N,N,0,1,Warehouse Manager
+HIGH,WH01-SH-0071,WH01,SH,Shelf_Bin,OK,Re-slot SKU to a compatible location,10,34,0,N,N,0,1,Warehouse Manager
+HIGH,WH02-PR-0262,WH02,PR,Pallet_Rack,OK,Re-slot SKU to a compatible location,10,45,0,N,N,0,1,Warehouse Manager
+HIGH,WH02-SH-0010,WH02,SH,Shelf_Bin,OK,Re-slot SKU to a compatible location,10,37,0,N,N,0,1,Warehouse Manager
+MEDIUM,WH05-BF-0009,WH05,BF,Bulk_Floor,NEAR_FULL,Re-slot by storage fit (pallet vs case bin),159,160,0,N,N,1,0,Space Planning Lead
+MEDIUM,WH04-BF-0048,WH04,BF,Bulk_Floor,NEAR_FULL,Re-slot by storage fit (pallet vs case bin),157,160,0,N,N,1,0,Space Planning Lead
+MEDIUM,WH03-BF-0004,WH03,BF,Bulk_Floor,NEAR_FULL,Re-slot by storage fit (pallet vs case bin),151,156,0,N,N,1,0,Space Planning Lead
+MEDIUM,WH01-BF-0036,WH01,BF,Bulk_Floor,NEAR_FULL,Re-slot by storage fit (pallet vs case bin),127,130,0,N,N,1,0,Space Planning Lead
+MEDIUM,WH03-PR-0107,WH03,PR,Pallet_Rack,NEAR_FULL,Re-slot by storage fit (pallet vs case bin),117,117,0,N,N,1,0,Space Planning Lead
+MEDIUM,WH04-PR-0131,WH04,PR,Pallet_Rack,NEAR_FULL,Re-slot by storage fit (pallet vs case bin),108,109,0,N,N,1,0,Space Planning Lead
+MEDIUM,WH04-PR-0261,WH04,PR,Pallet_Rack,NEAR_FULL,Re-slot by storage fit (pallet vs case bin),100,117,0,N,N,1,0,Space Planning Lead
+MEDIUM,WH02-PR-0028,WH02,PR,Pallet_Rack,NEAR_FULL,Re-slot by storage fit (pallet vs case bin),99,113,0,N,N,1,0,Space Planning Lead
+MEDIUM,WH03-PR-0265,WH03,PR,Pallet_Rack,NEAR_FULL,Re-slot by storage fit (pallet vs case bin),97,97,0,N,N,1,0,Space Planning Lead
+MEDIUM,WH01-PR-0216,WH01,PR,Pallet_Rack,OK,Re-slot by storage fit (pallet vs case bin),95,113,0,N,N,1,0,Space Planning Lead
+MEDIUM,WH04-PR-0009,WH04,PR,Pallet_Rack,OK,Re-slot by storage fit (pallet vs case bin),95,117,0,N,N,1,0,Space Planning Lead
+MEDIUM,WH03-PR-0131,WH03,PR,Pallet_Rack,NEAR_FULL,Re-slot by storage fit (pallet vs case bin),94,103,0,N,N,1,0,Space Planning Lead
+MEDIUM,WH04-PR-0026,WH04,PR,Pallet_Rack,OK,Re-slot by storage fit (pallet vs case bin),92,114,0,N,N,1,0,Space Planning Lead
+MEDIUM,WH03-PR-0238,WH03,PR,Pallet_Rack,NEAR_FULL,Re-slot by storage fit (pallet vs case bin),91,100,0,N,N,1,0,Space Planning Lead
+MEDIUM,WH03-PR-0118,WH03,PR,Pallet_Rack,NEAR_FULL,Re-slot by storage fit (pallet vs case bin),88,96,0,N,N,1,0,Space Planning Lead
+MEDIUM,WH05-BF-0032,WH05,BF,Bulk_Floor,OK,Re-slot by storage fit (pallet vs case bin),88,133,0,N,N,1,0,Space Planning Lead
+MEDIUM,WH02-PR-0050,WH02,PR,Pallet_Rack,NEAR_FULL,Re-slot by storage fit (pallet vs case bin),81,82,0,N,N,1,0,Space Planning Lead
+MEDIUM,WH05-PR-0005,WH05,PR,Pallet_Rack,NEAR_FULL,Re-slot by storage fit (pallet vs case bin),81,87,0,N,N,1,0,Space Planning Lead
+MEDIUM,WH01-PR-0224,WH01,PR,Pallet_Rack,OK,Re-slot by storage fit (pallet vs case bin),80,108,0,N,N,1,0,Space Planning Lead
+MEDIUM,WH05-PR-0113,WH05,PR,Pallet_Rack,OK,Re-slot by storage fit (pallet vs case bin),79,120,0,N,N,1,0,Space Planning Lead
+MEDIUM,WH01-PR-0202,WH01,PR,Pallet_Rack,OK,Re-slot by storage fit (pallet vs case bin),74,102,0,N,N,1,0,Space Planning Lead
+MEDIUM,WH05-PR-0198,WH05,PR,Pallet_Rack,OK,Re-slot by storage fit (pallet vs case bin),72,85,0,N,N,1,0,Space Planning Lead
+MEDIUM,WH04-PR-0274,WH04,PR,Pallet_Rack,OK,Re-slot by storage fit (pallet vs case bin),71,88,0,N,N,1,0,Space Planning Lead
+MEDIUM,WH03-PR-0164,WH03,PR,Pallet_Rack,NEAR_FULL,Re-slot by storage fit (pallet vs case bin),69,81,0,N,N,1,0,Space Planning Lead
+MEDIUM,WH02-PR-0134,WH02,PR,Pallet_Rack,OK,Re-slot by storage fit (pallet vs case bin),66,92,0,N,N,1,0,Space Planning Lead
+MEDIUM,WH05-PR-0078,WH05,PR,Pallet_Rack,OK,Re-slot by storage fit (pallet vs case bin),66,85,0,N,N,1,0,Space Planning Lead
+MEDIUM,WH05-PR-0229,WH05,PR,Pallet_Rack,OK,Re-slot by storage fit (pallet vs case bin),66,93,0,N,N,1,0,Space Planning Lead
+MEDIUM,WH04-PR-0195,WH04,PR,Pallet_Rack,OK,Re-slot by storage fit (pallet vs case bin),65,115,0,N,N,1,0,Space Planning Lead
+MEDIUM,WH04-PR-0128,WH04,PR,Pallet_Rack,OK,Re-slot by storage fit (pallet vs case bin),62,86,0,N,N,1,0,Space Planning Lead
+MEDIUM,WH05-BF-0030,WH05,BF,Bulk_Floor,OK,Re-slot by storage fit (pallet vs case bin),62,148,0,N,N,1,0,Space Planning Lead
+MEDIUM,WH01-PR-0254,WH01,PR,Pallet_Rack,OK,Re-slot by storage fit (pallet vs case bin),60,104,0,N,N,1,0,Space Planning Lead
+MEDIUM,WH01-PF-0027,WH01,PF,Pick_Face,NEAR_FULL,Re-slot by storage fit (pallet vs case bin),59,59,0,N,N,1,0,Space Planning Lead
+MEDIUM,WH02-BF-0005,WH02,BF,Bulk_Floor,OK,Re-slot by storage fit (pallet vs case bin),54,65,0,N,N,1,0,Space Planning Lead
+MEDIUM,WH01-PR-0090,WH01,PR,Pallet_Rack,OK,Re-slot by storage fit (pallet vs case bin),53,115,0,N,N,1,0,Space Planning Lead
+MEDIUM,WH01-PR-0283,WH01,PR,Pallet_Rack,OK,Re-slot by storage fit (pallet vs case bin),53,86,0,N,N,2,0,Space Planning Lead
+MEDIUM,WH02-PR-0284,WH02,PR,Pallet_Rack,NEAR_FULL,Re-slot by storage fit (pallet vs case bin),53,57,0,N,N,1,0,Space Planning Lead
+MEDIUM,WH01-PF-0023,WH01,PF,Pick_Face,OK,Re-slot by storage fit (pallet vs case bin),48,57,0,N,N,1,0,Space Planning Lead
+MEDIUM,WH02-PF-0002,WH02,PF,Pick_Face,NEAR_FULL,Re-slot by storage fit (pallet vs case bin),48,52,0,N,N,1,0,Space Planning Lead
+MEDIUM,WH01-PF-0052,WH01,PF,Pick_Face,NEAR_FULL,Re-slot by storage fit (pallet vs case bin),47,51,0,N,N,1,0,Space Planning Lead
+MEDIUM,WH03-PR-0214,WH03,PR,Pallet_Rack,OK,Re-slot by storage fit (pallet vs case bin),45,115,0,N,N,1,0,Space Planning Lead
+MEDIUM,WH02-PR-0127,WH02,PR,Pallet_Rack,OK,Re-slot by storage fit (pallet vs case bin),42,108,0,N,N,1,0,Space Planning Lead
+MEDIUM,WH05-PF-0060,WH05,PF,Pick_Face,NEAR_FULL,Re-slot by storage fit (pallet vs case bin),41,43,0,N,N,1,0,Space Planning Lead
+MEDIUM,WH03-PR-0035,WH03,PR,Pallet_Rack,NEAR_FULL,Re-slot by storage fit (pallet vs case bin),39,40,0,N,N,1,0,Space Planning Lead
+MEDIUM,WH05-SH-0092,WH05,SH,Shelf_Bin,NEAR_FULL,Re-slot by storage fit (pallet vs case bin),37,40,0,N,N,1,0,Space Planning Lead
+MEDIUM,WH02-PR-0195,WH02,PR,Pallet_Rack,OK,Re-slot by storage fit (pallet vs case bin),36,82,0,N,N,1,0,Space Planning Lead
+MEDIUM,WH05-PF-0073,WH05,PF,Pick_Face,NEAR_FULL,Re-slot by storage fit (pallet vs case bin),34,40,0,N,N,1,0,Space Planning Lead
+MEDIUM,WH01-SH-0009,WH01,SH,Shelf_Bin,NEAR_FULL,Re-slot by storage fit (pallet vs case bin),33,33,0,N,N,1,0,Space Planning Lead
+MEDIUM,WH05-SH-0020,WH05,SH,Shelf_Bin,NEAR_FULL,Re-slot by storage fit (pallet vs case bin),33,34,0,N,N,1,0,Space Planning Lead
+MEDIUM,WH05-SH-0004,WH05,SH,Shelf_Bin,NEAR_FULL,Re-slot by storage fit (pallet vs case bin),32,37,0,N,N,1,0,Space Planning Lead
+MEDIUM,WH04-SH-0086,WH04,SH,Shelf_Bin,NEAR_FULL,Re-slot by storage fit (pallet vs case bin),31,34,0,N,N,1,0,Space Planning Lead
+MEDIUM,WH05-SH-0013,WH05,SH,Shelf_Bin,NEAR_FULL,Re-slot by storage fit (pallet vs case bin),31,35,0,N,N,1,0,Space Planning Lead
+MEDIUM,WH02-SH-0031,WH02,SH,Shelf_Bin,NEAR_FULL,Re-slot by storage fit (pallet vs case bin),30,30,0,N,N,1,0,Space Planning Lead
+MEDIUM,WH01-SH-0069,WH01,SH,Shelf_Bin,NEAR_FULL,Re-slot by storage fit (pallet vs case bin),29,33,0,N,N,1,0,Space Planning Lead
+MEDIUM,WH01-SH-0150,WH01,SH,Shelf_Bin,NEAR_FULL,Re-slot by storage fit (pallet vs case bin),29,33,0,N,N,1,0,Space Planning Lead
+MEDIUM,WH04-SH-0046,WH04,SH,Shelf_Bin,NEAR_FULL,Re-slot by storage fit (pallet vs case bin),29,32,0,N,N,1,0,Space Planning Lead
+MEDIUM,WH05-PR-0070,WH05,PR,Pallet_Rack,OK,Re-slot by storage fit (pallet vs case bin),29,101,0,N,N,1,0,Space Planning Lead
+MEDIUM,WH04-PR-0144,WH04,PR,Pallet_Rack,OK,Re-slot by storage fit (pallet vs case bin),28,96,0,N,N,1,0,Space Planning Lead
+MEDIUM,WH04-SH-0040,WH04,SH,Shelf_Bin,OK,Re-slot by storage fit (pallet vs case bin),28,37,0,N,N,1,0,Space Planning Lead
+MEDIUM,WH01-SH-0074,WH01,SH,Shelf_Bin,OK,Re-slot by storage fit (pallet vs case bin),27,40,0,N,N,2,0,Space Planning Lead
+MEDIUM,WH02-SH-0032,WH02,SH,Shelf_Bin,NEAR_FULL,Re-slot by storage fit (pallet vs case bin),27,27,0,N,N,1,0,Space Planning Lead
+MEDIUM,WH03-SH-0030,WH03,SH,Shelf_Bin,OK,Re-slot by storage fit (pallet vs case bin),27,36,0,N,N,1,0,Space Planning Lead
+MEDIUM,WH02-PF-0017,WH02,PF,Pick_Face,OK,Re-slot by storage fit (pallet vs case bin),26,56,0,N,N,1,0,Space Planning Lead
+MEDIUM,WH04-SH-0139,WH04,SH,Shelf_Bin,OK,Re-slot by storage fit (pallet vs case bin),25,40,0,N,N,1,0,Space Planning Lead
+MEDIUM,WH05-SH-0099,WH05,SH,Shelf_Bin,OK,Re-slot by storage fit (pallet vs case bin),25,39,0,N,N,1,0,Space Planning Lead
+MEDIUM,WH02-PR-0014,WH02,PR,Pallet_Rack,OK,Re-slot by storage fit (pallet vs case bin),24,96,0,N,N,1,0,Space Planning Lead
+MEDIUM,WH02-SH-0021,WH02,SH,Shelf_Bin,NEAR_FULL,Re-slot by storage fit (pallet vs case bin),24,25,0,N,N,1,0,Space Planning Lead
+MEDIUM,WH03-SH-0054,WH03,SH,Shelf_Bin,NEAR_FULL,Re-slot by storage fit (pallet vs case bin),24,26,0,N,N,1,0,Space Planning Lead
+MEDIUM,WH03-SH-0119,WH03,SH,Shelf_Bin,OK,Re-slot by storage fit (pallet vs case bin),24,29,0,N,N,1,0,Space Planning Lead
+MEDIUM,WH01-SH-0048,WH01,SH,Shelf_Bin,OK,Re-slot by storage fit (pallet vs case bin),23,37,0,N,N,1,0,Space Planning Lead
+MEDIUM,WH01-PF-0042,WH01,PF,Pick_Face,OK,Re-slot by storage fit (pallet vs case bin),23,46,0,N,N,1,0,Space Planning Lead
+MEDIUM,WH05-PF-0056,WH05,PF,Pick_Face,NEAR_FULL,Re-slot by storage fit (pallet vs case bin),23,27,0,N,N,1,0,Space Planning Lead
+MEDIUM,WH03-PR-0014,WH03,PR,Pallet_Rack,OK,Re-slot by storage fit (pallet vs case bin),22,80,0,N,N,1,0,Space Planning Lead
+MEDIUM,WH01-PR-0173,WH01,PR,Pallet_Rack,OK,Re-slot by storage fit (pallet vs case bin),21,54.5,0,N,N,1,0,Space Planning Lead
+MEDIUM,WH04-SH-0058,WH04,SH,Shelf_Bin,OK,Re-slot by storage fit (pallet vs case bin),21,25,0,N,N,1,0,Space Planning Lead
+MEDIUM,WH01-SH-0057,WH01,SH,Shelf_Bin,OK,Re-slot by storage fit (pallet vs case bin),20,25,0,N,N,2,0,Space Planning Lead
+MEDIUM,WH02-SH-0094,WH02,SH,Shelf_Bin,OK,Re-slot by storage fit (pallet vs case bin),20,28,0,N,N,1,0,Space Planning Lead
+MEDIUM,WH04-PR-0084,WH04,PR,Pallet_Rack,OK,Re-slot by storage fit (pallet vs case bin),20,94,0,N,N,1,0,Space Planning Lead
+MEDIUM,WH01-PF-0068,WH01,PF,Pick_Face,OK,Re-slot by storage fit (pallet vs case bin),19,29.5,0,N,N,1,0,Space Planning Lead
+MEDIUM,WH02-SH-0097,WH02,SH,Shelf_Bin,OK,Re-slot by storage fit (pallet vs case bin),18,32,0,N,N,1,0,Space Planning Lead
+MEDIUM,WH03-SH-0067,WH03,SH,Shelf_Bin,OK,Re-slot by storage fit (pallet vs case bin),18,27,0,N,N,1,0,Space Planning Lead
+MEDIUM,WH04-PR-0124,WH04,PR,Pallet_Rack,OK,Re-slot by storage fit (pallet vs case bin),17,44,0,N,N,1,0,Space Planning Lead
+MEDIUM,WH04-SH-0006,WH04,SH,Shelf_Bin,OK,Re-slot by storage fit (pallet vs case bin),17,29,0,N,N,1,0,Space Planning Lead
+MEDIUM,WH05-SH-0083,WH05,SH,Shelf_Bin,OK,Re-slot by storage fit (pallet vs case bin),17,39,0,N,N,1,0,Space Planning Lead
+MEDIUM,WH02-SH-0029,WH02,SH,Shelf_Bin,OK,Re-slot by storage fit (pallet vs case bin),16,30,0,N,N,1,0,Space Planning Lead
+MEDIUM,WH03-SH-0095,WH03,SH,Shelf_Bin,OK,Re-slot by storage fit (pallet vs case bin),16,26,0,N,N,1,0,Space Planning Lead
+MEDIUM,WH05-SH-0084,WH05,SH,Shelf_Bin,OK,Re-slot by storage fit (pallet vs case bin),16,37,0,N,N,1,0,Space Planning Lead
+MEDIUM,WH05-SH-0150,WH05,SH,Shelf_Bin,OK,Re-slot by storage fit (pallet vs case bin),16,36,0,N,N,1,0,Space Planning Lead
+MEDIUM,WH02-SH-0074,WH02,SH,Shelf_Bin,OK,Re-slot by storage fit (pallet vs case bin),15,32,0,N,N,1,0,Space Planning Lead
+MEDIUM,WH03-PF-0002,WH03,PF,Pick_Face,OK,Re-slot by storage fit (pallet vs case bin),15,45,0,N,N,1,0,Space Planning Lead
+MEDIUM,WH02-SH-0066,WH02,SH,Shelf_Bin,OK,Re-slot by storage fit (pallet vs case bin),14,38,0,N,N,1,0,Space Planning Lead
+MEDIUM,WH04-SH-0092,WH04,SH,Shelf_Bin,OK,Re-slot by storage fit (pallet vs case bin),14,38,0,N,N,1,0,Space Planning Lead
+MEDIUM,WH05-PF-0028,WH05,PF,Pick_Face,OK,Re-slot by storage fit (pallet vs case bin),14,23,0,N,N,1,0,Space Planning Lead
+MEDIUM,WH02-SH-0125,WH02,SH,Shelf_Bin,OK,Re-slot by storage fit (pallet vs case bin),13,27,0,N,N,1,0,Space Planning Lead
+MEDIUM,WH05-SH-0133,WH05,SH,Shelf_Bin,OK,Re-slot by storage fit (pallet vs case bin),13,31,0,N,N,1,0,Space Planning Lead
+MEDIUM,WH02-PF-0015,WH02,PF,Pick_Face,OK,Re-slot by storage fit (pallet vs case bin),11,44,0,N,N,1,0,Space Planning Lead
+MEDIUM,WH04-SH-0055,WH04,SH,Shelf_Bin,OK,Re-slot by storage fit (pallet vs case bin),10,31,0,N,N,1,0,Space Planning Lead
+MEDIUM,WH02-SH-0087,WH02,SH,Shelf_Bin,OK,Re-slot by storage fit (pallet vs case bin),8,19.5,0,N,N,1,0,Space Planning Lead
+MEDIUM,WH02-SH-0127,WH02,SH,Shelf_Bin,OK,Re-slot by storage fit (pallet vs case bin),7,25,0,N,N,1,0,Space Planning Lead
+MEDIUM,WH01-PR-0005,WH01,PR,Pallet_Rack,BLOCKED_EMPTY,Release only after operational authorisation (inspection),0,0,0,N,N,0,0,Space Planning Lead
+MEDIUM,WH01-PR-0061,WH01,PR,Pallet_Rack,BLOCKED_EMPTY,Release only after operational authorisation (inspection),0,0,0,N,N,0,0,Space Planning Lead
+MEDIUM,WH01-PR-0139,WH01,PR,Pallet_Rack,BLOCKED_EMPTY,Release only after operational authorisation (inspection),0,0,0,N,N,0,0,Space Planning Lead
+MEDIUM,WH01-PR-0158,WH01,PR,Pallet_Rack,BLOCKED_EMPTY,Release only after operational authorisation (inspection),0,0,0,N,N,0,0,Space Planning Lead
+MEDIUM,WH01-PR-0171,WH01,PR,Pallet_Rack,BLOCKED_EMPTY,Release only after operational authorisation (inspection),0,0,0,N,N,0,0,Space Planning Lead
+MEDIUM,WH01-PR-0172,WH01,PR,Pallet_Rack,BLOCKED_EMPTY,Release only after operational authorisation (inspection),0,0,0,N,N,0,0,Space Planning Lead
+MEDIUM,WH01-PR-0186,WH01,PR,Pallet_Rack,BLOCKED_EMPTY,Release only after operational authorisation (inspection),0,0,0,N,N,0,0,Space Planning Lead
+MEDIUM,WH01-PR-0258,WH01,PR,Pallet_Rack,BLOCKED_EMPTY,Release only after operational authorisation (inspection),0,0,0,N,N,0,0,Space Planning Lead
+MEDIUM,WH01-BF-0034,WH01,BF,Bulk_Floor,BLOCKED_EMPTY,Release only after operational authorisation (inspection),0,0,0,N,N,0,0,Space Planning Lead
+MEDIUM,WH01-SH-0002,WH01,SH,Shelf_Bin,BLOCKED_EMPTY,Release only after operational authorisation (inspection),0,0,0,N,N,0,0,Space Planning Lead
+MEDIUM,WH01-SH-0015,WH01,SH,Shelf_Bin,BLOCKED_EMPTY,Release only after operational authorisation (inspection),0,0,0,N,N,0,0,Space Planning Lead
+MEDIUM,WH01-SH-0046,WH01,SH,Shelf_Bin,BLOCKED_EMPTY,Release only after operational authorisation (inspection),0,0,0,N,N,0,0,Space Planning Lead
+MEDIUM,WH01-PF-0020,WH01,PF,Pick_Face,BLOCKED_EMPTY,Release only after operational authorisation (inspection),0,0,0,N,N,0,0,Space Planning Lead
+MEDIUM,WH01-PF-0051,WH01,PF,Pick_Face,BLOCKED_EMPTY,Release only after operational authorisation (inspection),0,0,0,N,N,0,0,Space Planning Lead
+MEDIUM,WH02-PR-0044,WH02,PR,Pallet_Rack,BLOCKED_EMPTY,Release only after operational authorisation (inspection),0,0,0,N,N,0,0,Space Planning Lead
+MEDIUM,WH02-PR-0110,WH02,PR,Pallet_Rack,BLOCKED_EMPTY,Release only after operational authorisation (inspection),0,0,0,N,N,0,0,Space Planning Lead
+MEDIUM,WH02-PR-0154,WH02,PR,Pallet_Rack,BLOCKED_EMPTY,Release only after operational authorisation (inspection),0,0,0,N,N,0,0,Space Planning Lead
+MEDIUM,WH02-PR-0156,WH02,PR,Pallet_Rack,BLOCKED_EMPTY,Release only after operational authorisation (inspection),0,0,0,N,N,0,0,Space Planning Lead
+MEDIUM,WH02-PR-0270,WH02,PR,Pallet_Rack,BLOCKED_EMPTY,Release only after operational authorisation (inspection),0,0,0,N,N,0,0,Space Planning Lead
+MEDIUM,WH02-PR-0275,WH02,PR,Pallet_Rack,BLOCKED_EMPTY,Release only after operational authorisation (inspection),0,0,0,N,N,0,0,Space Planning Lead
+MEDIUM,WH02-BF-0033,WH02,BF,Bulk_Floor,BLOCKED_EMPTY,Release only after operational authorisation (inspection),0,0,0,N,N,0,0,Space Planning Lead
+MEDIUM,WH02-SH-0019,WH02,SH,Shelf_Bin,BLOCKED_EMPTY,Release only after operational authorisation (inspection),0,0,0,N,N,0,0,Space Planning Lead
+MEDIUM,WH02-SH-0050,WH02,SH,Shelf_Bin,BLOCKED_EMPTY,Release only after operational authorisation (inspection),0,0,0,N,N,0,0,Space Planning Lead
+MEDIUM,WH02-SH-0141,WH02,SH,Shelf_Bin,BLOCKED_EMPTY,Release only after operational authorisation (inspection),0,0,0,N,N,0,0,Space Planning Lead
+MEDIUM,WH02-PF-0091,WH02,PF,Pick_Face,BLOCKED_EMPTY,Release only after operational authorisation (inspection),0,0,0,N,N,0,0,Space Planning Lead
+MEDIUM,WH03-PR-0008,WH03,PR,Pallet_Rack,BLOCKED_EMPTY,Release only after operational authorisation (inspection),0,0,0,N,N,0,0,Space Planning Lead
+MEDIUM,WH03-PR-0030,WH03,PR,Pallet_Rack,BLOCKED_EMPTY,Release only after operational authorisation (inspection),0,0,0,N,N,0,0,Space Planning Lead
+MEDIUM,WH03-PR-0042,WH03,PR,Pallet_Rack,BLOCKED_EMPTY,Release only after operational authorisation (inspection),0,0,0,N,N,0,0,Space Planning Lead
+MEDIUM,WH03-PR-0056,WH03,PR,Pallet_Rack,BLOCKED_EMPTY,Release only after operational authorisation (inspection),0,0,0,N,N,0,0,Space Planning Lead
+MEDIUM,WH03-PR-0148,WH03,PR,Pallet_Rack,BLOCKED_EMPTY,Release only after operational authorisation (inspection),0,0,0,N,N,0,0,Space Planning Lead
+MEDIUM,WH03-PR-0163,WH03,PR,Pallet_Rack,BLOCKED_EMPTY,Release only after operational authorisation (inspection),0,0,0,N,N,0,0,Space Planning Lead
+MEDIUM,WH03-PR-0165,WH03,PR,Pallet_Rack,BLOCKED_EMPTY,Release only after operational authorisation (inspection),0,0,0,N,N,0,0,Space Planning Lead
+MEDIUM,WH03-PR-0247,WH03,PR,Pallet_Rack,BLOCKED_EMPTY,Release only after operational authorisation (inspection),0,0,0,N,N,0,0,Space Planning Lead
+MEDIUM,WH03-PR-0250,WH03,PR,Pallet_Rack,BLOCKED_EMPTY,Release only after operational authorisation (inspection),0,0,0,N,N,0,0,Space Planning Lead
+MEDIUM,WH03-PR-0255,WH03,PR,Pallet_Rack,BLOCKED_EMPTY,Release only after operational authorisation (inspection),0,0,0,N,N,0,0,Space Planning Lead
+MEDIUM,WH03-PR-0268,WH03,PR,Pallet_Rack,BLOCKED_EMPTY,Release only after operational authorisation (inspection),0,0,0,N,N,0,0,Space Planning Lead
+MEDIUM,WH03-BF-0005,WH03,BF,Bulk_Floor,BLOCKED_EMPTY,Release only after operational authorisation (inspection),0,0,0,N,N,0,0,Space Planning Lead
+MEDIUM,WH03-SH-0005,WH03,SH,Shelf_Bin,BLOCKED_EMPTY,Release only after operational authorisation (inspection),0,0,0,N,N,0,0,Space Planning Lead
+MEDIUM,WH03-PF-0077,WH03,PF,Pick_Face,BLOCKED_EMPTY,Release only after operational authorisation (inspection),0,0,0,N,N,0,0,Space Planning Lead
+MEDIUM,WH03-PF-0094,WH03,PF,Pick_Face,BLOCKED_EMPTY,Release only after operational authorisation (inspection),0,0,0,N,N,0,0,Space Planning Lead
+MEDIUM,WH04-PR-0004,WH04,PR,Pallet_Rack,BLOCKED_EMPTY,Release only after operational authorisation (inspection),0,0,0,N,N,0,0,Space Planning Lead
+MEDIUM,WH04-PR-0029,WH04,PR,Pallet_Rack,BLOCKED_EMPTY,Release only after operational authorisation (inspection),0,0,0,N,N,0,0,Space Planning Lead
+MEDIUM,WH04-PR-0043,WH04,PR,Pallet_Rack,BLOCKED_EMPTY,Release only after operational authorisation (inspection),0,0,0,N,N,0,0,Space Planning Lead
+MEDIUM,WH04-PR-0169,WH04,PR,Pallet_Rack,BLOCKED_EMPTY,Release only after operational authorisation (inspection),0,0,0,N,N,0,0,Space Planning Lead
+MEDIUM,WH04-PR-0200,WH04,PR,Pallet_Rack,BLOCKED_EMPTY,Release only after operational authorisation (inspection),0,0,0,N,N,0,0,Space Planning Lead
+MEDIUM,WH04-BF-0016,WH04,BF,Bulk_Floor,BLOCKED_EMPTY,Release only after operational authorisation (inspection),0,0,0,N,N,0,0,Space Planning Lead
+MEDIUM,WH04-SH-0030,WH04,SH,Shelf_Bin,BLOCKED_EMPTY,Release only after operational authorisation (inspection),0,0,0,N,N,0,0,Space Planning Lead
+MEDIUM,WH04-SH-0070,WH04,SH,Shelf_Bin,BLOCKED_EMPTY,Release only after operational authorisation (inspection),0,0,0,N,N,0,0,Space Planning Lead
+MEDIUM,WH04-SH-0121,WH04,SH,Shelf_Bin,BLOCKED_EMPTY,Release only after operational authorisation (inspection),0,0,0,N,N,0,0,Space Planning Lead
+MEDIUM,WH04-PF-0040,WH04,PF,Pick_Face,BLOCKED_EMPTY,Release only after operational authorisation (inspection),0,0,0,N,N,0,0,Space Planning Lead
+MEDIUM,WH04-PF-0045,WH04,PF,Pick_Face,BLOCKED_EMPTY,Release only after operational authorisation (inspection),0,0,0,N,N,0,0,Space Planning Lead
+MEDIUM,WH04-PF-0065,WH04,PF,Pick_Face,BLOCKED_EMPTY,Release only after operational authorisation (inspection),0,0,0,N,N,0,0,Space Planning Lead
+MEDIUM,WH04-PF-0088,WH04,PF,Pick_Face,BLOCKED_EMPTY,Release only after operational authorisation (inspection),0,0,0,N,N,0,0,Space Planning Lead
+MEDIUM,WH04-PF-0094,WH04,PF,Pick_Face,BLOCKED_EMPTY,Release only after operational authorisation (inspection),0,0,0,N,N,0,0,Space Planning Lead
+MEDIUM,WH05-PR-0037,WH05,PR,Pallet_Rack,BLOCKED_EMPTY,Release only after operational authorisation (inspection),0,0,0,N,N,0,0,Space Planning Lead
+MEDIUM,WH05-PR-0086,WH05,PR,Pallet_Rack,BLOCKED_EMPTY,Release only after operational authorisation (inspection),0,0,0,N,N,0,0,Space Planning Lead
+MEDIUM,WH05-PR-0120,WH05,PR,Pallet_Rack,BLOCKED_EMPTY,Release only after operational authorisation (inspection),0,0,0,N,N,0,0,Space Planning Lead
+MEDIUM,WH05-PR-0136,WH05,PR,Pallet_Rack,BLOCKED_EMPTY,Release only after operational authorisation (inspection),0,0,0,N,N,0,0,Space Planning Lead
+MEDIUM,WH05-PR-0156,WH05,PR,Pallet_Rack,BLOCKED_EMPTY,Release only after operational authorisation (inspection),0,0,0,N,N,0,0,Space Planning Lead
+MEDIUM,WH05-PR-0177,WH05,PR,Pallet_Rack,BLOCKED_EMPTY,Release only after operational authorisation (inspection),0,0,0,N,N,0,0,Space Planning Lead
+MEDIUM,WH05-PR-0220,WH05,PR,Pallet_Rack,BLOCKED_EMPTY,Release only after operational authorisation (inspection),0,0,0,N,N,0,0,Space Planning Lead
+MEDIUM,WH05-PR-0260,WH05,PR,Pallet_Rack,BLOCKED_EMPTY,Release only after operational authorisation (inspection),0,0,0,N,N,0,0,Space Planning Lead
+MEDIUM,WH05-PR-0281,WH05,PR,Pallet_Rack,BLOCKED_EMPTY,Release only after operational authorisation (inspection),0,0,0,N,N,0,0,Space Planning Lead
+MEDIUM,WH05-PR-0296,WH05,PR,Pallet_Rack,BLOCKED_EMPTY,Release only after operational authorisation (inspection),0,0,0,N,N,0,0,Space Planning Lead
+MEDIUM,WH05-BF-0035,WH05,BF,Bulk_Floor,BLOCKED_EMPTY,Release only after operational authorisation (inspection),0,0,0,N,N,0,0,Space Planning Lead
+MEDIUM,WH05-SH-0017,WH05,SH,Shelf_Bin,BLOCKED_EMPTY,Release only after operational authorisation (inspection),0,0,0,N,N,0,0,Space Planning Lead
+MEDIUM,WH05-SH-0027,WH05,SH,Shelf_Bin,BLOCKED_EMPTY,Release only after operational authorisation (inspection),0,0,0,N,N,0,0,Space Planning Lead
+MEDIUM,WH05-SH-0108,WH05,SH,Shelf_Bin,BLOCKED_EMPTY,Release only after operational authorisation (inspection),0,0,0,N,N,0,0,Space Planning Lead
+MEDIUM,WH05-SH-0137,WH05,SH,Shelf_Bin,BLOCKED_EMPTY,Release only after operational authorisation (inspection),0,0,0,N,N,0,0,Space Planning Lead
+MEDIUM,WH05-PF-0070,WH05,PF,Pick_Face,BLOCKED_EMPTY,Release only after operational authorisation (inspection),0,0,0,N,N,0,0,Space Planning Lead
+MEDIUM,WH05-PF-0081,WH05,PF,Pick_Face,BLOCKED_EMPTY,Release only after operational authorisation (inspection),0,0,0,N,N,0,0,Space Planning Lead
+LOW,WH05-BF-0040,WH05,BF,Bulk_Floor,NEAR_FULL,Watch: reserve for inbound peak,158,158,0,N,N,0,0,Space Planning Lead
+LOW,WH02-BF-0002,WH02,BF,Bulk_Floor,NEAR_FULL,Watch: reserve for inbound peak,153,158,0,N,N,0,0,Space Planning Lead
+LOW,WH01-BF-0015,WH01,BF,Bulk_Floor,NEAR_FULL,Watch: reserve for inbound peak,148,157,0,N,N,0,0,Space Planning Lead
+LOW,WH03-BF-0042,WH03,BF,Bulk_Floor,NEAR_FULL,Watch: reserve for inbound peak,147,154,0,N,N,0,0,Space Planning Lead
+LOW,WH03-BF-0007,WH03,BF,Bulk_Floor,NEAR_FULL,Watch: reserve for inbound peak,144,146,0,N,N,0,0,Space Planning Lead
+LOW,WH03-BF-0017,WH03,BF,Bulk_Floor,NEAR_FULL,Watch: reserve for inbound peak,142,145,0,N,N,0,0,Space Planning Lead
+LOW,WH02-BF-0036,WH02,BF,Bulk_Floor,NEAR_FULL,Watch: reserve for inbound peak,141,149,0,N,N,0,0,Space Planning Lead
+LOW,WH03-BF-0018,WH03,BF,Bulk_Floor,NEAR_FULL,Watch: reserve for inbound peak,137,139,0,N,N,0,0,Space Planning Lead
+LOW,WH02-BF-0020,WH02,BF,Bulk_Floor,NEAR_FULL,Watch: reserve for inbound peak,135,137,0,N,N,0,0,Space Planning Lead
+LOW,WH03-BF-0001,WH03,BF,Bulk_Floor,NEAR_FULL,Watch: reserve for inbound peak,135,136,0,N,N,0,0,Space Planning Lead
+LOW,WH03-BF-0003,WH03,BF,Bulk_Floor,NEAR_FULL,Watch: reserve for inbound peak,135,151,0,N,N,0,0,Space Planning Lead
+LOW,WH01-BF-0043,WH01,BF,Bulk_Floor,NEAR_FULL,Watch: reserve for inbound peak,134,149,0,N,N,0,0,Space Planning Lead
+LOW,WH01-BF-0005,WH01,BF,Bulk_Floor,NEAR_FULL,Watch: reserve for inbound peak,132,133,0,N,N,0,0,Space Planning Lead
+LOW,WH01-BF-0009,WH01,BF,Bulk_Floor,NEAR_FULL,Watch: reserve for inbound peak,132,134,0,N,N,0,0,Space Planning Lead
+LOW,WH02-BF-0040,WH02,BF,Bulk_Floor,NEAR_FULL,Watch: reserve for inbound peak,132,133,0,N,N,0,0,Space Planning Lead
+LOW,WH04-BF-0029,WH04,BF,Bulk_Floor,NEAR_FULL,Watch: reserve for inbound peak,131,139,0,N,N,0,0,Space Planning Lead
+LOW,WH01-BF-0041,WH01,BF,Bulk_Floor,NEAR_FULL,Watch: reserve for inbound peak,130,150,0,N,N,0,0,Space Planning Lead
+LOW,WH02-BF-0038,WH02,BF,Bulk_Floor,NEAR_FULL,Watch: reserve for inbound peak,130,132,0,N,N,0,0,Space Planning Lead
+LOW,WH02-BF-0021,WH02,BF,Bulk_Floor,NEAR_FULL,Watch: reserve for inbound peak,129,141,0,N,N,0,0,Space Planning Lead
+LOW,WH05-BF-0012,WH05,BF,Bulk_Floor,NEAR_FULL,Watch: reserve for inbound peak,128,130,0,N,N,0,0,Space Planning Lead
+LOW,WH05-BF-0046,WH05,BF,Bulk_Floor,NEAR_FULL,Watch: reserve for inbound peak,128,130,0,N,N,0,0,Space Planning Lead
+LOW,WH01-BF-0007,WH01,BF,Bulk_Floor,NEAR_FULL,Watch: reserve for inbound peak,127,144,0,N,N,0,0,Space Planning Lead
+LOW,WH03-BF-0013,WH03,BF,Bulk_Floor,NEAR_FULL,Watch: reserve for inbound peak,127,129,0,N,N,0,0,Space Planning Lead
+LOW,WH05-BF-0044,WH05,BF,Bulk_Floor,NEAR_FULL,Watch: reserve for inbound peak,126,134,0,N,N,0,0,Space Planning Lead
+LOW,WH04-BF-0030,WH04,BF,Bulk_Floor,NEAR_FULL,Watch: reserve for inbound peak,125,133,0,N,N,0,0,Space Planning Lead
+LOW,WH04-BF-0026,WH04,BF,Bulk_Floor,NEAR_FULL,Watch: reserve for inbound peak,124,137,0,N,N,0,0,Space Planning Lead
+LOW,WH02-BF-0024,WH02,BF,Bulk_Floor,NEAR_FULL,Watch: reserve for inbound peak,123,144,0,N,N,0,0,Space Planning Lead
+LOW,WH03-BF-0012,WH03,BF,Bulk_Floor,NEAR_FULL,Watch: reserve for inbound peak,123,125,0,N,N,0,0,Space Planning Lead
+LOW,WH03-BF-0046,WH03,BF,Bulk_Floor,NEAR_FULL,Watch: reserve for inbound peak,123,137,0,N,N,0,0,Space Planning Lead
+LOW,WH04-BF-0042,WH04,BF,Bulk_Floor,NEAR_FULL,Watch: reserve for inbound peak,123,130,0,N,N,0,0,Space Planning Lead
+LOW,WH02-BF-0015,WH02,BF,Bulk_Floor,NEAR_FULL,Watch: reserve for inbound peak,122,134,0,N,N,0,0,Space Planning Lead
+LOW,WH03-BF-0028,WH03,BF,Bulk_Floor,NEAR_FULL,Watch: reserve for inbound peak,121,127,0,N,N,0,0,Space Planning Lead
+LOW,WH04-PR-0212,WH04,PR,Pallet_Rack,NEAR_FULL,Watch: reserve for inbound peak,120,120,0,N,N,0,0,Space Planning Lead
+LOW,WH04-BF-0010,WH04,BF,Bulk_Floor,NEAR_FULL,Watch: reserve for inbound peak,119,121,0,N,N,0,0,Space Planning Lead
+LOW,WH05-BF-0042,WH05,BF,Bulk_Floor,NEAR_FULL,Watch: reserve for inbound peak,119,120,0,N,N,0,0,Space Planning Lead
+LOW,WH01-PR-0237,WH01,PR,Pallet_Rack,NEAR_FULL,Watch: reserve for inbound peak,118,119,0,N,N,0,0,Space Planning Lead
+LOW,WH04-PR-0227,WH04,PR,Pallet_Rack,NEAR_FULL,Watch: reserve for inbound peak,118,119,0,N,N,0,0,Space Planning Lead
+LOW,WH04-PR-0272,WH04,PR,Pallet_Rack,NEAR_FULL,Watch: reserve for inbound peak,118,120,0,N,N,0,0,Space Planning Lead
+LOW,WH01-PR-0174,WH01,PR,Pallet_Rack,NEAR_FULL,Watch: reserve for inbound peak,117,117,0,N,N,0,0,Space Planning Lead
+LOW,WH03-PR-0181,WH03,PR,Pallet_Rack,NEAR_FULL,Watch: reserve for inbound peak,117,117,0,N,N,0,0,Space Planning Lead
+LOW,WH05-BF-0036,WH05,BF,Bulk_Floor,NEAR_FULL,Watch: reserve for inbound peak,117,133,0,N,N,0,0,Space Planning Lead
+LOW,WH02-PR-0098,WH02,PR,Pallet_Rack,NEAR_FULL,Watch: reserve for inbound peak,116,119,0,N,N,0,0,Space Planning Lead
+LOW,WH05-PR-0074,WH05,PR,Pallet_Rack,NEAR_FULL,Watch: reserve for inbound peak,116,118,0,N,N,0,0,Space Planning Lead
+LOW,WH01-PR-0040,WH01,PR,Pallet_Rack,NEAR_FULL,Watch: reserve for inbound peak,115,117,0,N,N,0,0,Space Planning Lead
+LOW,WH01-BF-0013,WH01,BF,Bulk_Floor,NEAR_FULL,Watch: reserve for inbound peak,115,120,0,N,N,0,0,Space Planning Lead
+LOW,WH02-PR-0087,WH02,PR,Pallet_Rack,NEAR_FULL,Watch: reserve for inbound peak,115,120,0,N,N,0,0,Space Planning Lead
+LOW,WH04-PR-0117,WH04,PR,Pallet_Rack,NEAR_FULL,Watch: reserve for inbound peak,115,119,0,N,N,0,0,Space Planning Lead
+LOW,WH04-PR-0141,WH04,PR,Pallet_Rack,NEAR_FULL,Watch: reserve for inbound peak,115,120,0,N,N,0,0,Space Planning Lead
+LOW,WH01-PR-0048,WH01,PR,Pallet_Rack,NEAR_FULL,Watch: reserve for inbound peak,114,116,0,N,N,0,0,Space Planning Lead
+LOW,WH01-PR-0181,WH01,PR,Pallet_Rack,NEAR_FULL,Watch: reserve for inbound peak,113,114,0,N,N,0,0,Space Planning Lead
+LOW,WH02-PR-0171,WH02,PR,Pallet_Rack,NEAR_FULL,Watch: reserve for inbound peak,113,117,0,N,N,0,0,Space Planning Lead
+LOW,WH02-PR-0193,WH02,PR,Pallet_Rack,NEAR_FULL,Watch: reserve for inbound peak,113,114,0,N,N,0,0,Space Planning Lead
+LOW,WH02-PR-0204,WH02,PR,Pallet_Rack,NEAR_FULL,Watch: reserve for inbound peak,113,120,0,N,N,0,0,Space Planning Lead
+LOW,WH01-PR-0084,WH01,PR,Pallet_Rack,NEAR_FULL,Watch: reserve for inbound peak,112,116,0,N,N,0,0,Space Planning Lead
+LOW,WH03-PR-0171,WH03,PR,Pallet_Rack,NEAR_FULL,Watch: reserve for inbound peak,112,113,0,N,N,0,0,Space Planning Lead
+LOW,WH01-PR-0180,WH01,PR,Pallet_Rack,NEAR_FULL,Watch: reserve for inbound peak,110,110,0,N,N,0,0,Space Planning Lead
+LOW,WH03-PR-0269,WH03,PR,Pallet_Rack,NEAR_FULL,Watch: reserve for inbound peak,110,115,0,N,N,0,0,Space Planning Lead
+LOW,WH05-PR-0020,WH05,PR,Pallet_Rack,NEAR_FULL,Watch: reserve for inbound peak,110,110,0,N,N,0,0,Space Planning Lead
+LOW,WH02-PR-0015,WH02,PR,Pallet_Rack,NEAR_FULL,Watch: reserve for inbound peak,109,111,0,N,N,0,0,Space Planning Lead
+LOW,WH02-PR-0125,WH02,PR,Pallet_Rack,NEAR_FULL,Watch: reserve for inbound peak,109,109,0,N,N,0,0,Space Planning Lead
+LOW,WH04-PR-0161,WH04,PR,Pallet_Rack,NEAR_FULL,Watch: reserve for inbound peak,109,117,0,N,N,0,0,Space Planning Lead
+LOW,WH04-PR-0214,WH04,PR,Pallet_Rack,NEAR_FULL,Watch: reserve for inbound peak,109,111,0,N,N,0,0,Space Planning Lead
+LOW,WH04-PR-0279,WH04,PR,Pallet_Rack,NEAR_FULL,Watch: reserve for inbound peak,109,116,0,N,N,0,0,Space Planning Lead
+LOW,WH02-PR-0010,WH02,PR,Pallet_Rack,NEAR_FULL,Watch: reserve for inbound peak,108,117,0,N,N,0,0,Space Planning Lead
+LOW,WH02-PR-0116,WH02,PR,Pallet_Rack,NEAR_FULL,Watch: reserve for inbound peak,108,108,0,N,N,0,0,Space Planning Lead
+LOW,WH02-PR-0158,WH02,PR,Pallet_Rack,NEAR_FULL,Watch: reserve for inbound peak,108,120,0,N,N,0,0,Space Planning Lead
+LOW,WH05-PR-0180,WH05,PR,Pallet_Rack,NEAR_FULL,Watch: reserve for inbound peak,108,109,0,N,N,0,0,Space Planning Lead
+LOW,WH01-PR-0007,WH01,PR,Pallet_Rack,NEAR_FULL,Watch: reserve for inbound peak,107,109,0,N,N,0,0,Space Planning Lead
+LOW,WH01-PR-0129,WH01,PR,Pallet_Rack,NEAR_FULL,Watch: reserve for inbound peak,107,110,0,N,N,0,0,Space Planning Lead
+LOW,WH03-PR-0009,WH03,PR,Pallet_Rack,NEAR_FULL,Watch: reserve for inbound peak,107,120,0,N,N,0,0,Space Planning Lead
+LOW,WH03-PR-0117,WH03,PR,Pallet_Rack,NEAR_FULL,Watch: reserve for inbound peak,107,117,0,N,N,0,0,Space Planning Lead
+LOW,WH01-PR-0246,WH01,PR,Pallet_Rack,NEAR_FULL,Watch: reserve for inbound peak,106,120,0,N,N,0,0,Space Planning Lead
+LOW,WH04-PR-0163,WH04,PR,Pallet_Rack,NEAR_FULL,Watch: reserve for inbound peak,106,111,0,N,N,0,0,Space Planning Lead
+LOW,WH04-BF-0049,WH04,BF,Bulk_Floor,NEAR_FULL,Watch: reserve for inbound peak,106,123,0,N,N,0,0,Space Planning Lead
+LOW,WH01-PR-0103,WH01,PR,Pallet_Rack,NEAR_FULL,Watch: reserve for inbound peak,105,108,0,N,N,0,0,Space Planning Lead
+LOW,WH03-PR-0209,WH03,PR,Pallet_Rack,NEAR_FULL,Watch: reserve for inbound peak,105,117,0,N,N,0,0,Space Planning Lead
+LOW,WH03-PR-0266,WH03,PR,Pallet_Rack,NEAR_FULL,Watch: reserve for inbound peak,105,119,0,N,N,0,0,Space Planning Lead
+LOW,WH04-PR-0063,WH04,PR,Pallet_Rack,NEAR_FULL,Watch: reserve for inbound peak,105,105,0,N,N,0,0,Space Planning Lead
+LOW,WH02-PR-0058,WH02,PR,Pallet_Rack,NEAR_FULL,Watch: reserve for inbound peak,104,119,0,N,N,0,0,Space Planning Lead
+LOW,WH02-PR-0108,WH02,PR,Pallet_Rack,NEAR_FULL,Watch: reserve for inbound peak,104,117,0,N,N,0,0,Space Planning Lead
+LOW,WH03-PR-0102,WH03,PR,Pallet_Rack,NEAR_FULL,Watch: reserve for inbound peak,104,116,0,N,N,0,0,Space Planning Lead
+LOW,WH04-PR-0243,WH04,PR,Pallet_Rack,NEAR_FULL,Watch: reserve for inbound peak,104,109,0,N,N,0,0,Space Planning Lead
+LOW,WH05-PR-0030,WH05,PR,Pallet_Rack,NEAR_FULL,Watch: reserve for inbound peak,104,113,0,N,N,0,0,Space Planning Lead
+LOW,WH05-PR-0111,WH05,PR,Pallet_Rack,NEAR_FULL,Watch: reserve for inbound peak,104,112,0,N,N,0,0,Space Planning Lead
+LOW,WH01-PR-0018,WH01,PR,Pallet_Rack,NEAR_FULL,Watch: reserve for inbound peak,103,103,0,N,N,0,0,Space Planning Lead
+LOW,WH01-PR-0071,WH01,PR,Pallet_Rack,NEAR_FULL,Watch: reserve for inbound peak,103,116,0,N,N,0,0,Space Planning Lead
+LOW,WH03-PR-0052,WH03,PR,Pallet_Rack,NEAR_FULL,Watch: reserve for inbound peak,103,103,0,N,N,0,0,Space Planning Lead
+LOW,WH04-PR-0093,WH04,PR,Pallet_Rack,NEAR_FULL,Watch: reserve for inbound peak,103,116,0,N,N,0,0,Space Planning Lead
+LOW,WH04-PR-0282,WH04,PR,Pallet_Rack,NEAR_FULL,Watch: reserve for inbound peak,103,113,0,N,N,0,0,Space Planning Lead
+LOW,WH05-PR-0211,WH05,PR,Pallet_Rack,NEAR_FULL,Watch: reserve for inbound peak,103,118,0,N,N,0,0,Space Planning Lead
+LOW,WH01-PR-0015,WH01,PR,Pallet_Rack,NEAR_FULL,Watch: reserve for inbound peak,102,113,0,N,N,0,0,Space Planning Lead
+LOW,WH01-PR-0100,WH01,PR,Pallet_Rack,NEAR_FULL,Watch: reserve for inbound peak,102,118,0,N,N,0,0,Space Planning Lead
+LOW,WH01-PR-0189,WH01,PR,Pallet_Rack,NEAR_FULL,Watch: reserve for inbound peak,102,103,0,N,N,0,0,Space Planning Lead
+LOW,WH02-PR-0140,WH02,PR,Pallet_Rack,NEAR_FULL,Watch: reserve for inbound peak,102,106,0,N,N,0,0,Space Planning Lead
+LOW,WH02-PR-0253,WH02,PR,Pallet_Rack,NEAR_FULL,Watch: reserve for inbound peak,102,111,0,N,N,0,0,Space Planning Lead
+LOW,WH03-PR-0063,WH03,PR,Pallet_Rack,NEAR_FULL,Watch: reserve for inbound peak,102,120,0,N,N,0,0,Space Planning Lead
+LOW,WH04-PR-0223,WH04,PR,Pallet_Rack,NEAR_FULL,Watch: reserve for inbound peak,102,108,0,N,N,0,0,Space Planning Lead
+LOW,WH05-PR-0034,WH05,PR,Pallet_Rack,NEAR_FULL,Watch: reserve for inbound peak,102,117,0,N,N,0,0,Space Planning Lead
+LOW,WH05-PR-0216,WH05,PR,Pallet_Rack,NEAR_FULL,Watch: reserve for inbound peak,102,120,0,N,N,0,0,Space Planning Lead
+LOW,WH01-PR-0080,WH01,PR,Pallet_Rack,NEAR_FULL,Watch: reserve for inbound peak,101,112,0,N,N,0,0,Space Planning Lead
+LOW,WH01-PR-0290,WH01,PR,Pallet_Rack,NEAR_FULL,Watch: reserve for inbound peak,101,108,0,N,N,0,0,Space Planning Lead
+LOW,WH03-PR-0007,WH03,PR,Pallet_Rack,NEAR_FULL,Watch: reserve for inbound peak,101,104,0,N,N,0,0,Space Planning Lead
+LOW,WH03-PR-0015,WH03,PR,Pallet_Rack,NEAR_FULL,Watch: reserve for inbound peak,101,111,0,N,N,0,0,Space Planning Lead
+LOW,WH04-PR-0105,WH04,PR,Pallet_Rack,NEAR_FULL,Watch: reserve for inbound peak,101,101,0,N,N,0,0,Space Planning Lead
+LOW,WH04-PR-0138,WH04,PR,Pallet_Rack,NEAR_FULL,Watch: reserve for inbound peak,101,113,0,N,N,0,0,Space Planning Lead
+LOW,WH05-PR-0038,WH05,PR,Pallet_Rack,NEAR_FULL,Watch: reserve for inbound peak,101,118,0,N,N,0,0,Space Planning Lead
+LOW,WH05-PR-0109,WH05,PR,Pallet_Rack,NEAR_FULL,Watch: reserve for inbound peak,101,103,0,N,N,0,0,Space Planning Lead
+LOW,WH05-PR-0127,WH05,PR,Pallet_Rack,NEAR_FULL,Watch: reserve for inbound peak,101,113,0,N,N,0,0,Space Planning Lead
+LOW,WH01-PR-0274,WH01,PR,Pallet_Rack,NEAR_FULL,Watch: reserve for inbound peak,100,114,0,N,N,0,0,Space Planning Lead
+LOW,WH02-PR-0061,WH02,PR,Pallet_Rack,NEAR_FULL,Watch: reserve for inbound peak,100,100,0,N,N,0,0,Space Planning Lead
+LOW,WH04-PR-0031,WH04,PR,Pallet_Rack,NEAR_FULL,Watch: reserve for inbound peak,100,112,0,N,N,0,0,Space Planning Lead
+LOW,WH05-PR-0191,WH05,PR,Pallet_Rack,NEAR_FULL,Watch: reserve for inbound peak,100,107,0,N,N,0,0,Space Planning Lead
+LOW,WH01-PR-0021,WH01,PR,Pallet_Rack,NEAR_FULL,Watch: reserve for inbound peak,99,101,0,N,N,0,0,Space Planning Lead
+LOW,WH01-PR-0114,WH01,PR,Pallet_Rack,NEAR_FULL,Watch: reserve for inbound peak,99,106,0,N,N,0,0,Space Planning Lead
+LOW,WH02-PR-0133,WH02,PR,Pallet_Rack,NEAR_FULL,Watch: reserve for inbound peak,99,111,0,N,N,0,0,Space Planning Lead
+LOW,WH02-PR-0168,WH02,PR,Pallet_Rack,NEAR_FULL,Watch: reserve for inbound peak,99,106,0,N,N,0,0,Space Planning Lead
+LOW,WH02-PR-0268,WH02,PR,Pallet_Rack,NEAR_FULL,Watch: reserve for inbound peak,99,112,0,N,N,0,0,Space Planning Lead
+LOW,WH03-PR-0182,WH03,PR,Pallet_Rack,NEAR_FULL,Watch: reserve for inbound peak,99,102,0,N,N,0,0,Space Planning Lead
+LOW,WH04-PR-0038,WH04,PR,Pallet_Rack,NEAR_FULL,Watch: reserve for inbound peak,99,104,0,N,N,0,0,Space Planning Lead
+LOW,WH04-PR-0095,WH04,PR,Pallet_Rack,NEAR_FULL,Watch: reserve for inbound peak,99,113,0,N,N,0,0,Space Planning Lead
+LOW,WH05-PR-0173,WH05,PR,Pallet_Rack,NEAR_FULL,Watch: reserve for inbound peak,99,106,0,N,N,0,0,Space Planning Lead
+LOW,WH01-PR-0135,WH01,PR,Pallet_Rack,NEAR_FULL,Watch: reserve for inbound peak,98,103,0,N,N,0,0,Space Planning Lead
+LOW,WH02-PR-0056,WH02,PR,Pallet_Rack,NEAR_FULL,Watch: reserve for inbound peak,98,107,0,N,N,0,0,Space Planning Lead
+LOW,WH02-PR-0085,WH02,PR,Pallet_Rack,NEAR_FULL,Watch: reserve for inbound peak,98,105,0,N,N,0,0,Space Planning Lead
+LOW,WH02-PR-0090,WH02,PR,Pallet_Rack,NEAR_FULL,Watch: reserve for inbound peak,98,99,0,N,N,0,0,Space Planning Lead
+LOW,WH02-PR-0209,WH02,PR,Pallet_Rack,NEAR_FULL,Watch: reserve for inbound peak,98,109,0,N,N,0,0,Space Planning Lead
+LOW,WH03-PR-0040,WH03,PR,Pallet_Rack,NEAR_FULL,Watch: reserve for inbound peak,98,99,0,N,N,0,0,Space Planning Lead
+LOW,WH04-PR-0298,WH04,PR,Pallet_Rack,NEAR_FULL,Watch: reserve for inbound peak,98,100,0,N,N,0,0,Space Planning Lead
+LOW,WH05-PR-0178,WH05,PR,Pallet_Rack,NEAR_FULL,Watch: reserve for inbound peak,98,99,0,N,N,0,0,Space Planning Lead
+LOW,WH01-PR-0191,WH01,PR,Pallet_Rack,NEAR_FULL,Watch: reserve for inbound peak,97,100,0,N,N,0,0,Space Planning Lead
+LOW,WH02-PR-0088,WH02,PR,Pallet_Rack,NEAR_FULL,Watch: reserve for inbound peak,97,107,0,N,N,0,0,Space Planning Lead
+LOW,WH03-PR-0245,WH03,PR,Pallet_Rack,NEAR_FULL,Watch: reserve for inbound peak,97,106,0,N,N,0,0,Space Planning Lead
+LOW,WH04-PR-0209,WH04,PR,Pallet_Rack,NEAR_FULL,Watch: reserve for inbound peak,97,98,0,N,N,0,0,Space Planning Lead
+LOW,WH05-PR-0203,WH05,PR,Pallet_Rack,NEAR_FULL,Watch: reserve for inbound peak,97,105,0,N,N,0,0,Space Planning Lead
+LOW,WH02-PR-0032,WH02,PR,Pallet_Rack,NEAR_FULL,Watch: reserve for inbound peak,96,106,0,N,N,0,0,Space Planning Lead
+LOW,WH02-PR-0067,WH02,PR,Pallet_Rack,NEAR_FULL,Watch: reserve for inbound peak,96,99,0,N,N,0,0,Space Planning Lead
+LOW,WH02-PR-0118,WH02,PR,Pallet_Rack,NEAR_FULL,Watch: reserve for inbound peak,96,106,0,N,N,0,0,Space Planning Lead
+LOW,WH03-PR-0172,WH03,PR,Pallet_Rack,NEAR_FULL,Watch: reserve for inbound peak,96,105,0,N,N,0,0,Space Planning Lead
+LOW,WH03-PR-0283,WH03,PR,Pallet_Rack,NEAR_FULL,Watch: reserve for inbound peak,96,97,0,N,N,0,0,Space Planning Lead
+LOW,WH04-PR-0104,WH04,PR,Pallet_Rack,NEAR_FULL,Watch: reserve for inbound peak,96,96,0,N,N,0,0,Space Planning Lead
+LOW,WH04-PR-0173,WH04,PR,Pallet_Rack,NEAR_FULL,Watch: reserve for inbound peak,96,98,0,N,N,0,0,Space Planning Lead
+LOW,WH05-PR-0124,WH05,PR,Pallet_Rack,NEAR_FULL,Watch: reserve for inbound peak,96,99,0,N,N,0,0,Space Planning Lead
+LOW,WH01-PR-0179,WH01,PR,Pallet_Rack,NEAR_FULL,Watch: reserve for inbound peak,95,106,0,N,N,0,0,Space Planning Lead
+LOW,WH01-PR-0200,WH01,PR,Pallet_Rack,NEAR_FULL,Watch: reserve for inbound peak,95,96,0,N,N,0,0,Space Planning Lead
+LOW,WH01-PR-0236,WH01,PR,Pallet_Rack,NEAR_FULL,Watch: reserve for inbound peak,95,108,0,N,N,0,0,Space Planning Lead
+LOW,WH01-PR-0240,WH01,PR,Pallet_Rack,NEAR_FULL,Watch: reserve for inbound peak,95,95,0,N,N,0,0,Space Planning Lead
+LOW,WH03-PR-0080,WH03,PR,Pallet_Rack,NEAR_FULL,Watch: reserve for inbound peak,95,102,0,N,N,0,0,Space Planning Lead
+LOW,WH05-PR-0119,WH05,PR,Pallet_Rack,NEAR_FULL,Watch: reserve for inbound peak,95,107,0,N,N,0,0,Space Planning Lead
+LOW,WH05-PR-0123,WH05,PR,Pallet_Rack,NEAR_FULL,Watch: reserve for inbound peak,95,99,0,N,N,0,0,Space Planning Lead
+LOW,WH05-PR-0142,WH05,PR,Pallet_Rack,NEAR_FULL,Watch: reserve for inbound peak,95,96,0,N,N,0,0,Space Planning Lead
+LOW,WH05-PR-0183,WH05,PR,Pallet_Rack,NEAR_FULL,Watch: reserve for inbound peak,95,96,0,N,N,0,0,Space Planning Lead
+LOW,WH01-PR-0001,WH01,PR,Pallet_Rack,NEAR_FULL,Watch: reserve for inbound peak,94,105,0,N,N,0,0,Space Planning Lead
+LOW,WH01-PR-0056,WH01,PR,Pallet_Rack,NEAR_FULL,Watch: reserve for inbound peak,94,108,0,N,N,0,0,Space Planning Lead
+LOW,WH01-PR-0231,WH01,PR,Pallet_Rack,NEAR_FULL,Watch: reserve for inbound peak,94,95,0,N,N,0,0,Space Planning Lead
+LOW,WH01-PR-0257,WH01,PR,Pallet_Rack,NEAR_FULL,Watch: reserve for inbound peak,94,98,0,N,N,0,0,Space Planning Lead
+LOW,WH01-PR-0279,WH01,PR,Pallet_Rack,NEAR_FULL,Watch: reserve for inbound peak,94,94,0,N,N,0,0,Space Planning Lead
+LOW,WH02-PR-0278,WH02,PR,Pallet_Rack,NEAR_FULL,Watch: reserve for inbound peak,94,96,0,N,N,0,0,Space Planning Lead
+LOW,WH03-PR-0226,WH03,PR,Pallet_Rack,NEAR_FULL,Watch: reserve for inbound peak,94,95,0,N,N,0,0,Space Planning Lead
+LOW,WH04-PR-0047,WH04,PR,Pallet_Rack,NEAR_FULL,Watch: reserve for inbound peak,94,108,0,N,N,0,0,Space Planning Lead
+LOW,WH04-PR-0263,WH04,PR,Pallet_Rack,NEAR_FULL,Watch: reserve for inbound peak,94,94,0,N,N,0,0,Space Planning Lead
+LOW,WH05-PR-0079,WH05,PR,Pallet_Rack,NEAR_FULL,Watch: reserve for inbound peak,94,110,0,N,N,0,0,Space Planning Lead
+LOW,WH01-PR-0009,WH01,PR,Pallet_Rack,NEAR_FULL,Watch: reserve for inbound peak,93,104,0,N,N,0,0,Space Planning Lead
+LOW,WH02-PR-0220,WH02,PR,Pallet_Rack,NEAR_FULL,Watch: reserve for inbound peak,93,105,0,N,N,0,0,Space Planning Lead
+LOW,WH02-PR-0274,WH02,PR,Pallet_Rack,NEAR_FULL,Watch: reserve for inbound peak,93,108,0,N,N,0,0,Space Planning Lead
+LOW,WH04-PR-0134,WH04,PR,Pallet_Rack,NEAR_FULL,Watch: reserve for inbound peak,93,93,0,N,N,0,0,Space Planning Lead
+LOW,WH05-PR-0067,WH05,PR,Pallet_Rack,NEAR_FULL,Watch: reserve for inbound peak,93,103,0,N,N,0,0,Space Planning Lead
+LOW,WH05-PR-0118,WH05,PR,Pallet_Rack,NEAR_FULL,Watch: reserve for inbound peak,93,99,0,N,N,0,0,Space Planning Lead
+LOW,WH05-PR-0272,WH05,PR,Pallet_Rack,NEAR_FULL,Watch: reserve for inbound peak,93,101,0,N,N,0,0,Space Planning Lead
+LOW,WH04-PR-0096,WH04,PR,Pallet_Rack,NEAR_FULL,Watch: reserve for inbound peak,92,92,0,N,N,0,0,Space Planning Lead
+LOW,WH04-PR-0292,WH04,PR,Pallet_Rack,NEAR_FULL,Watch: reserve for inbound peak,92,103,0,N,N,0,0,Space Planning Lead
+LOW,WH05-PR-0193,WH05,PR,Pallet_Rack,NEAR_FULL,Watch: reserve for inbound peak,92,92,0,N,N,0,0,Space Planning Lead
+LOW,WH01-PR-0208,WH01,PR,Pallet_Rack,NEAR_FULL,Watch: reserve for inbound peak,91,92,0,N,N,0,0,Space Planning Lead
+LOW,WH02-PR-0016,WH02,PR,Pallet_Rack,NEAR_FULL,Watch: reserve for inbound peak,91,92,0,N,N,0,0,Space Planning Lead
+LOW,WH02-PR-0025,WH02,PR,Pallet_Rack,NEAR_FULL,Watch: reserve for inbound peak,91,93,0,N,N,0,0,Space Planning Lead
+LOW,WH02-PR-0071,WH02,PR,Pallet_Rack,NEAR_FULL,Watch: reserve for inbound peak,91,99,0,N,N,0,0,Space Planning Lead
+LOW,WH03-PR-0032,WH03,PR,Pallet_Rack,NEAR_FULL,Watch: reserve for inbound peak,91,101,0,N,N,0,0,Space Planning Lead
+LOW,WH03-PR-0132,WH03,PR,Pallet_Rack,NEAR_FULL,Watch: reserve for inbound peak,91,102,0,N,N,0,0,Space Planning Lead
+LOW,WH04-PR-0100,WH04,PR,Pallet_Rack,NEAR_FULL,Watch: reserve for inbound peak,91,103,0,N,N,0,0,Space Planning Lead
+LOW,WH01-PR-0064,WH01,PR,Pallet_Rack,NEAR_FULL,Watch: reserve for inbound peak,90,93,0,N,N,0,0,Space Planning Lead
+LOW,WH01-PR-0095,WH01,PR,Pallet_Rack,NEAR_FULL,Watch: reserve for inbound peak,90,91,0,N,N,0,0,Space Planning Lead
+LOW,WH01-PR-0206,WH01,PR,Pallet_Rack,NEAR_FULL,Watch: reserve for inbound peak,90,99,0,N,N,0,0,Space Planning Lead
+LOW,WH02-PR-0001,WH02,PR,Pallet_Rack,NEAR_FULL,Watch: reserve for inbound peak,90,101,0,N,N,0,0,Space Planning Lead
+LOW,WH03-PR-0130,WH03,PR,Pallet_Rack,NEAR_FULL,Watch: reserve for inbound peak,90,101,0,N,N,0,0,Space Planning Lead
+LOW,WH04-PR-0046,WH04,PR,Pallet_Rack,NEAR_FULL,Watch: reserve for inbound peak,90,92,0,N,N,0,0,Space Planning Lead
+LOW,WH04-PR-0061,WH04,PR,Pallet_Rack,NEAR_FULL,Watch: reserve for inbound peak,90,96,0,N,N,0,0,Space Planning Lead
+LOW,WH04-PR-0132,WH04,PR,Pallet_Rack,NEAR_FULL,Watch: reserve for inbound peak,90,91,0,N,N,0,0,Space Planning Lead
+LOW,WH04-PR-0269,WH04,PR,Pallet_Rack,NEAR_FULL,Watch: reserve for inbound peak,90,105,0,N,N,0,0,Space Planning Lead
+LOW,WH01-PR-0145,WH01,PR,Pallet_Rack,NEAR_FULL,Watch: reserve for inbound peak,89,103,0,N,N,0,0,Space Planning Lead
+LOW,WH02-PR-0049,WH02,PR,Pallet_Rack,NEAR_FULL,Watch: reserve for inbound peak,89,90,0,N,N,0,0,Space Planning Lead
+LOW,WH02-PR-0255,WH02,PR,Pallet_Rack,NEAR_FULL,Watch: reserve for inbound peak,89,91,0,N,N,0,0,Space Planning Lead
+LOW,WH03-PR-0296,WH03,PR,Pallet_Rack,NEAR_FULL,Watch: reserve for inbound peak,89,103,0,N,N,0,0,Space Planning Lead
+LOW,WH03-PR-0300,WH03,PR,Pallet_Rack,NEAR_FULL,Watch: reserve for inbound peak,89,90,0,N,N,0,0,Space Planning Lead
+LOW,WH04-PR-0111,WH04,PR,Pallet_Rack,NEAR_FULL,Watch: reserve for inbound peak,89,95,0,N,N,0,0,Space Planning Lead
+LOW,WH04-PR-0118,WH04,PR,Pallet_Rack,NEAR_FULL,Watch: reserve for inbound peak,89,102,0,N,N,0,0,Space Planning Lead
+LOW,WH04-PR-0231,WH04,PR,Pallet_Rack,NEAR_FULL,Watch: reserve for inbound peak,89,90,0,N,N,0,0,Space Planning Lead
+LOW,WH05-PR-0043,WH05,PR,Pallet_Rack,NEAR_FULL,Watch: reserve for inbound peak,89,89,0,N,N,0,0,Space Planning Lead
+LOW,WH05-PR-0055,WH05,PR,Pallet_Rack,NEAR_FULL,Watch: reserve for inbound peak,89,89,0,N,N,0,0,Space Planning Lead
+LOW,WH05-PR-0073,WH05,PR,Pallet_Rack,NEAR_FULL,Watch: reserve for inbound peak,89,92,0,N,N,0,0,Space Planning Lead
+LOW,WH05-PR-0112,WH05,PR,Pallet_Rack,NEAR_FULL,Watch: reserve for inbound peak,89,98,0,N,N,0,0,Space Planning Lead
+LOW,WH02-PR-0017,WH02,PR,Pallet_Rack,NEAR_FULL,Watch: reserve for inbound peak,88,96,0,N,N,0,0,Space Planning Lead
+LOW,WH02-PR-0182,WH02,PR,Pallet_Rack,NEAR_FULL,Watch: reserve for inbound peak,88,94,0,N,N,0,0,Space Planning Lead
+LOW,WH02-PR-0234,WH02,PR,Pallet_Rack,NEAR_FULL,Watch: reserve for inbound peak,88,88,0,N,N,0,0,Space Planning Lead
+LOW,WH03-PR-0071,WH03,PR,Pallet_Rack,NEAR_FULL,Watch: reserve for inbound peak,88,88,0,N,N,0,0,Space Planning Lead
+LOW,WH03-PR-0185,WH03,PR,Pallet_Rack,NEAR_FULL,Watch: reserve for inbound peak,88,89,0,N,N,0,0,Space Planning Lead
+LOW,WH05-PR-0148,WH05,PR,Pallet_Rack,NEAR_FULL,Watch: reserve for inbound peak,88,89,0,N,N,0,0,Space Planning Lead
+LOW,WH05-PR-0250,WH05,PR,Pallet_Rack,NEAR_FULL,Watch: reserve for inbound peak,88,89,0,N,N,0,0,Space Planning Lead
+LOW,WH05-PR-0284,WH05,PR,Pallet_Rack,NEAR_FULL,Watch: reserve for inbound peak,88,90,0,N,N,0,0,Space Planning Lead
+LOW,WH02-PR-0101,WH02,PR,Pallet_Rack,NEAR_FULL,Watch: reserve for inbound peak,87,92,0,N,N,0,0,Space Planning Lead
+LOW,WH03-PR-0086,WH03,PR,Pallet_Rack,NEAR_FULL,Watch: reserve for inbound peak,87,97,0,N,N,0,0,Space Planning Lead
+LOW,WH04-PR-0142,WH04,PR,Pallet_Rack,NEAR_FULL,Watch: reserve for inbound peak,87,93,0,N,N,0,0,Space Planning Lead
+LOW,WH04-PR-0238,WH04,PR,Pallet_Rack,NEAR_FULL,Watch: reserve for inbound peak,87,95,0,N,N,0,0,Space Planning Lead
+LOW,WH04-PR-0253,WH04,PR,Pallet_Rack,NEAR_FULL,Watch: reserve for inbound peak,87,94,0,N,N,0,0,Space Planning Lead
+LOW,WH05-PR-0115,WH05,PR,Pallet_Rack,NEAR_FULL,Watch: reserve for inbound peak,87,99,0,N,N,0,0,Space Planning Lead
+LOW,WH05-PR-0276,WH05,PR,Pallet_Rack,NEAR_FULL,Watch: reserve for inbound peak,87,93,0,N,N,0,0,Space Planning Lead
+LOW,WH01-PR-0273,WH01,PR,Pallet_Rack,NEAR_FULL,Watch: reserve for inbound peak,86,96,0,N,N,0,0,Space Planning Lead
+LOW,WH02-PR-0082,WH02,PR,Pallet_Rack,NEAR_FULL,Watch: reserve for inbound peak,86,89,0,N,N,0,0,Space Planning Lead
+LOW,WH02-PR-0161,WH02,PR,Pallet_Rack,NEAR_FULL,Watch: reserve for inbound peak,86,88,0,N,N,0,0,Space Planning Lead
+LOW,WH03-PR-0087,WH03,PR,Pallet_Rack,NEAR_FULL,Watch: reserve for inbound peak,86,91,0,N,N,0,0,Space Planning Lead
+LOW,WH04-PR-0055,WH04,PR,Pallet_Rack,NEAR_FULL,Watch: reserve for inbound peak,86,86,0,N,N,0,0,Space Planning Lead
+LOW,WH04-PR-0056,WH04,PR,Pallet_Rack,NEAR_FULL,Watch: reserve for inbound peak,86,93,0,N,N,0,0,Space Planning Lead
+LOW,WH01-PR-0130,WH01,PR,Pallet_Rack,NEAR_FULL,Watch: reserve for inbound peak,85,92,0,N,N,0,0,Space Planning Lead
+LOW,WH02-PR-0130,WH02,PR,Pallet_Rack,NEAR_FULL,Watch: reserve for inbound peak,85,98,0,N,N,0,0,Space Planning Lead
+LOW,WH02-PR-0141,WH02,PR,Pallet_Rack,NEAR_FULL,Watch: reserve for inbound peak,85,89,0,N,N,0,0,Space Planning Lead
+LOW,WH03-PR-0135,WH03,PR,Pallet_Rack,NEAR_FULL,Watch: reserve for inbound peak,85,95,0,N,N,0,0,Space Planning Lead
+LOW,WH03-PR-0149,WH03,PR,Pallet_Rack,NEAR_FULL,Watch: reserve for inbound peak,85,93,0,N,N,0,0,Space Planning Lead
+LOW,WH01-PR-0128,WH01,PR,Pallet_Rack,NEAR_FULL,Watch: reserve for inbound peak,84,86,0,N,N,0,0,Space Planning Lead
+LOW,WH01-PR-0244,WH01,PR,Pallet_Rack,NEAR_FULL,Watch: reserve for inbound peak,84,88,0,N,N,0,0,Space Planning Lead
+LOW,WH02-PR-0233,WH02,PR,Pallet_Rack,NEAR_FULL,Watch: reserve for inbound peak,84,90,0,N,N,0,0,Space Planning Lead
+LOW,WH03-PR-0024,WH03,PR,Pallet_Rack,NEAR_FULL,Watch: reserve for inbound peak,84,89,0,N,N,0,0,Space Planning Lead
+LOW,WH03-PR-0157,WH03,PR,Pallet_Rack,NEAR_FULL,Watch: reserve for inbound peak,84,84,0,N,N,0,0,Space Planning Lead
+LOW,WH03-PR-0253,WH03,PR,Pallet_Rack,NEAR_FULL,Watch: reserve for inbound peak,84,93,0,N,N,0,0,Space Planning Lead
+LOW,WH04-PR-0265,WH04,PR,Pallet_Rack,NEAR_FULL,Watch: reserve for inbound peak,84,95,0,N,N,0,0,Space Planning Lead
+LOW,WH05-PR-0099,WH05,PR,Pallet_Rack,NEAR_FULL,Watch: reserve for inbound peak,84,85,0,N,N,0,0,Space Planning Lead
+LOW,WH05-PR-0230,WH05,PR,Pallet_Rack,NEAR_FULL,Watch: reserve for inbound peak,84,85,0,N,N,0,0,Space Planning Lead
+LOW,WH01-PR-0280,WH01,PR,Pallet_Rack,NEAR_FULL,Watch: reserve for inbound peak,83,97,0,N,N,0,0,Space Planning Lead
+LOW,WH02-PR-0251,WH02,PR,Pallet_Rack,NEAR_FULL,Watch: reserve for inbound peak,83,95,0,N,N,0,0,Space Planning Lead
+LOW,WH04-PR-0102,WH04,PR,Pallet_Rack,NEAR_FULL,Watch: reserve for inbound peak,83,87,0,N,N,0,0,Space Planning Lead
+LOW,WH04-PR-0120,WH04,PR,Pallet_Rack,NEAR_FULL,Watch: reserve for inbound peak,83,85,0,N,N,0,0,Space Planning Lead
+LOW,WH04-PR-0258,WH04,PR,Pallet_Rack,NEAR_FULL,Watch: reserve for inbound peak,83,84,0,N,N,0,0,Space Planning Lead
+LOW,WH05-PR-0169,WH05,PR,Pallet_Rack,NEAR_FULL,Watch: reserve for inbound peak,83,89,0,N,N,0,0,Space Planning Lead
+LOW,WH01-PR-0044,WH01,PR,Pallet_Rack,NEAR_FULL,Watch: reserve for inbound peak,82,96,0,N,N,0,0,Space Planning Lead
+LOW,WH01-PR-0124,WH01,PR,Pallet_Rack,NEAR_FULL,Watch: reserve for inbound peak,82,89,0,N,N,0,0,Space Planning Lead
+LOW,WH01-PR-0245,WH01,PR,Pallet_Rack,NEAR_FULL,Watch: reserve for inbound peak,82,85,0,N,N,0,0,Space Planning Lead
+LOW,WH03-PR-0011,WH03,PR,Pallet_Rack,NEAR_FULL,Watch: reserve for inbound peak,82,89,0,N,N,0,0,Space Planning Lead
+LOW,WH05-PR-0052,WH05,PR,Pallet_Rack,NEAR_FULL,Watch: reserve for inbound peak,82,84,0,N,N,0,0,Space Planning Lead
+LOW,WH05-PR-0117,WH05,PR,Pallet_Rack,NEAR_FULL,Watch: reserve for inbound peak,82,96,0,N,N,0,0,Space Planning Lead
+LOW,WH05-PR-0226,WH05,PR,Pallet_Rack,NEAR_FULL,Watch: reserve for inbound peak,82,83,0,N,N,0,0,Space Planning Lead
+LOW,WH01-PR-0207,WH01,PR,Pallet_Rack,NEAR_FULL,Watch: reserve for inbound peak,81,83,0,N,N,0,0,Space Planning Lead
+LOW,WH03-PR-0069,WH03,PR,Pallet_Rack,NEAR_FULL,Watch: reserve for inbound peak,81,81,0,N,N,0,0,Space Planning Lead
+LOW,WH03-PR-0241,WH03,PR,Pallet_Rack,NEAR_FULL,Watch: reserve for inbound peak,81,84,0,N,N,0,0,Space Planning Lead
+LOW,WH03-PR-0246,WH03,PR,Pallet_Rack,NEAR_FULL,Watch: reserve for inbound peak,81,88,0,N,N,0,0,Space Planning Lead
+LOW,WH04-PR-0201,WH04,PR,Pallet_Rack,NEAR_FULL,Watch: reserve for inbound peak,81,88,0,N,N,0,0,Space Planning Lead
+LOW,WH04-PR-0226,WH04,PR,Pallet_Rack,NEAR_FULL,Watch: reserve for inbound peak,81,94,0,N,N,0,0,Space Planning Lead
+LOW,WH05-PR-0184,WH05,PR,Pallet_Rack,NEAR_FULL,Watch: reserve for inbound peak,81,90,0,N,N,0,0,Space Planning Lead
+LOW,WH01-PR-0062,WH01,PR,Pallet_Rack,NEAR_FULL,Watch: reserve for inbound peak,80,81,0,N,N,0,0,Space Planning Lead
+LOW,WH01-PR-0141,WH01,PR,Pallet_Rack,NEAR_FULL,Watch: reserve for inbound peak,80,94,0,N,N,0,0,Space Planning Lead
+LOW,WH02-PR-0099,WH02,PR,Pallet_Rack,NEAR_FULL,Watch: reserve for inbound peak,80,82,0,N,N,0,0,Space Planning Lead
+LOW,WH02-PR-0163,WH02,PR,Pallet_Rack,NEAR_FULL,Watch: reserve for inbound peak,80,81,0,N,N,0,0,Space Planning Lead
+LOW,WH02-PR-0175,WH02,PR,Pallet_Rack,NEAR_FULL,Watch: reserve for inbound peak,80,81,0,N,N,0,0,Space Planning Lead
+LOW,WH02-PR-0225,WH02,PR,Pallet_Rack,NEAR_FULL,Watch: reserve for inbound peak,80,94,0,N,N,0,0,Space Planning Lead
+LOW,WH04-PR-0101,WH04,PR,Pallet_Rack,NEAR_FULL,Watch: reserve for inbound peak,80,80,0,N,N,0,0,Space Planning Lead
+LOW,WH05-PR-0080,WH05,PR,Pallet_Rack,NEAR_FULL,Watch: reserve for inbound peak,80,80,0,N,N,0,0,Space Planning Lead
+LOW,WH05-PR-0200,WH05,PR,Pallet_Rack,NEAR_FULL,Watch: reserve for inbound peak,80,88,0,N,N,0,0,Space Planning Lead
+LOW,WH05-PR-0268,WH05,PR,Pallet_Rack,NEAR_FULL,Watch: reserve for inbound peak,80,80,0,N,N,0,0,Space Planning Lead
+LOW,WH01-PR-0298,WH01,PR,Pallet_Rack,NEAR_FULL,Watch: reserve for inbound peak,79,80,0,N,N,0,0,Space Planning Lead
+LOW,WH02-PR-0011,WH02,PR,Pallet_Rack,NEAR_FULL,Watch: reserve for inbound peak,79,80,0,N,N,0,0,Space Planning Lead
+LOW,WH03-PR-0065,WH03,PR,Pallet_Rack,NEAR_FULL,Watch: reserve for inbound peak,79,92,0,N,N,0,0,Space Planning Lead
+LOW,WH04-PR-0189,WH04,PR,Pallet_Rack,NEAR_FULL,Watch: reserve for inbound peak,79,90,0,N,N,0,0,Space Planning Lead
+LOW,WH05-PR-0085,WH05,PR,Pallet_Rack,NEAR_FULL,Watch: reserve for inbound peak,79,92,0,N,N,0,0,Space Planning Lead
+LOW,WH05-PR-0153,WH05,PR,Pallet_Rack,NEAR_FULL,Watch: reserve for inbound peak,79,80,0,N,N,0,0,Space Planning Lead
+LOW,WH02-PR-0008,WH02,PR,Pallet_Rack,NEAR_FULL,Watch: reserve for inbound peak,78,83,0,N,N,0,0,Space Planning Lead
+LOW,WH02-PR-0235,WH02,PR,Pallet_Rack,NEAR_FULL,Watch: reserve for inbound peak,78,84,0,N,N,0,0,Space Planning Lead
+LOW,WH05-PR-0140,WH05,PR,Pallet_Rack,NEAR_FULL,Watch: reserve for inbound peak,78,85,0,N,N,0,0,Space Planning Lead
+LOW,WH01-PR-0282,WH01,PR,Pallet_Rack,NEAR_FULL,Watch: reserve for inbound peak,77,90,0,N,N,0,0,Space Planning Lead
+LOW,WH03-PR-0175,WH03,PR,Pallet_Rack,NEAR_FULL,Watch: reserve for inbound peak,77,90,0,N,N,0,0,Space Planning Lead
+LOW,WH03-PR-0187,WH03,PR,Pallet_Rack,NEAR_FULL,Watch: reserve for inbound peak,77,84,0,N,N,0,0,Space Planning Lead
+LOW,WH03-PR-0216,WH03,PR,Pallet_Rack,NEAR_FULL,Watch: reserve for inbound peak,77,88,0,N,N,0,0,Space Planning Lead
+LOW,WH03-PR-0243,WH03,PR,Pallet_Rack,NEAR_FULL,Watch: reserve for inbound peak,77,81,0,N,N,0,0,Space Planning Lead
+LOW,WH02-PR-0036,WH02,PR,Pallet_Rack,NEAR_FULL,Watch: reserve for inbound peak,76,80,0,N,N,0,0,Space Planning Lead
+LOW,WH02-PR-0089,WH02,PR,Pallet_Rack,NEAR_FULL,Watch: reserve for inbound peak,76,87,0,N,N,0,0,Space Planning Lead
+LOW,WH02-BF-0018,WH02,BF,Bulk_Floor,NEAR_FULL,Watch: reserve for inbound peak,76,79,0,N,N,0,0,Space Planning Lead
+LOW,WH01-PR-0052,WH01,PR,Pallet_Rack,NEAR_FULL,Watch: reserve for inbound peak,75,80,0,N,N,0,0,Space Planning Lead
+LOW,WH01-PR-0059,WH01,PR,Pallet_Rack,NEAR_FULL,Watch: reserve for inbound peak,75,86,0,N,N,0,0,Space Planning Lead
+LOW,WH02-PR-0055,WH02,PR,Pallet_Rack,NEAR_FULL,Watch: reserve for inbound peak,75,87,0,N,N,0,0,Space Planning Lead
+LOW,WH03-PR-0183,WH03,PR,Pallet_Rack,NEAR_FULL,Watch: reserve for inbound peak,75,82,0,N,N,0,0,Space Planning Lead
+LOW,WH04-PR-0007,WH04,PR,Pallet_Rack,NEAR_FULL,Watch: reserve for inbound peak,75,85,0,N,N,0,0,Space Planning Lead
+LOW,WH04-PR-0024,WH04,PR,Pallet_Rack,NEAR_FULL,Watch: reserve for inbound peak,75,85,0,N,N,0,0,Space Planning Lead
+LOW,WH04-PR-0148,WH04,PR,Pallet_Rack,NEAR_FULL,Watch: reserve for inbound peak,75,88,0,N,N,0,0,Space Planning Lead
+LOW,WH05-PR-0166,WH05,PR,Pallet_Rack,NEAR_FULL,Watch: reserve for inbound peak,75,82,0,N,N,0,0,Space Planning Lead
+LOW,WH01-PR-0051,WH01,PR,Pallet_Rack,NEAR_FULL,Watch: reserve for inbound peak,74,82,0,N,N,0,0,Space Planning Lead
+LOW,WH01-PR-0138,WH01,PR,Pallet_Rack,NEAR_FULL,Watch: reserve for inbound peak,74,82,0,N,N,0,0,Space Planning Lead
+LOW,WH02-PR-0247,WH02,PR,Pallet_Rack,NEAR_FULL,Watch: reserve for inbound peak,74,80,0,N,N,0,0,Space Planning Lead
+LOW,WH03-PR-0298,WH03,PR,Pallet_Rack,NEAR_FULL,Watch: reserve for inbound peak,74,80,0,N,N,0,0,Space Planning Lead
+LOW,WH04-PR-0022,WH04,PR,Pallet_Rack,NEAR_FULL,Watch: reserve for inbound peak,74,83,0,N,N,0,0,Space Planning Lead
+LOW,WH04-PR-0052,WH04,PR,Pallet_Rack,NEAR_FULL,Watch: reserve for inbound peak,74,83,0,N,N,0,0,Space Planning Lead
+LOW,WH04-PR-0091,WH04,PR,Pallet_Rack,NEAR_FULL,Watch: reserve for inbound peak,74,83,0,N,N,0,0,Space Planning Lead
+LOW,WH04-PR-0217,WH04,PR,Pallet_Rack,NEAR_FULL,Watch: reserve for inbound peak,74,87,0,N,N,0,0,Space Planning Lead
+LOW,WH04-PR-0287,WH04,PR,Pallet_Rack,NEAR_FULL,Watch: reserve for inbound peak,74,87,0,N,N,0,0,Space Planning Lead
+LOW,WH01-PR-0099,WH01,PR,Pallet_Rack,NEAR_FULL,Watch: reserve for inbound peak,73,85,0,N,N,0,0,Space Planning Lead
+LOW,WH02-PR-0007,WH02,PR,Pallet_Rack,NEAR_FULL,Watch: reserve for inbound peak,73,84,0,N,N,0,0,Space Planning Lead
+LOW,WH03-PR-0113,WH03,PR,Pallet_Rack,NEAR_FULL,Watch: reserve for inbound peak,73,81,0,N,N,0,0,Space Planning Lead
+LOW,WH03-PR-0259,WH03,PR,Pallet_Rack,NEAR_FULL,Watch: reserve for inbound peak,73,85,0,N,N,0,0,Space Planning Lead
+LOW,WH02-PR-0218,WH02,PR,Pallet_Rack,NEAR_FULL,Watch: reserve for inbound peak,72,81,0,N,N,0,0,Space Planning Lead
+LOW,WH03-PR-0111,WH03,PR,Pallet_Rack,NEAR_FULL,Watch: reserve for inbound peak,72,84,0,N,N,0,0,Space Planning Lead
+LOW,WH02-PR-0020,WH02,PR,Pallet_Rack,NEAR_FULL,Watch: reserve for inbound peak,71,80,0,N,N,0,0,Space Planning Lead
+LOW,WH02-PR-0111,WH02,PR,Pallet_Rack,NEAR_FULL,Watch: reserve for inbound peak,71,83,0,N,N,0,0,Space Planning Lead
+LOW,WH04-PR-0267,WH04,PR,Pallet_Rack,NEAR_FULL,Watch: reserve for inbound peak,71,82,0,N,N,0,0,Space Planning Lead
+LOW,WH05-PR-0090,WH05,PR,Pallet_Rack,NEAR_FULL,Watch: reserve for inbound peak,71,82,0,N,N,0,0,Space Planning Lead
+LOW,WH05-PR-0218,WH05,PR,Pallet_Rack,NEAR_FULL,Watch: reserve for inbound peak,71,83,0,N,N,0,0,Space Planning Lead
+LOW,WH01-PR-0167,WH01,PR,Pallet_Rack,NEAR_FULL,Watch: reserve for inbound peak,70,82,0,N,N,0,0,Space Planning Lead
+LOW,WH01-PR-0170,WH01,PR,Pallet_Rack,NEAR_FULL,Watch: reserve for inbound peak,70,80,0,N,N,0,0,Space Planning Lead
+LOW,WH03-PR-0177,WH03,PR,Pallet_Rack,NEAR_FULL,Watch: reserve for inbound peak,70,80,0,N,N,0,0,Space Planning Lead
+LOW,WH05-PR-0219,WH05,PR,Pallet_Rack,NEAR_FULL,Watch: reserve for inbound peak,70,80,0,N,N,0,0,Space Planning Lead
+LOW,WH05-PR-0150,WH05,PR,Pallet_Rack,NEAR_FULL,Watch: reserve for inbound peak,69,81,0,N,N,0,0,Space Planning Lead
+LOW,WH05-PR-0225,WH05,PR,Pallet_Rack,NEAR_FULL,Watch: reserve for inbound peak,69,81,0,N,N,0,0,Space Planning Lead
+LOW,WH02-PR-0095,WH02,PR,Pallet_Rack,NEAR_FULL,Watch: reserve for inbound peak,68,80,0,N,N,0,0,Space Planning Lead
+LOW,WH04-PR-0150,WH04,PR,Pallet_Rack,NEAR_FULL,Watch: reserve for inbound peak,68,80,0,N,N,0,0,Space Planning Lead
+LOW,WH03-BF-0030,WH03,BF,Bulk_Floor,NEAR_FULL,Watch: reserve for inbound peak,60,70,0,N,N,0,0,Space Planning Lead
+LOW,WH03-PF-0038,WH03,PF,Pick_Face,NEAR_FULL,Watch: reserve for inbound peak,59,59,0,N,N,0,0,Space Planning Lead
+LOW,WH03-PF-0042,WH03,PF,Pick_Face,NEAR_FULL,Watch: reserve for inbound peak,56,57,0,N,N,0,0,Space Planning Lead
+LOW,WH03-PF-0089,WH03,PF,Pick_Face,NEAR_FULL,Watch: reserve for inbound peak,56,60,0,N,N,0,0,Space Planning Lead
+LOW,WH03-PF-0092,WH03,PF,Pick_Face,NEAR_FULL,Watch: reserve for inbound peak,56,58,0,N,N,0,0,Space Planning Lead
+LOW,WH04-PF-0046,WH04,PF,Pick_Face,NEAR_FULL,Watch: reserve for inbound peak,56,59,0,N,N,0,0,Space Planning Lead
+LOW,WH04-PF-0087,WH04,PF,Pick_Face,NEAR_FULL,Watch: reserve for inbound peak,56,56,0,N,N,0,0,Space Planning Lead
+LOW,WH01-PF-0001,WH01,PF,Pick_Face,NEAR_FULL,Watch: reserve for inbound peak,55,60,0,N,N,0,0,Space Planning Lead
+LOW,WH01-PF-0044,WH01,PF,Pick_Face,NEAR_FULL,Watch: reserve for inbound peak,55,59,0,N,N,0,0,Space Planning Lead
+LOW,WH03-PF-0011,WH03,PF,Pick_Face,NEAR_FULL,Watch: reserve for inbound peak,55,59,0,N,N,0,0,Space Planning Lead
+LOW,WH03-PF-0027,WH03,PF,Pick_Face,NEAR_FULL,Watch: reserve for inbound peak,55,57,0,N,N,0,0,Space Planning Lead
+LOW,WH01-PR-0133,WH01,PR,Pallet_Rack,NEAR_FULL,Watch: reserve for inbound peak,54,58,0,N,N,0,0,Space Planning Lead
+LOW,WH03-PF-0037,WH03,PF,Pick_Face,NEAR_FULL,Watch: reserve for inbound peak,54,54,0,N,N,0,0,Space Planning Lead
+LOW,WH05-PR-0187,WH05,PR,Pallet_Rack,NEAR_FULL,Watch: reserve for inbound peak,54,58,0,N,N,0,0,Space Planning Lead
+LOW,WH02-PF-0069,WH02,PF,Pick_Face,NEAR_FULL,Watch: reserve for inbound peak,53,53,0,N,N,0,0,Space Planning Lead
+LOW,WH02-PF-0072,WH02,PF,Pick_Face,NEAR_FULL,Watch: reserve for inbound peak,53,56,0,N,N,0,0,Space Planning Lead
+LOW,WH03-PF-0082,WH03,PF,Pick_Face,NEAR_FULL,Watch: reserve for inbound peak,52,54,0,N,N,0,0,Space Planning Lead
+LOW,WH03-PF-0090,WH03,PF,Pick_Face,NEAR_FULL,Watch: reserve for inbound peak,52,53,0,N,N,0,0,Space Planning Lead
+LOW,WH04-PR-0158,WH04,PR,Pallet_Rack,NEAR_FULL,Watch: reserve for inbound peak,52,58.5,0,N,N,0,0,Space Planning Lead
+LOW,WH04-PF-0051,WH04,PF,Pick_Face,NEAR_FULL,Watch: reserve for inbound peak,52,59,0,N,N,0,0,Space Planning Lead
+LOW,WH02-PF-0055,WH02,PF,Pick_Face,NEAR_FULL,Watch: reserve for inbound peak,51,51,0,N,N,0,0,Space Planning Lead
+LOW,WH02-PF-0079,WH02,PF,Pick_Face,NEAR_FULL,Watch: reserve for inbound peak,51,56,0,N,N,0,0,Space Planning Lead
+LOW,WH03-PF-0057,WH03,PF,Pick_Face,NEAR_FULL,Watch: reserve for inbound peak,51,52,0,N,N,0,0,Space Planning Lead
+LOW,WH04-PF-0085,WH04,PF,Pick_Face,NEAR_FULL,Watch: reserve for inbound peak,51,57,0,N,N,0,0,Space Planning Lead
+LOW,WH05-PF-0007,WH05,PF,Pick_Face,NEAR_FULL,Watch: reserve for inbound peak,51,53,0,N,N,0,0,Space Planning Lead
+LOW,WH01-PR-0218,WH01,PR,Pallet_Rack,NEAR_FULL,Watch: reserve for inbound peak,50,58,0,N,N,0,0,Space Planning Lead
+LOW,WH02-PF-0021,WH02,PF,Pick_Face,NEAR_FULL,Watch: reserve for inbound peak,50,52,0,N,N,0,0,Space Planning Lead
+LOW,WH02-PF-0093,WH02,PF,Pick_Face,NEAR_FULL,Watch: reserve for inbound peak,50,58,0,N,N,0,0,Space Planning Lead
+LOW,WH03-PR-0006,WH03,PR,Pallet_Rack,NEAR_FULL,Watch: reserve for inbound peak,50,54,0,N,N,0,0,Space Planning Lead
+LOW,WH05-PR-0092,WH05,PR,Pallet_Rack,NEAR_FULL,Watch: reserve for inbound peak,50,58,0,N,N,0,0,Space Planning Lead
+LOW,WH05-PF-0091,WH05,PF,Pick_Face,NEAR_FULL,Watch: reserve for inbound peak,50,57,0,N,N,0,0,Space Planning Lead
+LOW,WH02-PF-0058,WH02,PF,Pick_Face,NEAR_FULL,Watch: reserve for inbound peak,49,52,0,N,N,0,0,Space Planning Lead
+LOW,WH05-PR-0081,WH05,PR,Pallet_Rack,NEAR_FULL,Watch: reserve for inbound peak,49,52,0,N,N,0,0,Space Planning Lead
+LOW,WH01-PF-0030,WH01,PF,Pick_Face,NEAR_FULL,Watch: reserve for inbound peak,48,50,0,N,N,0,0,Space Planning Lead
+LOW,WH02-PF-0014,WH02,PF,Pick_Face,NEAR_FULL,Watch: reserve for inbound peak,48,55,0,N,N,0,0,Space Planning Lead
+LOW,WH02-PF-0032,WH02,PF,Pick_Face,NEAR_FULL,Watch: reserve for inbound peak,48,53,0,N,N,0,0,Space Planning Lead
+LOW,WH02-PF-0071,WH02,PF,Pick_Face,NEAR_FULL,Watch: reserve for inbound peak,48,55,0,N,N,0,0,Space Planning Lead
+LOW,WH02-PF-0099,WH02,PF,Pick_Face,NEAR_FULL,Watch: reserve for inbound peak,48,55,0,N,N,0,0,Space Planning Lead
+LOW,WH03-PF-0031,WH03,PF,Pick_Face,NEAR_FULL,Watch: reserve for inbound peak,48,56,0,N,N,0,0,Space Planning Lead
+LOW,WH03-PF-0062,WH03,PF,Pick_Face,NEAR_FULL,Watch: reserve for inbound peak,48,52,0,N,N,0,0,Space Planning Lead
+LOW,WH04-PF-0036,WH04,PF,Pick_Face,NEAR_FULL,Watch: reserve for inbound peak,48,51,0,N,N,0,0,Space Planning Lead
+LOW,WH04-PF-0047,WH04,PF,Pick_Face,NEAR_FULL,Watch: reserve for inbound peak,48,48,0,N,N,0,0,Space Planning Lead
+LOW,WH04-PF-0098,WH04,PF,Pick_Face,NEAR_FULL,Watch: reserve for inbound peak,48,54,0,N,N,0,0,Space Planning Lead
+LOW,WH01-PR-0184,WH01,PR,Pallet_Rack,NEAR_FULL,Watch: reserve for inbound peak,47,53.5,0,N,N,0,0,Space Planning Lead
+LOW,WH01-PR-0272,WH01,PR,Pallet_Rack,NEAR_FULL,Watch: reserve for inbound peak,47,53.5,0,N,N,0,0,Space Planning Lead
+LOW,WH03-PF-0097,WH03,PF,Pick_Face,NEAR_FULL,Watch: reserve for inbound peak,47,47,0,N,N,0,0,Space Planning Lead
+LOW,WH03-PF-0063,WH03,PF,Pick_Face,NEAR_FULL,Watch: reserve for inbound peak,46,48,0,N,N,0,0,Space Planning Lead
+LOW,WH05-PR-0071,WH05,PR,Pallet_Rack,NEAR_FULL,Watch: reserve for inbound peak,46,49.5,0,N,N,0,0,Space Planning Lead
+LOW,WH01-PF-0094,WH01,PF,Pick_Face,NEAR_FULL,Watch: reserve for inbound peak,45,52,0,N,N,0,0,Space Planning Lead
+LOW,WH02-PF-0025,WH02,PF,Pick_Face,NEAR_FULL,Watch: reserve for inbound peak,45,50,0,N,N,0,0,Space Planning Lead
+LOW,WH04-PR-0187,WH04,PR,Pallet_Rack,NEAR_FULL,Watch: reserve for inbound peak,45,51.5,0,N,N,0,0,Space Planning Lead
+LOW,WH02-PF-0051,WH02,PF,Pick_Face,NEAR_FULL,Watch: reserve for inbound peak,44,46,0,N,N,0,0,Space Planning Lead
+LOW,WH03-PF-0045,WH03,PF,Pick_Face,NEAR_FULL,Watch: reserve for inbound peak,44,50,0,N,N,0,0,Space Planning Lead
+LOW,WH01-PF-0007,WH01,PF,Pick_Face,NEAR_FULL,Watch: reserve for inbound peak,43,49,0,N,N,0,0,Space Planning Lead
+LOW,WH02-PF-0073,WH02,PF,Pick_Face,NEAR_FULL,Watch: reserve for inbound peak,43,45,0,N,N,0,0,Space Planning Lead
+LOW,WH04-PF-0091,WH04,PF,Pick_Face,NEAR_FULL,Watch: reserve for inbound peak,43,48,0,N,N,0,0,Space Planning Lead
+LOW,WH05-PF-0033,WH05,PF,Pick_Face,NEAR_FULL,Watch: reserve for inbound peak,43,44,0,N,N,0,0,Space Planning Lead
+LOW,WH01-PF-0008,WH01,PF,Pick_Face,NEAR_FULL,Watch: reserve for inbound peak,42,43,0,N,N,0,0,Space Planning Lead
+LOW,WH02-PR-0249,WH02,PR,Pallet_Rack,NEAR_FULL,Watch: reserve for inbound peak,42,44.5,0,N,N,0,0,Space Planning Lead
+LOW,WH03-PF-0009,WH03,PF,Pick_Face,NEAR_FULL,Watch: reserve for inbound peak,42,48,0,N,N,0,0,Space Planning Lead
+LOW,WH04-PF-0096,WH04,PF,Pick_Face,NEAR_FULL,Watch: reserve for inbound peak,42,48,0,N,N,0,0,Space Planning Lead
+LOW,WH01-PF-0012,WH01,PF,Pick_Face,NEAR_FULL,Watch: reserve for inbound peak,41,45,0,N,N,0,0,Space Planning Lead
+LOW,WH01-PF-0019,WH01,PF,Pick_Face,NEAR_FULL,Watch: reserve for inbound peak,41,47,0,N,N,0,0,Space Planning Lead
+LOW,WH01-PF-0024,WH01,PF,Pick_Face,NEAR_FULL,Watch: reserve for inbound peak,41,41,0,N,N,0,0,Space Planning Lead
+LOW,WH02-PR-0142,WH02,PR,Pallet_Rack,NEAR_FULL,Watch: reserve for inbound peak,41,43,0,N,N,0,0,Space Planning Lead
+LOW,WH03-PR-0212,WH03,PR,Pallet_Rack,NEAR_FULL,Watch: reserve for inbound peak,41,46,0,N,N,0,0,Space Planning Lead
+LOW,WH05-PF-0021,WH05,PF,Pick_Face,NEAR_FULL,Watch: reserve for inbound peak,41,43,0,N,N,0,0,Space Planning Lead
+LOW,WH03-PF-0059,WH03,PF,Pick_Face,NEAR_FULL,Watch: reserve for inbound peak,40,41,0,N,N,0,0,Space Planning Lead
+LOW,WH04-SH-0010,WH04,SH,Shelf_Bin,NEAR_FULL,Watch: reserve for inbound peak,40,40,0,N,N,0,0,Space Planning Lead
+LOW,WH04-PF-0060,WH04,PF,Pick_Face,NEAR_FULL,Watch: reserve for inbound peak,40,40,0,N,N,0,0,Space Planning Lead
+LOW,WH05-PF-0002,WH05,PF,Pick_Face,NEAR_FULL,Watch: reserve for inbound peak,40,41,0,N,N,0,0,Space Planning Lead
+LOW,WH05-PF-0044,WH05,PF,Pick_Face,NEAR_FULL,Watch: reserve for inbound peak,40,41,0,N,N,0,0,Space Planning Lead
+LOW,WH05-PF-0093,WH05,PF,Pick_Face,NEAR_FULL,Watch: reserve for inbound peak,40,45,0,N,N,0,0,Space Planning Lead
+LOW,WH02-SH-0003,WH02,SH,Shelf_Bin,NEAR_FULL,Watch: reserve for inbound peak,39,40,0,N,N,0,0,Space Planning Lead
+LOW,WH02-PF-0010,WH02,PF,Pick_Face,NEAR_FULL,Watch: reserve for inbound peak,39,43,0,N,N,0,0,Space Planning Lead
+LOW,WH02-PF-0053,WH02,PF,Pick_Face,NEAR_FULL,Watch: reserve for inbound peak,39,40,0,N,N,0,0,Space Planning Lead
+LOW,WH02-PF-0096,WH02,PF,Pick_Face,NEAR_FULL,Watch: reserve for inbound peak,39,43,0,N,N,0,0,Space Planning Lead
+LOW,WH03-SH-0051,WH03,SH,Shelf_Bin,NEAR_FULL,Watch: reserve for inbound peak,39,40,0,N,N,0,0,Space Planning Lead
+LOW,WH03-SH-0134,WH03,SH,Shelf_Bin,NEAR_FULL,Watch: reserve for inbound peak,39,40,0,N,N,0,0,Space Planning Lead
+LOW,WH03-PF-0100,WH03,PF,Pick_Face,NEAR_FULL,Watch: reserve for inbound peak,39,40,0,N,N,0,0,Space Planning Lead
+LOW,WH04-PF-0020,WH04,PF,Pick_Face,NEAR_FULL,Watch: reserve for inbound peak,39,40,0,N,N,0,0,Space Planning Lead
+LOW,WH05-PF-0099,WH05,PF,Pick_Face,NEAR_FULL,Watch: reserve for inbound peak,39,42,0,N,N,0,0,Space Planning Lead
+LOW,WH01-PR-0157,WH01,PR,Pallet_Rack,NEAR_FULL,Watch: reserve for inbound peak,38,42.5,0,N,N,0,0,Space Planning Lead
+LOW,WH01-SH-0005,WH01,SH,Shelf_Bin,NEAR_FULL,Watch: reserve for inbound peak,38,39,0,N,N,0,0,Space Planning Lead
+LOW,WH01-SH-0067,WH01,SH,Shelf_Bin,NEAR_FULL,Watch: reserve for inbound peak,38,39,0,N,N,0,0,Space Planning Lead
+LOW,WH01-SH-0104,WH01,SH,Shelf_Bin,NEAR_FULL,Watch: reserve for inbound peak,38,38,0,N,N,0,0,Space Planning Lead
+LOW,WH03-SH-0062,WH03,SH,Shelf_Bin,NEAR_FULL,Watch: reserve for inbound peak,38,38,0,N,N,0,0,Space Planning Lead
+LOW,WH05-SH-0003,WH05,SH,Shelf_Bin,NEAR_FULL,Watch: reserve for inbound peak,38,38,0,N,N,0,0,Space Planning Lead
+LOW,WH05-SH-0057,WH05,SH,Shelf_Bin,NEAR_FULL,Watch: reserve for inbound peak,38,39,0,N,N,0,0,Space Planning Lead
+LOW,WH05-SH-0081,WH05,SH,Shelf_Bin,NEAR_FULL,Watch: reserve for inbound peak,38,39,0,N,N,0,0,Space Planning Lead
+LOW,WH01-SH-0030,WH01,SH,Shelf_Bin,NEAR_FULL,Watch: reserve for inbound peak,37,39,0,N,N,0,0,Space Planning Lead
+LOW,WH01-SH-0064,WH01,SH,Shelf_Bin,NEAR_FULL,Watch: reserve for inbound peak,37,38,0,N,N,0,0,Space Planning Lead
+LOW,WH02-SH-0067,WH02,SH,Shelf_Bin,NEAR_FULL,Watch: reserve for inbound peak,37,38,0,N,N,0,0,Space Planning Lead
+LOW,WH02-SH-0134,WH02,SH,Shelf_Bin,NEAR_FULL,Watch: reserve for inbound peak,37,39,0,N,N,0,0,Space Planning Lead
+LOW,WH02-PF-0078,WH02,PF,Pick_Face,NEAR_FULL,Watch: reserve for inbound peak,37,40,0,N,N,0,0,Space Planning Lead
+LOW,WH03-SH-0092,WH03,SH,Shelf_Bin,NEAR_FULL,Watch: reserve for inbound peak,37,39,0,N,N,0,0,Space Planning Lead
+LOW,WH03-PF-0004,WH03,PF,Pick_Face,NEAR_FULL,Watch: reserve for inbound peak,37,43,0,N,N,0,0,Space Planning Lead
+LOW,WH03-PF-0021,WH03,PF,Pick_Face,NEAR_FULL,Watch: reserve for inbound peak,37,42,0,N,N,0,0,Space Planning Lead
+LOW,WH04-PR-0188,WH04,PR,Pallet_Rack,NEAR_FULL,Watch: reserve for inbound peak,37,40.5,0,N,N,0,0,Space Planning Lead
+LOW,WH04-PF-0043,WH04,PF,Pick_Face,NEAR_FULL,Watch: reserve for inbound peak,37,42,0,N,N,0,0,Space Planning Lead
+LOW,WH05-SH-0055,WH05,SH,Shelf_Bin,NEAR_FULL,Watch: reserve for inbound peak,37,40,0,N,N,0,0,Space Planning Lead
+LOW,WH01-SH-0023,WH01,SH,Shelf_Bin,NEAR_FULL,Watch: reserve for inbound peak,36,39,0,N,N,0,0,Space Planning Lead
+LOW,WH02-SH-0124,WH02,SH,Shelf_Bin,NEAR_FULL,Watch: reserve for inbound peak,36,40,0,N,N,0,0,Space Planning Lead
+LOW,WH03-SH-0089,WH03,SH,Shelf_Bin,NEAR_FULL,Watch: reserve for inbound peak,36,38,0,N,N,0,0,Space Planning Lead
+LOW,WH04-SH-0110,WH04,SH,Shelf_Bin,NEAR_FULL,Watch: reserve for inbound peak,36,38,0,N,N,0,0,Space Planning Lead
+LOW,WH01-SH-0145,WH01,SH,Shelf_Bin,NEAR_FULL,Watch: reserve for inbound peak,35,36,0,N,N,0,0,Space Planning Lead
+LOW,WH01-PF-0003,WH01,PF,Pick_Face,NEAR_FULL,Watch: reserve for inbound peak,35,40,0,N,N,0,0,Space Planning Lead
+LOW,WH01-PF-0004,WH01,PF,Pick_Face,NEAR_FULL,Watch: reserve for inbound peak,35,41,0,N,N,0,0,Space Planning Lead
+LOW,WH03-SH-0144,WH03,SH,Shelf_Bin,NEAR_FULL,Watch: reserve for inbound peak,35,38,0,N,N,0,0,Space Planning Lead
+LOW,WH04-SH-0042,WH04,SH,Shelf_Bin,NEAR_FULL,Watch: reserve for inbound peak,35,35,0,N,N,0,0,Space Planning Lead
+LOW,WH04-SH-0073,WH04,SH,Shelf_Bin,NEAR_FULL,Watch: reserve for inbound peak,35,36,0,N,N,0,0,Space Planning Lead
+LOW,WH05-PF-0029,WH05,PF,Pick_Face,NEAR_FULL,Watch: reserve for inbound peak,35,41,0,N,N,0,0,Space Planning Lead
+LOW,WH01-SH-0047,WH01,SH,Shelf_Bin,NEAR_FULL,Watch: reserve for inbound peak,34,40,0,N,N,0,0,Space Planning Lead
+LOW,WH01-SH-0054,WH01,SH,Shelf_Bin,NEAR_FULL,Watch: reserve for inbound peak,34,34,0,N,N,0,0,Space Planning Lead
+LOW,WH01-SH-0090,WH01,SH,Shelf_Bin,NEAR_FULL,Watch: reserve for inbound peak,34,38,0,N,N,0,0,Space Planning Lead
+LOW,WH02-SH-0014,WH02,SH,Shelf_Bin,NEAR_FULL,Watch: reserve for inbound peak,34,34,0,N,N,0,0,Space Planning Lead
+LOW,WH02-SH-0085,WH02,SH,Shelf_Bin,NEAR_FULL,Watch: reserve for inbound peak,34,38,0,N,N,0,0,Space Planning Lead
+LOW,WH03-SH-0027,WH03,SH,Shelf_Bin,NEAR_FULL,Watch: reserve for inbound peak,34,35,0,N,N,0,0,Space Planning Lead
+LOW,WH03-SH-0111,WH03,SH,Shelf_Bin,NEAR_FULL,Watch: reserve for inbound peak,34,37,0,N,N,0,0,Space Planning Lead
+LOW,WH04-SH-0004,WH04,SH,Shelf_Bin,NEAR_FULL,Watch: reserve for inbound peak,34,36,0,N,N,0,0,Space Planning Lead
+LOW,WH04-SH-0141,WH04,SH,Shelf_Bin,NEAR_FULL,Watch: reserve for inbound peak,34,34,0,N,N,0,0,Space Planning Lead
+LOW,WH05-SH-0096,WH05,SH,Shelf_Bin,NEAR_FULL,Watch: reserve for inbound peak,34,37,0,N,N,0,0,Space Planning Lead
+LOW,WH02-SH-0001,WH02,SH,Shelf_Bin,NEAR_FULL,Watch: reserve for inbound peak,33,35,0,N,N,0,0,Space Planning Lead
+LOW,WH02-SH-0095,WH02,SH,Shelf_Bin,NEAR_FULL,Watch: reserve for inbound peak,33,38,0,N,N,0,0,Space Planning Lead
+LOW,WH03-SH-0016,WH03,SH,Shelf_Bin,NEAR_FULL,Watch: reserve for inbound peak,33,33,0,N,N,0,0,Space Planning Lead
+LOW,WH03-SH-0037,WH03,SH,Shelf_Bin,NEAR_FULL,Watch: reserve for inbound peak,33,33,0,N,N,0,0,Space Planning Lead
+LOW,WH05-SH-0091,WH05,SH,Shelf_Bin,NEAR_FULL,Watch: reserve for inbound peak,33,38,0,N,N,0,0,Space Planning Lead
+LOW,WH05-SH-0111,WH05,SH,Shelf_Bin,NEAR_FULL,Watch: reserve for inbound peak,33,33,0,N,N,0,0,Space Planning Lead
+LOW,WH01-SH-0021,WH01,SH,Shelf_Bin,NEAR_FULL,Watch: reserve for inbound peak,32,32,0,N,N,0,0,Space Planning Lead
+LOW,WH01-SH-0068,WH01,SH,Shelf_Bin,NEAR_FULL,Watch: reserve for inbound peak,32,33,0,N,N,0,0,Space Planning Lead
+LOW,WH01-SH-0109,WH01,SH,Shelf_Bin,NEAR_FULL,Watch: reserve for inbound peak,32,34,0,N,N,0,0,Space Planning Lead
+LOW,WH02-SH-0148,WH02,SH,Shelf_Bin,NEAR_FULL,Watch: reserve for inbound peak,32,33,0,N,N,0,0,Space Planning Lead
+LOW,WH03-SH-0065,WH03,SH,Shelf_Bin,NEAR_FULL,Watch: reserve for inbound peak,32,32,0,N,N,0,0,Space Planning Lead
+LOW,WH03-SH-0150,WH03,SH,Shelf_Bin,NEAR_FULL,Watch: reserve for inbound peak,32,33,0,N,N,0,0,Space Planning Lead
+LOW,WH04-SH-0001,WH04,SH,Shelf_Bin,NEAR_FULL,Watch: reserve for inbound peak,32,35,0,N,N,0,0,Space Planning Lead
+LOW,WH04-SH-0048,WH04,SH,Shelf_Bin,NEAR_FULL,Watch: reserve for inbound peak,32,35,0,N,N,0,0,Space Planning Lead
+LOW,WH05-SH-0010,WH05,SH,Shelf_Bin,NEAR_FULL,Watch: reserve for inbound peak,32,36,0,N,N,0,0,Space Planning Lead
+LOW,WH05-SH-0029,WH05,SH,Shelf_Bin,NEAR_FULL,Watch: reserve for inbound peak,32,36,0,N,N,0,0,Space Planning Lead
+LOW,WH05-SH-0100,WH05,SH,Shelf_Bin,NEAR_FULL,Watch: reserve for inbound peak,32,33,0,N,N,0,0,Space Planning Lead
+LOW,WH01-SH-0120,WH01,SH,Shelf_Bin,NEAR_FULL,Watch: reserve for inbound peak,31,35,0,N,N,0,0,Space Planning Lead
+LOW,WH01-SH-0123,WH01,SH,Shelf_Bin,NEAR_FULL,Watch: reserve for inbound peak,31,32,0,N,N,0,0,Space Planning Lead
+LOW,WH02-SH-0009,WH02,SH,Shelf_Bin,NEAR_FULL,Watch: reserve for inbound peak,31,32,0,N,N,0,0,Space Planning Lead
+LOW,WH02-SH-0136,WH02,SH,Shelf_Bin,NEAR_FULL,Watch: reserve for inbound peak,31,35,0,N,N,0,0,Space Planning Lead
+LOW,WH02-SH-0139,WH02,SH,Shelf_Bin,NEAR_FULL,Watch: reserve for inbound peak,31,35,0,N,N,0,0,Space Planning Lead
+LOW,WH03-SH-0020,WH03,SH,Shelf_Bin,NEAR_FULL,Watch: reserve for inbound peak,31,36,0,N,N,0,0,Space Planning Lead
+LOW,WH03-SH-0093,WH03,SH,Shelf_Bin,NEAR_FULL,Watch: reserve for inbound peak,31,31,0,N,N,0,0,Space Planning Lead
+LOW,WH03-SH-0149,WH03,SH,Shelf_Bin,NEAR_FULL,Watch: reserve for inbound peak,31,32,0,N,N,0,0,Space Planning Lead
+LOW,WH04-SH-0023,WH04,SH,Shelf_Bin,NEAR_FULL,Watch: reserve for inbound peak,31,31,0,N,N,0,0,Space Planning Lead
+LOW,WH04-SH-0072,WH04,SH,Shelf_Bin,NEAR_FULL,Watch: reserve for inbound peak,31,35,0,N,N,0,0,Space Planning Lead
+LOW,WH04-SH-0096,WH04,SH,Shelf_Bin,NEAR_FULL,Watch: reserve for inbound peak,31,31,0,N,N,0,0,Space Planning Lead
+LOW,WH05-SH-0053,WH05,SH,Shelf_Bin,NEAR_FULL,Watch: reserve for inbound peak,31,36,0,N,N,0,0,Space Planning Lead
+LOW,WH05-SH-0085,WH05,SH,Shelf_Bin,NEAR_FULL,Watch: reserve for inbound peak,31,33,0,N,N,0,0,Space Planning Lead
+LOW,WH05-SH-0124,WH05,SH,Shelf_Bin,NEAR_FULL,Watch: reserve for inbound peak,31,31,0,N,N,0,0,Space Planning Lead
+LOW,WH01-SH-0066,WH01,SH,Shelf_Bin,NEAR_FULL,Watch: reserve for inbound peak,30,31,0,N,N,0,0,Space Planning Lead
+LOW,WH01-SH-0105,WH01,SH,Shelf_Bin,NEAR_FULL,Watch: reserve for inbound peak,30,31,0,N,N,0,0,Space Planning Lead
+LOW,WH01-SH-0144,WH01,SH,Shelf_Bin,NEAR_FULL,Watch: reserve for inbound peak,30,30,0,N,N,0,0,Space Planning Lead
+LOW,WH02-SH-0018,WH02,SH,Shelf_Bin,NEAR_FULL,Watch: reserve for inbound peak,30,30,0,N,N,0,0,Space Planning Lead
+LOW,WH03-SH-0002,WH03,SH,Shelf_Bin,NEAR_FULL,Watch: reserve for inbound peak,30,34,0,N,N,0,0,Space Planning Lead
+LOW,WH03-SH-0015,WH03,SH,Shelf_Bin,NEAR_FULL,Watch: reserve for inbound peak,30,35,0,N,N,0,0,Space Planning Lead
+LOW,WH03-SH-0048,WH03,SH,Shelf_Bin,NEAR_FULL,Watch: reserve for inbound peak,30,30,0,N,N,0,0,Space Planning Lead
+LOW,WH04-SH-0008,WH04,SH,Shelf_Bin,NEAR_FULL,Watch: reserve for inbound peak,30,30,0,N,N,0,0,Space Planning Lead
+LOW,WH04-SH-0065,WH04,SH,Shelf_Bin,NEAR_FULL,Watch: reserve for inbound peak,30,30,0,N,N,0,0,Space Planning Lead
+LOW,WH04-SH-0099,WH04,SH,Shelf_Bin,NEAR_FULL,Watch: reserve for inbound peak,30,32,0,N,N,0,0,Space Planning Lead
+LOW,WH04-SH-0135,WH04,SH,Shelf_Bin,NEAR_FULL,Watch: reserve for inbound peak,30,35,0,N,N,0,0,Space Planning Lead
+LOW,WH05-SH-0041,WH05,SH,Shelf_Bin,NEAR_FULL,Watch: reserve for inbound peak,30,30,0,N,N,0,0,Space Planning Lead
+LOW,WH05-SH-0138,WH05,SH,Shelf_Bin,NEAR_FULL,Watch: reserve for inbound peak,30,32,0,N,N,0,0,Space Planning Lead
+LOW,WH05-SH-0149,WH05,SH,Shelf_Bin,NEAR_FULL,Watch: reserve for inbound peak,30,31,0,N,N,0,0,Space Planning Lead
+LOW,WH01-SH-0060,WH01,SH,Shelf_Bin,NEAR_FULL,Watch: reserve for inbound peak,29,29,0,N,N,0,0,Space Planning Lead
+LOW,WH01-SH-0106,WH01,SH,Shelf_Bin,NEAR_FULL,Watch: reserve for inbound peak,29,30,0,N,N,0,0,Space Planning Lead
+LOW,WH01-SH-0148,WH01,SH,Shelf_Bin,NEAR_FULL,Watch: reserve for inbound peak,29,29,0,N,N,0,0,Space Planning Lead
+LOW,WH02-SH-0083,WH02,SH,Shelf_Bin,NEAR_FULL,Watch: reserve for inbound peak,29,29,0,N,N,0,0,Space Planning Lead
+LOW,WH03-SH-0098,WH03,SH,Shelf_Bin,NEAR_FULL,Watch: reserve for inbound peak,29,34,0,N,N,0,0,Space Planning Lead
+LOW,WH03-SH-0099,WH03,SH,Shelf_Bin,NEAR_FULL,Watch: reserve for inbound peak,29,34,0,N,N,0,0,Space Planning Lead
+LOW,WH05-SH-0120,WH05,SH,Shelf_Bin,NEAR_FULL,Watch: reserve for inbound peak,29,29,0,N,N,0,0,Space Planning Lead
+LOW,WH02-SH-0051,WH02,SH,Shelf_Bin,NEAR_FULL,Watch: reserve for inbound peak,28,28,0,N,N,0,0,Space Planning Lead
+LOW,WH02-SH-0101,WH02,SH,Shelf_Bin,NEAR_FULL,Watch: reserve for inbound peak,28,28,0,N,N,0,0,Space Planning Lead
+LOW,WH04-SH-0037,WH04,SH,Shelf_Bin,NEAR_FULL,Watch: reserve for inbound peak,28,28,0,N,N,0,0,Space Planning Lead
+LOW,WH04-SH-0059,WH04,SH,Shelf_Bin,NEAR_FULL,Watch: reserve for inbound peak,28,28,0,N,N,0,0,Space Planning Lead
+LOW,WH04-SH-0082,WH04,SH,Shelf_Bin,NEAR_FULL,Watch: reserve for inbound peak,28,31,0,N,N,0,0,Space Planning Lead
+LOW,WH04-SH-0138,WH04,SH,Shelf_Bin,NEAR_FULL,Watch: reserve for inbound peak,28,31,0,N,N,0,0,Space Planning Lead
+LOW,WH04-SH-0145,WH04,SH,Shelf_Bin,NEAR_FULL,Watch: reserve for inbound peak,28,28,0,N,N,0,0,Space Planning Lead
+LOW,WH05-SH-0082,WH05,SH,Shelf_Bin,NEAR_FULL,Watch: reserve for inbound peak,28,32,0,N,N,0,0,Space Planning Lead
+LOW,WH05-SH-0132,WH05,SH,Shelf_Bin,NEAR_FULL,Watch: reserve for inbound peak,28,32,0,N,N,0,0,Space Planning Lead
+LOW,WH01-SH-0003,WH01,SH,Shelf_Bin,NEAR_FULL,Watch: reserve for inbound peak,27,30,0,N,N,0,0,Space Planning Lead
+LOW,WH01-SH-0134,WH01,SH,Shelf_Bin,NEAR_FULL,Watch: reserve for inbound peak,27,30,0,N,N,0,0,Space Planning Lead
+LOW,WH02-SH-0026,WH02,SH,Shelf_Bin,NEAR_FULL,Watch: reserve for inbound peak,27,30,0,N,N,0,0,Space Planning Lead
+LOW,WH03-SH-0004,WH03,SH,Shelf_Bin,NEAR_FULL,Watch: reserve for inbound peak,27,29,0,N,N,0,0,Space Planning Lead
+LOW,WH03-SH-0074,WH03,SH,Shelf_Bin,NEAR_FULL,Watch: reserve for inbound peak,27,31,0,N,N,0,0,Space Planning Lead
+LOW,WH03-SH-0143,WH03,SH,Shelf_Bin,NEAR_FULL,Watch: reserve for inbound peak,27,30,0,N,N,0,0,Space Planning Lead
+LOW,WH04-SH-0074,WH04,SH,Shelf_Bin,NEAR_FULL,Watch: reserve for inbound peak,27,30,0,N,N,0,0,Space Planning Lead
+LOW,WH05-SH-0008,WH05,SH,Shelf_Bin,NEAR_FULL,Watch: reserve for inbound peak,27,29,0,N,N,0,0,Space Planning Lead
+LOW,WH05-SH-0015,WH05,SH,Shelf_Bin,NEAR_FULL,Watch: reserve for inbound peak,27,30,0,N,N,0,0,Space Planning Lead
+LOW,WH05-SH-0052,WH05,SH,Shelf_Bin,NEAR_FULL,Watch: reserve for inbound peak,27,31,0,N,N,0,0,Space Planning Lead
+LOW,WH05-SH-0127,WH05,SH,Shelf_Bin,NEAR_FULL,Watch: reserve for inbound peak,27,31,0,N,N,0,0,Space Planning Lead
+LOW,WH05-SH-0142,WH05,SH,Shelf_Bin,NEAR_FULL,Watch: reserve for inbound peak,27,28,0,N,N,0,0,Space Planning Lead
+LOW,WH01-SH-0027,WH01,SH,Shelf_Bin,NEAR_FULL,Watch: reserve for inbound peak,26,27,0,N,N,0,0,Space Planning Lead
+LOW,WH01-SH-0056,WH01,SH,Shelf_Bin,NEAR_FULL,Watch: reserve for inbound peak,26,29,0,N,N,0,0,Space Planning Lead
+LOW,WH01-SH-0078,WH01,SH,Shelf_Bin,NEAR_FULL,Watch: reserve for inbound peak,26,26,0,N,N,0,0,Space Planning Lead
+LOW,WH01-SH-0079,WH01,SH,Shelf_Bin,NEAR_FULL,Watch: reserve for inbound peak,26,26,0,N,N,0,0,Space Planning Lead
+LOW,WH01-SH-0111,WH01,SH,Shelf_Bin,NEAR_FULL,Watch: reserve for inbound peak,26,30,0,N,N,0,0,Space Planning Lead
+LOW,WH01-SH-0114,WH01,SH,Shelf_Bin,NEAR_FULL,Watch: reserve for inbound peak,26,29,0,N,N,0,0,Space Planning Lead
+LOW,WH02-SH-0036,WH02,SH,Shelf_Bin,NEAR_FULL,Watch: reserve for inbound peak,26,27,0,N,N,0,0,Space Planning Lead
+LOW,WH02-SH-0075,WH02,SH,Shelf_Bin,NEAR_FULL,Watch: reserve for inbound peak,26,28,0,N,N,0,0,Space Planning Lead
+LOW,WH02-SH-0111,WH02,SH,Shelf_Bin,NEAR_FULL,Watch: reserve for inbound peak,26,27,0,N,N,0,0,Space Planning Lead
+LOW,WH02-SH-0140,WH02,SH,Shelf_Bin,NEAR_FULL,Watch: reserve for inbound peak,26,29,0,N,N,0,0,Space Planning Lead
+LOW,WH04-SH-0024,WH04,SH,Shelf_Bin,NEAR_FULL,Watch: reserve for inbound peak,26,26,0,N,N,0,0,Space Planning Lead
+LOW,WH05-SH-0141,WH05,SH,Shelf_Bin,NEAR_FULL,Watch: reserve for inbound peak,26,26,0,N,N,0,0,Space Planning Lead
+LOW,WH01-SH-0017,WH01,SH,Shelf_Bin,NEAR_FULL,Watch: reserve for inbound peak,25,28,0,N,N,0,0,Space Planning Lead
+LOW,WH01-SH-0070,WH01,SH,Shelf_Bin,NEAR_FULL,Watch: reserve for inbound peak,25,27,0,N,N,0,0,Space Planning Lead
+LOW,WH01-SH-0084,WH01,SH,Shelf_Bin,NEAR_FULL,Watch: reserve for inbound peak,25,26,0,N,N,0,0,Space Planning Lead
+LOW,WH01-SH-0136,WH01,SH,Shelf_Bin,NEAR_FULL,Watch: reserve for inbound peak,25,25,0,N,N,0,0,Space Planning Lead
+LOW,WH02-SH-0033,WH02,SH,Shelf_Bin,NEAR_FULL,Watch: reserve for inbound peak,25,28,0,N,N,0,0,Space Planning Lead
+LOW,WH02-SH-0069,WH02,SH,Shelf_Bin,NEAR_FULL,Watch: reserve for inbound peak,25,25,0,N,N,0,0,Space Planning Lead
+LOW,WH02-SH-0107,WH02,SH,Shelf_Bin,NEAR_FULL,Watch: reserve for inbound peak,25,29,0,N,N,0,0,Space Planning Lead
+LOW,WH02-PF-0083,WH02,PF,Pick_Face,NEAR_FULL,Watch: reserve for inbound peak,25,26.5,0,N,N,0,0,Space Planning Lead
+LOW,WH03-SH-0017,WH03,SH,Shelf_Bin,NEAR_FULL,Watch: reserve for inbound peak,25,25,0,N,N,0,0,Space Planning Lead
+LOW,WH03-SH-0084,WH03,SH,Shelf_Bin,NEAR_FULL,Watch: reserve for inbound peak,25,27,0,N,N,0,0,Space Planning Lead
+LOW,WH04-SH-0100,WH04,SH,Shelf_Bin,NEAR_FULL,Watch: reserve for inbound peak,25,28,0,N,N,0,0,Space Planning Lead
+LOW,WH05-SH-0005,WH05,SH,Shelf_Bin,NEAR_FULL,Watch: reserve for inbound peak,25,25,0,N,N,0,0,Space Planning Lead
+LOW,WH05-SH-0024,WH05,SH,Shelf_Bin,NEAR_FULL,Watch: reserve for inbound peak,25,28,0,N,N,0,0,Space Planning Lead
+LOW,WH05-SH-0047,WH05,SH,Shelf_Bin,NEAR_FULL,Watch: reserve for inbound peak,25,25,0,N,N,0,0,Space Planning Lead
+LOW,WH05-SH-0071,WH05,SH,Shelf_Bin,NEAR_FULL,Watch: reserve for inbound peak,25,26,0,N,N,0,0,Space Planning Lead
+LOW,WH05-SH-0125,WH05,SH,Shelf_Bin,NEAR_FULL,Watch: reserve for inbound peak,25,26,0,N,N,0,0,Space Planning Lead
+LOW,WH05-SH-0130,WH05,SH,Shelf_Bin,NEAR_FULL,Watch: reserve for inbound peak,25,27,0,N,N,0,0,Space Planning Lead
+LOW,WH01-SH-0075,WH01,SH,Shelf_Bin,NEAR_FULL,Watch: reserve for inbound peak,24,26,0,N,N,0,0,Space Planning Lead
+LOW,WH04-SH-0102,WH04,SH,Shelf_Bin,NEAR_FULL,Watch: reserve for inbound peak,24,26,0,N,N,0,0,Space Planning Lead
+LOW,WH04-SH-0132,WH04,SH,Shelf_Bin,NEAR_FULL,Watch: reserve for inbound peak,24,25,0,N,N,0,0,Space Planning Lead
+LOW,WH05-SH-0032,WH05,SH,Shelf_Bin,NEAR_FULL,Watch: reserve for inbound peak,24,25,0,N,N,0,0,Space Planning Lead
+LOW,WH05-SH-0058,WH05,SH,Shelf_Bin,NEAR_FULL,Watch: reserve for inbound peak,24,28,0,N,N,0,0,Space Planning Lead
+LOW,WH05-SH-0077,WH05,SH,Shelf_Bin,NEAR_FULL,Watch: reserve for inbound peak,24,25,0,N,N,0,0,Space Planning Lead
+LOW,WH01-SH-0097,WH01,SH,Shelf_Bin,NEAR_FULL,Watch: reserve for inbound peak,23,27,0,N,N,0,0,Space Planning Lead
+LOW,WH02-SH-0020,WH02,SH,Shelf_Bin,NEAR_FULL,Watch: reserve for inbound peak,23,25,0,N,N,0,0,Space Planning Lead
+LOW,WH02-SH-0145,WH02,SH,Shelf_Bin,NEAR_FULL,Watch: reserve for inbound peak,23,25,0,N,N,0,0,Space Planning Lead
+LOW,WH03-SH-0122,WH03,SH,Shelf_Bin,NEAR_FULL,Watch: reserve for inbound peak,23,27,0,N,N,0,0,Space Planning Lead
+LOW,WH03-SH-0148,WH03,SH,Shelf_Bin,NEAR_FULL,Watch: reserve for inbound peak,23,26,0,N,N,0,0,Space Planning Lead
+LOW,WH04-SH-0047,WH04,SH,Shelf_Bin,NEAR_FULL,Watch: reserve for inbound peak,23,26,0,N,N,0,0,Space Planning Lead
+LOW,WH04-SH-0127,WH04,SH,Shelf_Bin,NEAR_FULL,Watch: reserve for inbound peak,23,25,0,N,N,0,0,Space Planning Lead
+LOW,WH04-PF-0053,WH04,PF,Pick_Face,NEAR_FULL,Watch: reserve for inbound peak,23,27,0,N,N,0,0,Space Planning Lead
+LOW,WH05-PF-0036,WH05,PF,Pick_Face,NEAR_FULL,Watch: reserve for inbound peak,18,20,0,N,N,0,0,Space Planning Lead
+LOW,WH05-SH-0034,WH05,SH,Shelf_Bin,NEAR_FULL,Watch: reserve for inbound peak,16,18.5,0,N,N,0,0,Space Planning Lead
+LOW,WH05-SH-0072,WH05,SH,Shelf_Bin,NEAR_FULL,Watch: reserve for inbound peak,15,17.5,0,N,N,0,0,Space Planning Lead
+LOW,WH01-SH-0102,WH01,SH,Shelf_Bin,NEAR_FULL,Watch: reserve for inbound peak,13,13.5,0,N,N,0,0,Space Planning Lead
+LOW,WH03-SH-0072,WH03,SH,Shelf_Bin,NEAR_FULL,Watch: reserve for inbound peak,13,13.5,0,N,N,0,0,Space Planning Lead
+LOW,WH02-SH-0077,WH02,SH,Shelf_Bin,NEAR_FULL,Watch: reserve for inbound peak,12,14,0,N,N,0,0,Space Planning Lead
